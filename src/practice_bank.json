@@ -1,0 +1,5087 @@
+{
+ "levels": [
+  {
+   "ch": 1,
+   "L1": [
+    {
+     "code": "print(\"你好，Python\")\nprint(123)\nprint(3 + 5)",
+     "out": "你好，Python\n123\n8",
+     "name": "print 输出"
+    },
+    {
+     "code": "print(\"Hello\")",
+     "out": "Hello",
+     "name": "print 输出"
+    },
+    {
+     "code": "# 这一行是注释，Python 会跳过\nprint(\"看我\")  # 行尾也是注释",
+     "out": "看我",
+     "name": "注释"
+    },
+    {
+     "code": "print(1)  # 行尾注释",
+     "out": "1",
+     "name": "注释"
+    },
+    {
+     "code": "name = \"小明\"\nage = 18\nprint(name)\nprint(age)",
+     "out": "小明\n18",
+     "name": "变量"
+    },
+    {
+     "code": "x = 5\nprint(x)",
+     "out": "5",
+     "name": "变量"
+    },
+    {
+     "code": "my_name = \"A\"\ncount2 = 10\nprint(my_name, count2)",
+     "out": "A 10",
+     "name": "变量命名规则"
+    },
+    {
+     "code": "user1 = \"Tom\"\nprint(user1)",
+     "out": "Tom",
+     "name": "变量命名规则"
+    },
+    {
+     "code": "print(\"苹果\", 3, \"元\")\nprint(\"A\", \"B\", sep=\"-\")\nprint(\"不换行\", end=\"!\")",
+     "out": "苹果 3 元\nA-B\n不换行!",
+     "name": "多个值输出"
+    },
+    {
+     "code": "print(1,2,3,sep=\",\")",
+     "out": "1,2,3",
+     "name": "多个值输出"
+    },
+    {
+     "code": "print(\"第一行\\n第二行\")\nprint(\"A\\tB\")\nprint(\"他说\\\"你好\\\"\")",
+     "out": "第一行\n第二行\nA\tB\n他说\"你好\"",
+     "name": "换行与转义"
+    },
+    {
+     "code": "print(\"a\\nb\")",
+     "out": "a\nb",
+     "name": "换行与转义"
+    },
+    {
+     "code": "print(\"abc\" + \"def\")\nprint(\"哈\" * 3)\nprint(\"a\" + str(5))",
+     "out": "abcdef\n哈哈哈\na5",
+     "name": "字符串拼接与重复"
+    },
+    {
+     "code": "print(\"hi\"*2)",
+     "out": "hihi",
+     "name": "字符串拼接与重复"
+    },
+    {
+     "code": "x = 10\ndef f():\n    x = 5\n    print(x)\nf()\nprint(x)",
+     "out": "5\n10",
+     "name": "变量作用域"
+    },
+    {
+     "code": "x=1\ndef f():\n    global x\n    x=2\nf()\nprint(x)",
+     "out": "2",
+     "name": "变量作用域"
+    },
+    {
+     "code": "print(\"a\\\\nb\")\nprint(\"a\\\\tb\")",
+     "out": "a\\nb\na\\tb",
+     "name": "转义字符基础"
+    },
+    {
+     "code": "print(\"a\\\\nb\")",
+     "out": "a\\nb",
+     "name": "转义字符基础"
+    },
+    {
+     "code": "print(\"A\", end=\"\")\nprint(\"B\")",
+     "out": "AB",
+     "name": "print 的 end 参数"
+    },
+    {
+     "code": "print(1,end=\"\")\nprint(2)",
+     "out": "12",
+     "name": "print 的 end 参数"
+    },
+    {
+     "code": "a = 1\nb = a\na = 2\nprint(a, b)",
+     "out": "2 1",
+     "name": "变量赋值顺序"
+    },
+    {
+     "code": "x=3\ny=x\nx=9\nprint(y)",
+     "out": "3",
+     "name": "变量赋值顺序"
+    }
+   ],
+   "L2": [
+    {
+     "code": "______\nprint(123)\nprint(3 + 5)",
+     "ans": "print(\"你好，Python\")",
+     "out": "你好，Python\n123\n8",
+     "name": "print 输出",
+     "tip": "文字要加引号，数字不用加；引号要用英文的。",
+     "wrongs": [
+      "print(2<3<4)",
+      "print((lambda x:x+1)(4))",
+      "print(\"出错\")"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(\"Hello\")",
+     "out": "Hello",
+     "name": "print 输出",
+     "tip": "文字要加引号，数字不用加；引号要用英文的。",
+     "wrongs": [
+      "print(4%2==0)",
+      "print(\"A\\tB\")",
+      "print(\"abc\".find(\"b\"))"
+     ]
+    },
+    {
+     "code": "# 这一行是注释，Python 会跳过\n______",
+     "ans": "print(\"看我\")  # 行尾也是注释",
+     "out": "看我",
+     "name": "注释",
+     "tip": "# 只对当前行有效，换行后要重新写 #。",
+     "wrongs": [
+      "print(type(3.5))",
+      "print(\"未成年\")",
+      "print(3 != 3)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(1)  # 行尾注释",
+     "out": "1",
+     "name": "注释",
+     "tip": "# 只对当前行有效，换行后要重新写 #。",
+     "wrongs": [
+      "print(123)",
+      "print(2<3<4)",
+      "print([1,1,2].count(1))"
+     ]
+    },
+    {
+     "code": "name = \"小明\"\nage = 18\n______\nprint(age)",
+     "ans": "print(name)",
+     "out": "小明\n18",
+     "name": "变量",
+     "tip": "变量名不要用中文开头，也别用 Python 关键字（如 if、for）。",
+     "wrongs": [
+      "print(len([1,2,3]))",
+      "print(\"a\")",
+      "print(1 + 2 * 3)"
+     ]
+    },
+    {
+     "code": "x = 5\n______",
+     "ans": "print(x)",
+     "out": "5",
+     "name": "变量",
+     "tip": "变量名不要用中文开头，也别用 Python 关键字（如 if、for）。",
+     "wrongs": [
+      "print(4%2==0)",
+      "print(max(1,9,3))",
+      "print(\"是小明\")"
+     ]
+    },
+    {
+     "code": "my_name = \"A\"\ncount2 = 10\n______",
+     "ans": "print(my_name, count2)",
+     "out": "A 10",
+     "name": "变量命名规则",
+     "tip": "2name 这样以数字开头会报错；My 和 my 是两个不同变量。",
+     "wrongs": [
+      "print(\"B\")",
+      "print(\"不及格\")",
+      "print(\"abc\"[1:])"
+     ]
+    },
+    {
+     "code": "user1 = \"Tom\"\n______",
+     "ans": "print(user1)",
+     "out": "Tom",
+     "name": "变量命名规则",
+     "tip": "2name 这样以数字开头会报错；My 和 my 是两个不同变量。",
+     "wrongs": [
+      "print(2+3*2)",
+      "print(round(3.14159, 2))",
+      "print(\"hi\"*2)"
+     ]
+    },
+    {
+     "code": "print(\"苹果\", 3, \"元\")\n______\nprint(\"不换行\", end=\"!\")",
+     "ans": "print(\"A\", \"B\", sep=\"-\")",
+     "out": "苹果 3 元\nA-B\n不换行!",
+     "name": "多个值输出",
+     "tip": "sep 控制中间，end 控制结尾，别写反。",
+     "wrongs": [
+      "print([1,2,3][::-1])",
+      "print(\"不换行\", end=\"!\")",
+      "print({x:x for x in range(2)})"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(1,2,3,sep=\",\")",
+     "out": "1,2,3",
+     "name": "多个值输出",
+     "tip": "sep 控制中间，end 控制结尾，别写反。",
+     "wrongs": [
+      "print(\"ABC\".isupper())",
+      "print(abs(-5))",
+      "print(\"/\".join([\"x\",\"y\"]))"
+     ]
+    },
+    {
+     "code": "print(\"第一行\\n第二行\")\nprint(\"A\\tB\")\n______",
+     "ans": "print(\"他说\\\"你好\\\"\")",
+     "out": "第一行\n第二行\nA\tB\n他说\"你好\"",
+     "name": "换行与转义",
+     "tip": "引号嵌套时，内层引号要加反斜杠转义，或换另一种引号。",
+     "wrongs": [
+      "print(\" \".isspace())",
+      "print(\"a\\nb\")",
+      "print(sorted([\"bb\",\"a\"],key=len))"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(\"a\\nb\")",
+     "out": "a\nb",
+     "name": "换行与转义",
+     "tip": "引号嵌套时，内层引号要加反斜杠转义，或换另一种引号。",
+     "wrongs": [
+      "print(\"ok\")",
+      "print(\"Hello\")",
+      "print(\"a-a\".replace(\"-\",\"+\"))"
+     ]
+    },
+    {
+     "code": "print(\"abc\" + \"def\")\nprint(\"哈\" * 3)\n______",
+     "ans": "print(\"a\" + str(5))",
+     "out": "abcdef\n哈哈哈\na5",
+     "name": "字符串拼接与重复",
+     "tip": "字符串不能直接用 + 加数字，必须用 str() 转一下。",
+     "wrongs": [
+      "print(\"及格区间\")",
+      "print(list(range(1,10,2)))",
+      "print((lambda x:x+1)(4))"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(\"hi\"*2)",
+     "out": "hihi",
+     "name": "字符串拼接与重复",
+     "tip": "字符串不能直接用 + 加数字，必须用 str() 转一下。",
+     "wrongs": [
+      "print(\"{}-{}\".format(\"a\", \"b\"))",
+      "print(\"优秀\")",
+      "print(len(\"hello\"))"
+     ]
+    },
+    {
+     "code": "x = 10\ndef f():\n    x = 5\n______\nf()\nprint(x)",
+     "ans": "    print(x)",
+     "out": "5\n10",
+     "name": "变量作用域",
+     "tip": "想在函数里改全局变量要用 global 声明。",
+     "wrongs": [
+      "print(int(\"7\")+1)",
+      "print(\"a\\nb\")",
+      "print(sum([1,2,3]))"
+     ]
+    },
+    {
+     "code": "x=1\ndef f():\n    global x\n    x=2\nf()\n______",
+     "ans": "print(x)",
+     "out": "2",
+     "name": "变量作用域",
+     "tip": "想在函数里改全局变量要用 global 声明。",
+     "wrongs": [
+      "print(\"除数不能为 0\")",
+      "print(sum([1,2,3]))",
+      "print(\"a b c\".split())"
+     ]
+    },
+    {
+     "code": "______\nprint(\"a\\\\tb\")",
+     "ans": "print(\"a\\\\nb\")",
+     "out": "a\\nb\na\\tb",
+     "name": "转义字符基础",
+     "tip": "在字符串里写反斜杠本身要用 \\\\\\\\。",
+     "wrongs": [
+      "print(\"你好，Python\")",
+      "print(\"★\" * 5)",
+      "print(2)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(\"a\\\\nb\")",
+     "out": "a\\nb",
+     "name": "转义字符基础",
+     "tip": "在字符串里写反斜杠本身要用 \\\\\\\\。",
+     "wrongs": [
+      "print((lambda x:x+1)(4))",
+      "print(abs(3))",
+      "print(\"A\".isupper())"
+     ]
+    },
+    {
+     "code": "______\nprint(\"B\")",
+     "ans": "print(\"A\", end=\"\")",
+     "out": "AB",
+     "name": "print 的 end 参数",
+     "tip": "end 只影响当前这次 print。",
+     "wrongs": [
+      "print(\"abc\".find(\"b\"))",
+      "print(3 <= 3)",
+      "print(3 > 5 or 2 > 4)"
+     ]
+    },
+    {
+     "code": "______\nprint(2)",
+     "ans": "print(1,end=\"\")",
+     "out": "12",
+     "name": "print 的 end 参数",
+     "tip": "end 只影响当前这次 print。",
+     "wrongs": [
+      "print(sum([1,2,3]))",
+      "print(2<3<4)",
+      "print(True or 1/0)"
+     ]
+    },
+    {
+     "code": "a = 1\nb = a\na = 2\n______",
+     "ans": "print(a, b)",
+     "out": "2 1",
+     "name": "变量赋值顺序",
+     "tip": "b=a 是把当时 a 的值复制给 b，之后 a 变了 b 不变。",
+     "wrongs": [
+      "print(\"Abc\".islower())",
+      "print(sum([1,2,3]))",
+      "print(\"除数不能为 0\")"
+     ]
+    },
+    {
+     "code": "x=3\ny=x\nx=9\n______",
+     "ans": "print(y)",
+     "out": "3",
+     "name": "变量赋值顺序",
+     "tip": "b=a 是把当时 a 的值复制给 b，之后 a 变了 b 不变。",
+     "wrongs": [
+      "print(\"正偶数\")",
+      "print(\"-\" * 20)",
+      "print(0 and 5)"
+     ]
+    }
+   ],
+   "L3": []
+  },
+  {
+   "ch": 2,
+   "L1": [
+    {
+     "code": "a = 10\nb = -3\nprint(a, b, type(a))",
+     "out": "10 -3 <class 'int'>",
+     "name": "整数 int"
+    },
+    {
+     "code": "x = -5\nprint(type(x))",
+     "out": "<class 'int'>",
+     "name": "整数 int"
+    },
+    {
+     "code": "pi = 3.14\nprice = 9.9\nprint(pi + price, type(pi))",
+     "out": "13.040000000000001 <class 'float'>",
+     "name": "浮点数 float"
+    },
+    {
+     "code": "print(1.5+2.5)",
+     "out": "4.0",
+     "name": "浮点数 float"
+    },
+    {
+     "code": "s1 = 'hello'\ns2 = \"世界\"\nprint(s1, s2, type(s1))",
+     "out": "hello 世界 <class 'str'>",
+     "name": "字符串 str"
+    },
+    {
+     "code": "s=\"abc\"\nprint(len(s))",
+     "out": "3",
+     "name": "字符串 str"
+    },
+    {
+     "code": "print(3 > 2)\nprint(3 == 2)\nprint(type(True))",
+     "out": "True\nFalse\n<class 'bool'>",
+     "name": "布尔 bool"
+    },
+    {
+     "code": "print(5<3)",
+     "out": "False",
+     "name": "布尔 bool"
+    },
+    {
+     "code": "print(type(10))\nprint(type(3.5))\nprint(type(\"abc\"))\nprint(type(True))",
+     "out": "<class 'int'>\n<class 'float'>\n<class 'str'>\n<class 'bool'>",
+     "name": "type 查看类型"
+    },
+    {
+     "code": "print(type(\"x\"))",
+     "out": "<class 'str'>",
+     "name": "type 查看类型"
+    },
+    {
+     "code": "a = int(\"18\")\nb = int(3.9)\nprint(a, b)",
+     "out": "18 3",
+     "name": "int 转整数"
+    },
+    {
+     "code": "print(int(\"7\")+1)",
+     "out": "8",
+     "name": "int 转整数"
+    },
+    {
+     "code": "a = float(\"3.14\")\nb = float(5)\nprint(a, b)",
+     "out": "3.14 5.0",
+     "name": "float 转小数"
+    },
+    {
+     "code": "print(float(\"2.5\"))",
+     "out": "2.5",
+     "name": "float 转小数"
+    },
+    {
+     "code": "a = str(123)\nprint(a + \"个\")\nprint(type(a))",
+     "out": "123个\n<class 'str'>",
+     "name": "str 转字符串"
+    },
+    {
+     "code": "print(\"n=\"+str(9))",
+     "out": "n=9",
+     "name": "str 转字符串"
+    },
+    {
+     "code": "s = \"abc\"\ns2 = s.replace(\"a\", \"x\")\nprint(s, s2)",
+     "out": "abc xbc",
+     "name": "字符串不可变"
+    },
+    {
+     "code": "s=\"hi\"\nprint(s.upper())",
+     "out": "HI",
+     "name": "字符串不可变"
+    },
+    {
+     "code": "print(False and 1/0)\nprint(True or 1/0)",
+     "out": "False\nTrue",
+     "name": "布尔运算短路"
+    },
+    {
+     "code": "print(0 and 5)",
+     "out": "0",
+     "name": "布尔运算短路"
+    },
+    {
+     "code": "print(None == False)\nprint(bool(None), bool(False))",
+     "out": "False\nFalse False",
+     "name": "None 与 False 区别"
+    },
+    {
+     "code": "print(None is False)",
+     "out": "False",
+     "name": "None 与 False 区别"
+    },
+    {
+     "code": "age = 20\nprint(\"我\" + str(age) + \"岁\")\nprint(f\"我{age}岁\")",
+     "out": "我20岁\n我20岁",
+     "name": "数字转字符串拼接"
+    },
+    {
+     "code": "print(\"n\"+str(1))",
+     "out": "n1",
+     "name": "数字转字符串拼接"
+    }
+   ],
+   "L2": [
+    {
+     "code": "a = 10\nb = -3\n______",
+     "ans": "print(a, b, type(a))",
+     "out": "10 -3 <class 'int'>",
+     "name": "整数 int",
+     "tip": "10 和 10.0 不一样，后者是浮点数。",
+     "wrongs": [
+      "print(2 in [1,2,3])",
+      "print(\"a\" < \"b\")",
+      "print(\"AbC\".lower())"
+     ]
+    },
+    {
+     "code": "x = -5\n______",
+     "ans": "print(type(x))",
+     "out": "<class 'int'>",
+     "name": "整数 int",
+     "tip": "10 和 10.0 不一样，后者是浮点数。",
+     "wrongs": [
+      "print(1<2 and 2<3)",
+      "print(123)",
+      "print(abs(3))"
+     ]
+    },
+    {
+     "code": "pi = 3.14\nprice = 9.9\n______",
+     "ans": "print(pi + price, type(pi))",
+     "out": "13.040000000000001 <class 'float'>",
+     "name": "浮点数 float",
+     "tip": "浮点数运算可能有精度误差，比如 0.1+0.2 不等于 0.3。",
+     "wrongs": [
+      "print(sum([1,2,3]))",
+      "print(3 in [1,2,3])",
+      "print()"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(1.5+2.5)",
+     "out": "4.0",
+     "name": "浮点数 float",
+     "tip": "浮点数运算可能有精度误差，比如 0.1+0.2 不等于 0.3。",
+     "wrongs": [
+      "print(7 * 3)",
+      "print(f\"{3+5}=8\")",
+      "print(1,end=\"\")"
+     ]
+    },
+    {
+     "code": "s1 = 'hello'\ns2 = \"世界\"\n______",
+     "ans": "print(s1, s2, type(s1))",
+     "out": "hello 世界 <class 'str'>",
+     "name": "字符串 str",
+     "tip": "引号必须成对，且不能混用一半单一半双。",
+     "wrongs": [
+      "print(\"汪汪\")",
+      "print(7 * 3)",
+      "print(\"{}岁\".format(18))"
+     ]
+    },
+    {
+     "code": "s=\"abc\"\n______",
+     "ans": "print(len(s))",
+     "out": "3",
+     "name": "字符串 str",
+     "tip": "引号必须成对，且不能混用一半单一半双。",
+     "wrongs": [
+      "print()",
+      "print(\"出错\")",
+      "print(3 in [1,2,3])"
+     ]
+    },
+    {
+     "code": "print(3 > 2)\n______\nprint(type(True))",
+     "ans": "print(3 == 2)",
+     "out": "True\nFalse\n<class 'bool'>",
+     "name": "布尔 bool",
+     "tip": "True 和 False 首字母必须大写，写成 true 会报错。",
+     "wrongs": [
+      "print(\"A\\tB\")",
+      "print({1,2}&{2,3})",
+      "print(\"*\"*3)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(5<3)",
+     "out": "False",
+     "name": "布尔 bool",
+     "tip": "True 和 False 首字母必须大写，写成 true 会报错。",
+     "wrongs": [
+      "print(\"a-a\".replace(\"-\",\"+\"))",
+      "print(2 in {1,2,3})",
+      "print({1,2}&{2,3})"
+     ]
+    },
+    {
+     "code": "______\nprint(type(3.5))\nprint(type(\"abc\"))\nprint(type(True))",
+     "ans": "print(type(10))",
+     "out": "<class 'int'>\n<class 'float'>\n<class 'str'>\n<class 'bool'>",
+     "name": "type 查看类型",
+     "tip": "type 的结果本身也是个对象，直接打印会带 <class ...>。",
+     "wrongs": [
+      "print(list(range(1,10,2)))",
+      "print(7 * 3)",
+      "print(type(\"abc\"))"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(type(\"x\"))",
+     "out": "<class 'str'>",
+     "name": "type 查看类型",
+     "tip": "type 的结果本身也是个对象，直接打印会带 <class ...>。",
+     "wrongs": [
+      "print(bool(None), bool(False))",
+      "print(7 % 2)",
+      "print(len(\"hello\"))"
+     ]
+    },
+    {
+     "code": "a = int(\"18\")\nb = int(3.9)\n______",
+     "ans": "print(a, b)",
+     "out": "18 3",
+     "name": "int 转整数",
+     "tip": "int(\"3.9\") 会报错，因为字符串里带小数点转不了。",
+     "wrongs": [
+      "print(abs(-2.5))",
+      "print(\"hello world\".title())",
+      "print(type(\"x\"))"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(int(\"7\")+1)",
+     "out": "8",
+     "name": "int 转整数",
+     "tip": "int(\"3.9\") 会报错，因为字符串里带小数点转不了。",
+     "wrongs": [
+      "print(9//2, 9%2)",
+      "print(\"第一行\\n第二行\")",
+      "print((2 + 3) * 4)"
+     ]
+    },
+    {
+     "code": "a = float(\"3.14\")\nb = float(5)\n______",
+     "ans": "print(a, b)",
+     "out": "3.14 5.0",
+     "name": "float 转小数",
+     "tip": "转整数会得到 x.0 的形式，因为浮点类型必须带小数。",
+     "wrongs": [
+      "print(\"清理\")",
+      "print(sorted([\"bb\",\"a\"],key=len))",
+      "print(\"一定执行\")"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(float(\"2.5\"))",
+     "out": "2.5",
+     "name": "float 转小数",
+     "tip": "转整数会得到 x.0 的形式，因为浮点类型必须带小数。",
+     "wrongs": [
+      "print(\"正奇数\")",
+      "print(set([1,1,2]))",
+      "print(list(range(1,10,2)))"
+     ]
+    },
+    {
+     "code": "a = str(123)\nprint(a + \"个\")\n______",
+     "ans": "print(type(a))",
+     "out": "123个\n<class 'str'>",
+     "name": "str 转字符串",
+     "tip": "想和数字拼接时，先把数字 str() 一下。",
+     "wrongs": [
+      "print(\"5\".rjust(3))",
+      "print(a + \"个\")",
+      "print(\"正奇数\")"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(\"n=\"+str(9))",
+     "out": "n=9",
+     "name": "str 转字符串",
+     "tip": "想和数字拼接时，先把数字 str() 一下。",
+     "wrongs": [
+      "print(\"abc\"[::-1])",
+      "print(\"a\" < \"b\")",
+      "print(\"及格区间\")"
+     ]
+    },
+    {
+     "code": "s = \"abc\"\ns2 = s.replace(\"a\", \"x\")\n______",
+     "ans": "print(s, s2)",
+     "out": "abc xbc",
+     "name": "字符串不可变",
+     "tip": "想逐个字符修改，先转成列表，改完再 join 回去。",
+     "wrongs": [
+      "print(set([1,1,2]))",
+      "print(\"一定执行\")",
+      "print(3 > 2 and 5 > 4)"
+     ]
+    },
+    {
+     "code": "s=\"hi\"\n______",
+     "ans": "print(s.upper())",
+     "out": "HI",
+     "name": "字符串不可变",
+     "tip": "想逐个字符修改，先转成列表，改完再 join 回去。",
+     "wrongs": [
+      "print((lambda x:x+1)(4))",
+      "print(100)",
+      "print(sorted([2,1]))"
+     ]
+    },
+    {
+     "code": "______\nprint(True or 1/0)",
+     "ans": "print(False and 1/0)",
+     "out": "False\nTrue",
+     "name": "布尔运算短路",
+     "tip": "短路特性可以用来避免错误，比如判断分母不为 0 再相除。",
+     "wrongs": [
+      "print(1>2 or 3>2)",
+      "print(list(range(3,0,-1)))",
+      "print(\"a-b\".partition(\"-\"))"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(0 and 5)",
+     "out": "0",
+     "name": "布尔运算短路",
+     "tip": "短路特性可以用来避免错误，比如判断分母不为 0 再相除。",
+     "wrongs": [
+      "print(\"优秀或不及格\")",
+      "print(\"abc\".islower())",
+      "print([1,2,3][::-1])"
+     ]
+    },
+    {
+     "code": "print(None == False)\n______",
+     "ans": "print(bool(None), bool(False))",
+     "out": "False\nFalse False",
+     "name": "None 与 False 区别",
+     "tip": "判断一个值到底是不是 None 要用 is None。",
+     "wrongs": [
+      "print(\"*\", end=\"\")",
+      "print(round(0.1 + 0.2, 2))",
+      "print(7 / 2)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(None is False)",
+     "out": "False",
+     "name": "None 与 False 区别",
+     "tip": "判断一个值到底是不是 None 要用 is None。",
+     "wrongs": [
+      "print(\"ok\")",
+      "print(7 - 3)",
+      "print(\"123\".isdigit())"
+     ]
+    },
+    {
+     "code": "age = 20\n______\nprint(f\"我{age}岁\")",
+     "ans": "print(\"我\" + str(age) + \"岁\")",
+     "out": "我20岁\n我20岁",
+     "name": "数字转字符串拼接",
+     "tip": "推荐用 f-string，更简洁也不容易出错。",
+     "wrongs": [
+      "print(3 + 5)",
+      "print(2+3*2)",
+      "print(\"#\",end=\"\")"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(\"n\"+str(1))",
+     "out": "n1",
+     "name": "数字转字符串拼接",
+     "tip": "推荐用 f-string，更简洁也不容易出错。",
+     "wrongs": [
+      "print(2+3*2)",
+      "print(\"汪汪\")",
+      "print(\"{}岁\".format(18))"
+     ]
+    }
+   ],
+   "L3": []
+  },
+  {
+   "ch": 3,
+   "L1": [
+    {
+     "code": "print(7 + 3)\nprint(7 - 3)\nprint(7 * 3)\nprint(7 / 2)",
+     "out": "10\n4\n21\n3.5",
+     "name": "算术运算"
+    },
+    {
+     "code": "print(10/4)",
+     "out": "2.5",
+     "name": "算术运算"
+    },
+    {
+     "code": "print(7 // 2)\nprint(7 % 2)\nprint(8 % 2)",
+     "out": "3\n1\n0",
+     "name": "整除与取余"
+    },
+    {
+     "code": "print(9//2, 9%2)",
+     "out": "4 1",
+     "name": "整除与取余"
+    },
+    {
+     "code": "print(2 ** 3)\nprint(2 + 3 * 4)\nprint((2 + 3) * 4)",
+     "out": "8\n14\n20",
+     "name": "幂运算与优先级"
+    },
+    {
+     "code": "print(3**2)",
+     "out": "9",
+     "name": "幂运算与优先级"
+    },
+    {
+     "code": "print(3 > 2)\nprint(3 <= 3)\nprint(3 == 3)\nprint(3 != 3)",
+     "out": "True\nTrue\nTrue\nFalse",
+     "name": "比较运算"
+    },
+    {
+     "code": "print(2>=2)",
+     "out": "True",
+     "name": "比较运算"
+    },
+    {
+     "code": "print(3 > 2 and 5 > 4)\nprint(3 > 2 and 5 < 4)",
+     "out": "True\nFalse",
+     "name": "逻辑运算 and"
+    },
+    {
+     "code": "print(1<2 and 2<3)",
+     "out": "True",
+     "name": "逻辑运算 and"
+    },
+    {
+     "code": "print(3 > 5 or 2 < 4)\nprint(3 > 5 or 2 > 4)",
+     "out": "True\nFalse",
+     "name": "逻辑运算 or"
+    },
+    {
+     "code": "print(1>2 or 3>2)",
+     "out": "True",
+     "name": "逻辑运算 or"
+    },
+    {
+     "code": "print(not True)\nprint(not (3 > 5))",
+     "out": "False\nTrue",
+     "name": "逻辑运算 not"
+    },
+    {
+     "code": "print(not False)",
+     "out": "True",
+     "name": "逻辑运算 not"
+    },
+    {
+     "code": "n = 5\nn += 3\nn *= 2\nprint(n)",
+     "out": "16",
+     "name": "赋值运算 +="
+    },
+    {
+     "code": "x=1\nx+=2\nprint(x)",
+     "out": "3",
+     "name": "赋值运算 +="
+    },
+    {
+     "code": "print(\"a\" < \"b\")\nprint(\"abc\" < \"abd\")",
+     "out": "True\nTrue",
+     "name": "字符串比较"
+    },
+    {
+     "code": "print(\"a\"<\"b\")",
+     "out": "True",
+     "name": "字符串比较"
+    },
+    {
+     "code": "for n in [2, 3]:\n    if n % 2 == 0:\n        print(n, \"偶数\")\n    else:\n        print(n, \"奇数\")",
+     "out": "2 偶数\n3 奇数",
+     "name": "整除判断奇偶"
+    },
+    {
+     "code": "print(4%2==0)",
+     "out": "True",
+     "name": "整除判断奇偶"
+    },
+    {
+     "code": "print(0.1 + 0.2)\nprint(round(0.1 + 0.2, 2))",
+     "out": "0.30000000000000004\n0.3",
+     "name": "浮点数精度问题"
+    },
+    {
+     "code": "print(0.1+0.2==0.3)",
+     "out": "False",
+     "name": "浮点数精度问题"
+    },
+    {
+     "code": "print((1 + 2) * 3)\nprint(1 + 2 * 3)\nprint(2 ** 3 ** 2)",
+     "out": "9\n7\n512",
+     "name": "运算优先级练习"
+    },
+    {
+     "code": "print(2+3*2)",
+     "out": "8",
+     "name": "运算优先级练习"
+    },
+    {
+     "code": "x = 5\nprint(1 < x < 10)\nprint(1 < x < 3)",
+     "out": "True\nFalse",
+     "name": "比较运算链式"
+    },
+    {
+     "code": "print(2<3<4)",
+     "out": "True",
+     "name": "比较运算链式"
+    }
+   ],
+   "L2": [
+    {
+     "code": "print(7 + 3)\nprint(7 - 3)\nprint(7 * 3)\n______",
+     "ans": "print(7 / 2)",
+     "out": "10\n4\n21\n3.5",
+     "name": "算术运算",
+     "tip": "7/2 结果是 3.5 不是 3，想要整除要用 //。",
+     "wrongs": [
+      "print(\"hello world\".title())",
+      "print(10/4)",
+      "print(0.1 + 0.2)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(10/4)",
+     "out": "2.5",
+     "name": "算术运算",
+     "tip": "7/2 结果是 3.5 不是 3，想要整除要用 //。",
+     "wrongs": [
+      "print({1,2}&{2,3})",
+      "print(\"A\\tB\")",
+      "print(3 > 5 or 2 > 4)"
+     ]
+    },
+    {
+     "code": "print(7 // 2)\nprint(7 % 2)\n______",
+     "ans": "print(8 % 2)",
+     "out": "3\n1\n0",
+     "name": "整除与取余",
+     "tip": "负数整除是向下取整，比如 -7//2 得 -4。",
+     "wrongs": [
+      "print(2 + 3 * 4)",
+      "print(3**2)",
+      "print(\"A\", end=\"\")"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(9//2, 9%2)",
+     "out": "4 1",
+     "name": "整除与取余",
+     "tip": "负数整除是向下取整，比如 -7//2 得 -4。",
+     "wrongs": [
+      "print(list(set([1,1,2])))",
+      "print(None is False)",
+      "print(\"转换失败，请输入数字\")"
+     ]
+    },
+    {
+     "code": "print(2 ** 3)\n______\nprint((2 + 3) * 4)",
+     "ans": "print(2 + 3 * 4)",
+     "out": "8\n14\n20",
+     "name": "幂运算与优先级",
+     "tip": "不确定优先级时，老老实实加括号最保险。",
+     "wrongs": [
+      "print(\"除数不能为0\")",
+      "print(len([1,2,3]))",
+      "print(\" x \".strip())"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(3**2)",
+     "out": "9",
+     "name": "幂运算与优先级",
+     "tip": "不确定优先级时，老老实实加括号最保险。",
+     "wrongs": [
+      "print(2 ** 3)",
+      "print(bool(None), bool(False))",
+      "print(abs(-2.5))"
+     ]
+    },
+    {
+     "code": "print(3 > 2)\nprint(3 <= 3)\n______\nprint(3 != 3)",
+     "ans": "print(3 == 3)",
+     "out": "True\nTrue\nTrue\nFalse",
+     "name": "比较运算",
+     "tip": "判断是否相等用两个等号 ==，一个等号是赋值。",
+     "wrongs": [
+      "print(\"优秀或不及格\")",
+      "print(2 + 3 * 4)",
+      "print(\"{}!\".format(\"hi\"))"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(2>=2)",
+     "out": "True",
+     "name": "比较运算",
+     "tip": "判断是否相等用两个等号 ==，一个等号是赋值。",
+     "wrongs": [
+      "print(\"正奇数\")",
+      "print(\"转换失败，请输入数字\")",
+      "print(\"Hello\")"
+     ]
+    },
+    {
+     "code": "print(3 > 2 and 5 > 4)\n______",
+     "ans": "print(3 > 2 and 5 < 4)",
+     "out": "True\nFalse",
+     "name": "逻辑运算 and",
+     "tip": "and 要求所有条件都满足，一个不满足整体就是 False。",
+     "wrongs": [
+      "print(3 <= 3)",
+      "print(7 % 2)",
+      "print(\"hello WORLD\".capitalize())"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(1<2 and 2<3)",
+     "out": "True",
+     "name": "逻辑运算 and",
+     "tip": "and 要求所有条件都满足，一个不满足整体就是 False。",
+     "wrongs": [
+      "print((2 + 3) * 4)",
+      "print(\"a\\nb\")",
+      "print(type(10))"
+     ]
+    },
+    {
+     "code": "print(3 > 5 or 2 < 4)\n______",
+     "ans": "print(3 > 5 or 2 > 4)",
+     "out": "True\nFalse",
+     "name": "逻辑运算 or",
+     "tip": "or 只要一个满足就成立，别和 and 弄混。",
+     "wrongs": [
+      "print(7 + 3)",
+      "print(\"及格区间\")",
+      "print(\"abc\".capitalize())"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(1>2 or 3>2)",
+     "out": "True",
+     "name": "逻辑运算 or",
+     "tip": "or 只要一个满足就成立，别和 and 弄混。",
+     "wrongs": [
+      "print(abs(-2.5))",
+      "print(\"A\\tB\")",
+      "print(\"偶\")"
+     ]
+    },
+    {
+     "code": "______\nprint(not (3 > 5))",
+     "ans": "print(not True)",
+     "out": "False\nTrue",
+     "name": "逻辑运算 not",
+     "tip": "not 后面跟一个条件，注意加括号让意思清楚。",
+     "wrongs": [
+      "print(\"A\")",
+      "print(7 // 2)",
+      "print(100)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(not False)",
+     "out": "True",
+     "name": "逻辑运算 not",
+     "tip": "not 后面跟一个条件，注意加括号让意思清楚。",
+     "wrongs": [
+      "print(f\"{3+5}=8\")",
+      "print(3 > 5 or 2 > 4)",
+      "print(abs(-5))"
+     ]
+    },
+    {
+     "code": "n = 5\nn += 3\nn *= 2\n______",
+     "ans": "print(n)",
+     "out": "16",
+     "name": "赋值运算 +=",
+     "tip": "先算 n=8，再 n=16；这些运算符要贴在等号前面。",
+     "wrongs": [
+      "print(\"a\" + str(5))",
+      "print(\"{}!\".format(\"hi\"))",
+      "print(\"*\"*3)"
+     ]
+    },
+    {
+     "code": "x=1\nx+=2\n______",
+     "ans": "print(x)",
+     "out": "3",
+     "name": "赋值运算 +=",
+     "tip": "先算 n=8，再 n=16；这些运算符要贴在等号前面。",
+     "wrongs": [
+      "print(\"你好\")",
+      "print(3 > 2)",
+      "print(1)  # 行尾注释"
+     ]
+    },
+    {
+     "code": "print(\"a\" < \"b\")\n______",
+     "ans": "print(\"abc\" < \"abd\")",
+     "out": "True\nTrue",
+     "name": "字符串比较",
+     "tip": "比较的是字典序；\"10\" < \"2\" 是 True，因为先比字符 '1' 和 '2'。",
+     "wrongs": [
+      "print([1,1,2].count(1))",
+      "print(max([3,9,2]))",
+      "print(\"及格区间\")"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(\"a\"<\"b\")",
+     "out": "True",
+     "name": "字符串比较",
+     "tip": "比较的是字典序；\"10\" < \"2\" 是 True，因为先比字符 '1' 和 '2'。",
+     "wrongs": [
+      "print(1,2,3,sep=\",\")",
+      "print(list(range(2,6)))",
+      "print(\"有名字\")"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(4%2==0)",
+     "out": "True",
+     "name": "整除判断奇偶",
+     "tip": "== 是比较，= 是赋值，别写错。",
+     "wrongs": [
+      "print(bool(None), bool(False))",
+      "print(abs(3))",
+      "print(\"AbC\".lower())"
+     ]
+    },
+    {
+     "code": "print(0.1 + 0.2)\n______",
+     "ans": "print(round(0.1 + 0.2, 2))",
+     "out": "0.30000000000000004\n0.3",
+     "name": "浮点数精度问题",
+     "tip": "比较浮点数是否相等时，不要用 ==，应判断差值是否小于很小的数。",
+     "wrongs": [
+      "print(\"1 2\".split())",
+      "print(0.1+0.2==0.3)",
+      "print(\"n\"+str(1))"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(0.1+0.2==0.3)",
+     "out": "False",
+     "name": "浮点数精度问题",
+     "tip": "比较浮点数是否相等时，不要用 ==，应判断差值是否小于很小的数。",
+     "wrongs": [
+      "print(\" x \".strip())",
+      "print(8 % 2)",
+      "print(\"abc\"[1:])"
+     ]
+    },
+    {
+     "code": "print((1 + 2) * 3)\nprint(1 + 2 * 3)\n______",
+     "ans": "print(2 ** 3 ** 2)",
+     "out": "9\n7\n512",
+     "name": "运算优先级练习",
+     "tip": "幂运算 ** 是从右往左结合的，2**3**2 等于 2**(3**2)。",
+     "wrongs": [
+      "print((lambda: (1,2))())",
+      "print(None is None)",
+      "print(\"a\"<\"b\")"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(2+3*2)",
+     "out": "8",
+     "name": "运算优先级练习",
+     "tip": "幂运算 ** 是从右往左结合的，2**3**2 等于 2**(3**2)。",
+     "wrongs": [
+      "print(round(0.1 + 0.2, 2))",
+      "print(\"除数不能为0\")",
+      "print(sum([1,2,3]))"
+     ]
+    },
+    {
+     "code": "x = 5\nprint(1 < x < 10)\n______",
+     "ans": "print(1 < x < 3)",
+     "out": "True\nFalse",
+     "name": "比较运算链式",
+     "tip": "链式比较比写 and 更简洁，数学上也更直观。",
+     "wrongs": [
+      "print(\"偶\")",
+      "print(\"可以构成三角形\")",
+      "print(4%2==0)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(2<3<4)",
+     "out": "True",
+     "name": "比较运算链式",
+     "tip": "链式比较比写 and 更简洁，数学上也更直观。",
+     "wrongs": [
+      "print(\"a-b\".partition(\"-\"))",
+      "print(1)  # 行尾注释",
+      "print(\"不换行\", end=\"!\")"
+     ]
+    }
+   ],
+   "L3": []
+  },
+  {
+   "ch": 4,
+   "L1": [
+    {
+     "code": "age = 18\nif age >= 18:\n    print(\"成年了\")",
+     "out": "成年了",
+     "name": "if 基本"
+    },
+    {
+     "code": "x=5\nif x>3:\n    print(\"大\")",
+     "out": "大",
+     "name": "if 基本"
+    },
+    {
+     "code": "age = 15\nif age >= 18:\n    print(\"成年\")\nelse:\n    print(\"未成年\")",
+     "out": "未成年",
+     "name": "if else"
+    },
+    {
+     "code": "x=1\nif x>3:\n    print(\"大\")\nelse:\n    print(\"小\")",
+     "out": "小",
+     "name": "if else"
+    },
+    {
+     "code": "score = 85\nif score >= 90:\n    print(\"优秀\")\nelif score >= 60:\n    print(\"及格\")\nelse:\n    print(\"不及格\")",
+     "out": "及格",
+     "name": "if elif else"
+    },
+    {
+     "code": "x=70\nif x>=90:\n    print(\"A\")\nelif x>=60:\n    print(\"B\")\nelse:\n    print(\"C\")",
+     "out": "B",
+     "name": "if elif else"
+    },
+    {
+     "code": "x = 5\nif x > 0:\n    if x % 2 == 0:\n        print(\"正偶数\")\n    else:\n        print(\"正奇数\")",
+     "out": "正奇数",
+     "name": "条件嵌套"
+    },
+    {
+     "code": "x=4\nif x>0:\n    if x%2==0:\n        print(\"偶\")",
+     "out": "偶",
+     "name": "条件嵌套"
+    },
+    {
+     "code": "s = \"hello\"\nprint(\"h\" in s)\nprint(\"z\" in s)\nprint(\"z\" not in s)",
+     "out": "True\nFalse\nTrue",
+     "name": "in 判断包含"
+    },
+    {
+     "code": "print(2 in [1,2,3])",
+     "out": "True",
+     "name": "in 判断包含"
+    },
+    {
+     "code": "age = 20\nmsg = \"成年\" if age >= 18 else \"未成年\"\nprint(msg)",
+     "out": "成年",
+     "name": "三元表达式"
+    },
+    {
+     "code": "x=3\nprint(\"奇\" if x%2 else \"偶\")",
+     "out": "奇",
+     "name": "三元表达式"
+    },
+    {
+     "code": "nums = [1, 2, 3]\nprint(2 in nums)\nprint(9 in nums)",
+     "out": "True\nFalse",
+     "name": "列表 in 判断"
+    },
+    {
+     "code": "print(3 in [1,2,3])",
+     "out": "True",
+     "name": "列表 in 判断"
+    },
+    {
+     "code": "name = \"小明\"\nif name:\n    print(\"有名字\")\n    if name == \"小明\":\n        print(\"是小明\")",
+     "out": "有名字\n是小明",
+     "name": "if 判断字符串"
+    },
+    {
+     "code": "if \"\":\n    print(\"a\")\nelse:\n    print(\"b\")",
+     "out": "b",
+     "name": "if 判断字符串"
+    },
+    {
+     "code": "score = 75\nif 60 <= score < 100:\n    print(\"及格区间\")\n    if score > 90 or score < 60:\n        print(\"优秀或不及格\")",
+     "out": "及格区间",
+     "name": "多重条件判断"
+    },
+    {
+     "code": "x=5\nif x>0 and x<10:\n    print(\"ok\")",
+     "out": "ok",
+     "name": "多重条件判断"
+    },
+    {
+     "code": "a, b, c = 3, 4, 5\nif a+b>c and a+c>b and b+c>a:\n    print(\"可以构成三角形\")\nelse:\n    print(\"不行\")",
+     "out": "可以构成三角形",
+     "name": "判断能否构成三角形"
+    }
+   ],
+   "L2": [
+    {
+     "code": "s = \"hello\"\nprint(\"h\" in s)\n______\nprint(\"z\" not in s)",
+     "ans": "print(\"z\" in s)",
+     "out": "True\nFalse\nTrue",
+     "name": "in 判断包含",
+     "tip": "in 区分大小写，\"H\" in \"hello\" 是 False。",
+     "wrongs": [
+      "print(1>2 or 3>2)",
+      "print(\"*\"*3)",
+      "print(3**2)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(2 in [1,2,3])",
+     "out": "True",
+     "name": "in 判断包含",
+     "tip": "in 区分大小写，\"H\" in \"hello\" 是 False。",
+     "wrongs": [
+      "print(type(10))",
+      "print(123)",
+      "print(list(range(2,6)))"
+     ]
+    },
+    {
+     "code": "age = 20\nmsg = \"成年\" if age >= 18 else \"未成年\"\n______",
+     "ans": "print(msg)",
+     "out": "成年",
+     "name": "三元表达式",
+     "tip": "别滥用，太复杂的判断写普通 if 更清楚。",
+     "wrongs": [
+      "print(3 > 2 and 5 > 4)",
+      "print(\"abc\".capitalize())",
+      "print(\"hi\"*2)"
+     ]
+    },
+    {
+     "code": "x=3\n______",
+     "ans": "print(\"奇\" if x%2 else \"偶\")",
+     "out": "奇",
+     "name": "三元表达式",
+     "tip": "别滥用，太复杂的判断写普通 if 更清楚。",
+     "wrongs": [
+      "print(not (3 > 5))",
+      "print(7 - 3)",
+      "print({1,2}^{2,3})"
+     ]
+    },
+    {
+     "code": "nums = [1, 2, 3]\n______\nprint(9 in nums)",
+     "ans": "print(2 in nums)",
+     "out": "True\nFalse",
+     "name": "列表 in 判断",
+     "tip": "in 对列表是逐个比较，对大列表效率较低，集合更适合频繁查找。",
+     "wrongs": [
+      "print(\"正偶数\")",
+      "print(round(3.6))",
+      "print(not True)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(3 in [1,2,3])",
+     "out": "True",
+     "name": "列表 in 判断",
+     "tip": "in 对列表是逐个比较，对大列表效率较低，集合更适合频繁查找。",
+     "wrongs": [
+      "print(\"一定执行\")",
+      "print(7 + 3)",
+      "print(1)  # 行尾注释"
+     ]
+    }
+   ],
+   "L3": []
+  },
+  {
+   "ch": 5,
+   "L1": [
+    {
+     "code": "for i in range(3):\n    print(i)",
+     "out": "0\n1\n2",
+     "name": "for 循环"
+    },
+    {
+     "code": "for i in range(2):\n    print(i)",
+     "out": "0\n1",
+     "name": "for 循环"
+    },
+    {
+     "code": "print(list(range(5)))\nprint(list(range(2,6)))\nprint(list(range(1,10,2)))",
+     "out": "[0, 1, 2, 3, 4]\n[2, 3, 4, 5]\n[1, 3, 5, 7, 9]",
+     "name": "range 用法"
+    },
+    {
+     "code": "print(list(range(3)))",
+     "out": "[0, 1, 2]",
+     "name": "range 用法"
+    },
+    {
+     "code": "for ch in \"abc\":\n    print(ch)",
+     "out": "a\nb\nc",
+     "name": "for 遍历字符串"
+    },
+    {
+     "code": "for c in \"Hi\":\n    print(c)",
+     "out": "H\ni",
+     "name": "for 遍历字符串"
+    },
+    {
+     "code": "n = 3\nwhile n > 0:\n    print(n)\n    n = n - 1",
+     "out": "3\n2\n1",
+     "name": "while 循环"
+    },
+    {
+     "code": "n=2\nwhile n:\n    print(n)\n    n-=1",
+     "out": "2\n1",
+     "name": "while 循环"
+    },
+    {
+     "code": "for i in range(10):\n    if i == 3:\n        break\n    print(i)",
+     "out": "0\n1\n2",
+     "name": "break"
+    },
+    {
+     "code": "for i in range(5):\n    if i==2: break\n    print(i)",
+     "out": "0\n1",
+     "name": "break"
+    },
+    {
+     "code": "for i in range(5):\n    if i == 2:\n        continue\n    print(i)",
+     "out": "0\n1\n3\n4",
+     "name": "continue"
+    },
+    {
+     "code": "for i in range(3):\n    if i==1: continue\n    print(i)",
+     "out": "0\n2",
+     "name": "continue"
+    },
+    {
+     "code": "total = 0\nfor i in range(1, 5):\n    total = total + i\nprint(total)",
+     "out": "10",
+     "name": "累加求和"
+    },
+    {
+     "code": "s=0\nfor i in range(1,4):\n    s+=i\nprint(s)",
+     "out": "6",
+     "name": "累加求和"
+    },
+    {
+     "code": "for i in range(3):\n    for j in range(3):\n        print(\"*\", end=\"\")\n    print()",
+     "out": "***\n***\n***",
+     "name": "嵌套循环"
+    },
+    {
+     "code": "for i in range(2):\n    for j in range(2):\n        print(\"#\",end=\"\")\n    print()",
+     "out": "##\n##",
+     "name": "嵌套循环"
+    },
+    {
+     "code": "print(\"{}岁\".format(18))\nprint(\"{}-{}\".format(\"a\", \"b\"))",
+     "out": "18岁\na-b",
+     "name": "字符串格式化 format"
+    },
+    {
+     "code": "print(\"{}!\".format(\"hi\"))",
+     "out": "hi!",
+     "name": "字符串格式化 format"
+    },
+    {
+     "code": "total = 0\ni = 1\nwhile i <= 5:\n    total += i\n    i += 1\nprint(total)",
+     "out": "15",
+     "name": "while 求累加"
+    },
+    {
+     "code": "n=3\ns=0\nwhile n:\n    s+=n\n    n-=1\nprint(s)",
+     "out": "6",
+     "name": "while 求累加"
+    },
+    {
+     "code": "d = {\"a\": 1, \"b\": 2}\nfor k in d:\n    print(k, d[k])",
+     "out": "a 1\nb 2",
+     "name": "for 遍历字典 keys"
+    },
+    {
+     "code": "d={\"x\":1}\nfor k in d:\n    print(k)",
+     "out": "x",
+     "name": "for 遍历字典 keys"
+    },
+    {
+     "code": "for i in range(3, 0, -1):\n    print(i)",
+     "out": "3\n2\n1",
+     "name": "range 反向遍历"
+    },
+    {
+     "code": "print(list(range(3,0,-1)))",
+     "out": "[3, 2, 1]",
+     "name": "range 反向遍历"
+    },
+    {
+     "code": "for i in range(3):\n    print(i)\nelse:\n    print(\"循环自然结束\")",
+     "out": "0\n1\n2\n循环自然结束",
+     "name": "循环中的 else"
+    },
+    {
+     "code": "n = 3\nfor i in range(1, n+1):\n    print(\"*\" * i)",
+     "out": "*\n**\n***",
+     "name": "打印菱形图案"
+    },
+    {
+     "code": "print(\"*\"*3)",
+     "out": "***",
+     "name": "打印菱形图案"
+    },
+    {
+     "code": "n = 5\nresult = 1\nfor i in range(1, n+1):\n    result *= i\nprint(result)",
+     "out": "120",
+     "name": "求阶乘"
+    }
+   ],
+   "L2": [
+    {
+     "code": "______\nprint(list(range(2,6)))\nprint(list(range(1,10,2)))",
+     "ans": "print(list(range(5)))",
+     "out": "[0, 1, 2, 3, 4]\n[2, 3, 4, 5]\n[1, 3, 5, 7, 9]",
+     "name": "range 用法",
+     "tip": "range 本身不直接显示，用 list() 包起来才能看到内容。",
+     "wrongs": [
+      "print(sum([1,2,3]))",
+      "print(\"a\"<\"b\")",
+      "print(not False)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(list(range(3)))",
+     "out": "[0, 1, 2]",
+     "name": "range 用法",
+     "tip": "range 本身不直接显示，用 list() 包起来才能看到内容。",
+     "wrongs": [
+      "print(8 % 2)",
+      "print(\"未成年\")",
+      "print(\"看我\")  # 行尾也是注释"
+     ]
+    },
+    {
+     "code": "for i in range(10):\n    if i == 3:\n        break\n______",
+     "ans": "    print(i)",
+     "out": "0\n1\n2",
+     "name": "break",
+     "tip": "break 只跳出最近的一层循环。",
+     "wrongs": [
+      "print(type(\"x\"))",
+      "print(\"abc\"[1:])",
+      "print(\"*\" * i)"
+     ]
+    },
+    {
+     "code": "for i in range(5):\n    if i==2: break\n______",
+     "ans": "    print(i)",
+     "out": "0\n1",
+     "name": "break",
+     "tip": "break 只跳出最近的一层循环。",
+     "wrongs": [
+      "print(\" \".isspace())",
+      "print(max([1,5,2]))",
+      "print(type(\"abc\"))"
+     ]
+    },
+    {
+     "code": "for i in range(5):\n    if i == 2:\n        continue\n______",
+     "ans": "    print(i)",
+     "out": "0\n1\n3\n4",
+     "name": "continue",
+     "tip": "continue 是跳过这一次，不是结束整个循环，别和 break 混。",
+     "wrongs": [
+      "print(\"abc\"[::-1])",
+      "print(\"第一行\\n第二行\")",
+      "print(\"*\"*3)"
+     ]
+    },
+    {
+     "code": "for i in range(3):\n    if i==1: continue\n______",
+     "ans": "    print(i)",
+     "out": "0\n2",
+     "name": "continue",
+     "tip": "continue 是跳过这一次，不是结束整个循环，别和 break 混。",
+     "wrongs": [
+      "print(1)  # 行尾注释",
+      "print([x for x in range(3)])",
+      "print(\"1 2\".split())"
+     ]
+    },
+    {
+     "code": "total = 0\nfor i in range(1, 5):\n    total = total + i\n______",
+     "ans": "print(total)",
+     "out": "10",
+     "name": "累加求和",
+     "tip": "累加变量要在循环外先初始化为 0。",
+     "wrongs": [
+      "print(7 % 2)",
+      "print(\"他说\\\"你好\\\"\")",
+      "print(\"成年了\")"
+     ]
+    },
+    {
+     "code": "s=0\nfor i in range(1,4):\n    s+=i\n______",
+     "ans": "print(s)",
+     "out": "6",
+     "name": "累加求和",
+     "tip": "累加变量要在循环外先初始化为 0。",
+     "wrongs": [
+      "print(7 * 3)",
+      "print(\"{}-{}\".format(\"a\", \"b\"))",
+      "print(\"清理\")"
+     ]
+    },
+    {
+     "code": "for i in range(3):\n    for j in range(3):\n        print(\"*\", end=\"\")\n______",
+     "ans": "    print()",
+     "out": "***\n***\n***",
+     "name": "嵌套循环",
+     "tip": "内层循环每次都会完整跑一遍，注意 end=\"\" 防止换行。",
+     "wrongs": [
+      "print(set([1,1,2]))",
+      "print(\"优秀或不及格\")",
+      "print(list(range(2,6)))"
+     ]
+    },
+    {
+     "code": "for i in range(2):\n    for j in range(2):\n        print(\"#\",end=\"\")\n______",
+     "ans": "    print()",
+     "out": "##\n##",
+     "name": "嵌套循环",
+     "tip": "内层循环每次都会完整跑一遍，注意 end=\"\" 防止换行。",
+     "wrongs": [
+      "print(\"=\"*3)",
+      "print(\"hello WORLD\".capitalize())",
+      "print(\"n\"+str(1))"
+     ]
+    },
+    {
+     "code": "print(\"{}岁\".format(18))\n______",
+     "ans": "print(\"{}-{}\".format(\"a\", \"b\"))",
+     "out": "18岁\na-b",
+     "name": "字符串格式化 format",
+     "tip": "新代码更推荐 f-string，format 在老代码里常见，要看得懂。",
+     "wrongs": [
+      "print(\"不行\")",
+      "print(\"一定执行\")",
+      "print(2 in {1,2,3})"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(\"{}!\".format(\"hi\"))",
+     "out": "hi!",
+     "name": "字符串格式化 format",
+     "tip": "新代码更推荐 f-string，format 在老代码里常见，要看得懂。",
+     "wrongs": [
+      "print(\"a\")",
+      "print(\"abc\"[::-1])",
+      "print(\"a.py\".endswith((\".py\",\".js\")))"
+     ]
+    },
+    {
+     "code": "total = 0\ni = 1\nwhile i <= 5:\n    total += i\n    i += 1\n______",
+     "ans": "print(total)",
+     "out": "15",
+     "name": "while 求累加",
+     "tip": "while 循环要手动更新计数变量，忘了会死循环。",
+     "wrongs": [
+      "print(7 % 2)",
+      "print(len(\"hello\"))",
+      "print(max([3,9,2]))"
+     ]
+    },
+    {
+     "code": "n=3\ns=0\nwhile n:\n    s+=n\n    n-=1\n______",
+     "ans": "print(s)",
+     "out": "6",
+     "name": "while 求累加",
+     "tip": "while 循环要手动更新计数变量，忘了会死循环。",
+     "wrongs": [
+      "print(2 ** 3 ** 2)",
+      "print(\"成年\")",
+      "print(3 > 2)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(list(range(3,0,-1)))",
+     "out": "[3, 2, 1]",
+     "name": "range 反向遍历",
+     "tip": "步长为负数时，起始值要大于结束值，否则循环不执行。",
+     "wrongs": [
+      "print(\"abc\"[1:])",
+      "print(\"=\"*3)",
+      "print(type(\"x\"))"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(\"*\"*3)",
+     "out": "***",
+     "name": "打印菱形图案",
+     "tip": "字符串乘法配合循环能快速生成重复字符。",
+     "wrongs": [
+      "print([x for x in range(3)])",
+      "print(7 - 3)",
+      "print(sorted([\"bb\",\"a\"],key=len))"
+     ]
+    },
+    {
+     "code": "n = 5\nresult = 1\nfor i in range(1, n+1):\n    result *= i\n______",
+     "ans": "print(result)",
+     "out": "120",
+     "name": "求阶乘",
+     "tip": "累乘变量初始值必须是 1，不是 0。",
+     "wrongs": [
+      "print(\"a b\".isspace())",
+      "print(None is None)",
+      "print({x:x for x in range(2)})"
+     ]
+    }
+   ],
+   "L3": []
+  },
+  {
+   "ch": 6,
+   "L1": [
+    {
+     "code": "nums = [1, 2, 3]\nnames = [\"小明\", \"小红\"]\nempty = []\nprint(nums)",
+     "out": "[1, 2, 3]",
+     "name": "列表创建"
+    },
+    {
+     "code": "a=[1,2]\nprint(a)",
+     "out": "[1, 2]",
+     "name": "列表创建"
+    },
+    {
+     "code": "nums = [10, 20, 30]\nprint(nums[0])\nprint(nums[2])\nprint(nums[-1])",
+     "out": "10\n30\n30",
+     "name": "列表索引"
+    },
+    {
+     "code": "a=[5,6,7]\nprint(a[1])",
+     "out": "6",
+     "name": "列表索引"
+    },
+    {
+     "code": "nums = [1, 2, 3]\nnums[1] = 99\nprint(nums)",
+     "out": "[1, 99, 3]",
+     "name": "列表修改"
+    },
+    {
+     "code": "a=[1,2]\na[0]=9\nprint(a)",
+     "out": "[9, 2]",
+     "name": "列表修改"
+    },
+    {
+     "code": "nums = [1, 2]\nnums.append(3)\nnums.append(4)\nprint(nums)",
+     "out": "[1, 2, 3, 4]",
+     "name": "append 追加"
+    },
+    {
+     "code": "a=[]\na.append(1)\na.append(2)\nprint(a)",
+     "out": "[1, 2]",
+     "name": "append 追加"
+    },
+    {
+     "code": "nums = [1, 3]\nnums.insert(1, 2)\nprint(nums)",
+     "out": "[1, 2, 3]",
+     "name": "insert 插入"
+    },
+    {
+     "code": "a=[2,3]\na.insert(0,1)\nprint(a)",
+     "out": "[1, 2, 3]",
+     "name": "insert 插入"
+    },
+    {
+     "code": "nums = [1, 2, 3]\nx = nums.pop()\nprint(x, nums)\nnums.pop(0)\nprint(nums)",
+     "out": "3 [1, 2]\n[2]",
+     "name": "pop 删除"
+    },
+    {
+     "code": "a=[1,2]\na.pop()\nprint(a)",
+     "out": "[1]",
+     "name": "pop 删除"
+    },
+    {
+     "code": "nums = [1, 2, 2, 3]\nnums.remove(2)\nprint(nums)",
+     "out": "[1, 2, 3]",
+     "name": "remove 删除值"
+    },
+    {
+     "code": "a=[\"a\",\"b\"]\na.remove(\"a\")\nprint(a)",
+     "out": "['b']",
+     "name": "remove 删除值"
+    },
+    {
+     "code": "nums = [1, 2, 3, 4]\nprint(len(nums))\nprint(len(\"hello\"))",
+     "out": "4\n5",
+     "name": "len 长度"
+    },
+    {
+     "code": "print(len([1,2,3]))",
+     "out": "3",
+     "name": "len 长度"
+    },
+    {
+     "code": "nums = [0, 1, 2, 3, 4]\nprint(nums[1:3])\nprint(nums[:2])\nprint(nums[3:])",
+     "out": "[1, 2]\n[0, 1]\n[3, 4]",
+     "name": "列表切片"
+    },
+    {
+     "code": "a=[1,2,3,4]\nprint(a[1:3])",
+     "out": "[2, 3]",
+     "name": "列表切片"
+    },
+    {
+     "code": "fruits = [\"苹果\", \"香蕉\"]\nfor f in fruits:\n    print(f)",
+     "out": "苹果\n香蕉",
+     "name": "遍历列表"
+    },
+    {
+     "code": "for x in [1,2]:\n    print(x)",
+     "out": "1\n2",
+     "name": "遍历列表"
+    },
+    {
+     "code": "squares = [x*x for x in range(5)]\nprint(squares)\nevens = [x for x in range(10) if x%2==0]\nprint(evens)",
+     "out": "[0, 1, 4, 9, 16]\n[0, 2, 4, 6, 8]",
+     "name": "列表推导式"
+    },
+    {
+     "code": "print([x for x in range(3)])",
+     "out": "[0, 1, 2]",
+     "name": "列表推导式"
+    },
+    {
+     "code": "nums = [3, 1, 2]\nnums.sort()\nprint(nums)\nnums.sort(reverse=True)\nprint(nums)",
+     "out": "[1, 2, 3]\n[3, 2, 1]",
+     "name": "sort 排序"
+    },
+    {
+     "code": "a=[2,1]\na.sort()\nprint(a)",
+     "out": "[1, 2]",
+     "name": "sort 排序"
+    },
+    {
+     "code": "nums = [3, 9, 2, 7]\nbiggest = nums[0]\nfor n in nums:\n    if n > biggest:\n        biggest = n\n        print(biggest)",
+     "out": "9",
+     "name": "列表求最大值"
+    },
+    {
+     "code": "a=[1,5,3]\nm=a[0]\n[m:=x for x in a] if False else None\nprint(max(a))",
+     "out": "5",
+     "name": "列表求最大值"
+    },
+    {
+     "code": "fruits = [\"苹果\", \"香蕉\"]\nfor i, f in enumerate(fruits):\n    print(i, f)",
+     "out": "0 苹果\n1 香蕉",
+     "name": "enumerate 带下标遍历"
+    },
+    {
+     "code": "for i,x in enumerate([\"a\"]):\n    print(i,x)",
+     "out": "0 a",
+     "name": "enumerate 带下标遍历"
+    },
+    {
+     "code": "nums = [1, 2, 2, 3, 2]\nprint(nums.count(2))",
+     "out": "3",
+     "name": "列表 count"
+    },
+    {
+     "code": "print([1,1,2].count(1))",
+     "out": "2",
+     "name": "列表 count"
+    },
+    {
+     "code": "nums = [3, 1, 4, 2]\nprint(min(nums))\nprint(max(nums))",
+     "out": "1\n4",
+     "name": "min max"
+    },
+    {
+     "code": "print(max(1,9,3))",
+     "out": "9",
+     "name": "min max"
+    },
+    {
+     "code": "nums = [1, 2, 3, 4]\nprint(sum(nums))",
+     "out": "10",
+     "name": "sum 求和"
+    },
+    {
+     "code": "print(sum([1,2,3]))",
+     "out": "6",
+     "name": "sum 求和"
+    },
+    {
+     "code": "nums = [1, 2, 3]\nnums.reverse()\nprint(nums)",
+     "out": "[3, 2, 1]",
+     "name": "列表 reverse"
+    },
+    {
+     "code": "a=[1,2]\na.reverse()\nprint(a)",
+     "out": "[2, 1]",
+     "name": "列表 reverse"
+    },
+    {
+     "code": "nums = [1, 2, 3]\nnums.clear()\nprint(nums)",
+     "out": "[]",
+     "name": "列表 clear"
+    },
+    {
+     "code": "a=[1,2]\na.clear()\nprint(a)",
+     "out": "[]",
+     "name": "列表 clear"
+    },
+    {
+     "code": "words = [\"apple\", \"hi\", \"banana\"]\nprint(max(words, key=len))",
+     "out": "banana",
+     "name": "列表 max 带 key"
+    },
+    {
+     "code": "print(max([1,5,2]))",
+     "out": "5",
+     "name": "列表 max 带 key"
+    },
+    {
+     "code": "matrix = [[1, 2], [3, 4]]\nprint(matrix[0][1])\nfor row in matrix:\n    print(row)",
+     "out": "2\n[1, 2]\n[3, 4]",
+     "name": "列表嵌套"
+    },
+    {
+     "code": "m=[[1,2]]\nprint(m[0][0])",
+     "out": "1",
+     "name": "列表嵌套"
+    },
+    {
+     "code": "nums = [3, 1, 2]\ns = sorted(nums)\nprint(s)\nprint(nums)",
+     "out": "[1, 2, 3]\n[3, 1, 2]",
+     "name": "sorted 排序"
+    },
+    {
+     "code": "print(sorted([2,1]))",
+     "out": "[1, 2]",
+     "name": "sorted 排序"
+    },
+    {
+     "code": "nums = [1, 2, 2, 3, 3, 3]\nunique = list(set(nums))\nprint(unique)",
+     "out": "[1, 2, 3]",
+     "name": "综合 列表去重"
+    },
+    {
+     "code": "print(list(set([1,1,2])))",
+     "out": "[1, 2]",
+     "name": "综合 列表去重"
+    },
+    {
+     "code": "squares = []\nfor i in range(4):\n    squares.append(i*i)\nprint(squares)",
+     "out": "[0, 1, 4, 9]",
+     "name": "列表 append 循环"
+    },
+    {
+     "code": "a=[]\n[a.append(i) for i in range(2)]\nprint(a)",
+     "out": "[0, 1]",
+     "name": "列表 append 循环"
+    },
+    {
+     "code": "nums = list(range(10000))\nprint(9999 in nums)\ns = set(nums)\nprint(9999 in s)",
+     "out": "True\nTrue",
+     "name": "列表成员判断效率"
+    },
+    {
+     "code": "print(2 in {1,2,3})",
+     "out": "True",
+     "name": "列表成员判断效率"
+    },
+    {
+     "code": "words = [\"aaa\", \"a\", \"aa\"]\nwords.sort(key=len)\nprint(words)",
+     "out": "['a', 'aa', 'aaa']",
+     "name": "列表排序 key"
+    },
+    {
+     "code": "print(sorted([\"bb\",\"a\"],key=len))",
+     "out": "['a', 'bb']",
+     "name": "列表排序 key"
+    },
+    {
+     "code": "stack = []\nstack.append(1)\nstack.append(2)\nprint(stack.pop())\nprint(stack.pop())",
+     "out": "2\n1",
+     "name": "列表 pop 栈"
+    },
+    {
+     "code": "s=[]\ns.append(1)\ns.append(2)\nprint(s.pop())",
+     "out": "2",
+     "name": "列表 pop 栈"
+    },
+    {
+     "code": "nums = [1, 2, 3, 4]\ndel nums[1]\nprint(nums)\ndel nums[1:3]\nprint(nums)",
+     "out": "[1, 3, 4]\n[1]",
+     "name": "列表 del 删除"
+    },
+    {
+     "code": "a=[1,2]\ndel a[0]\nprint(a)",
+     "out": "[2]",
+     "name": "列表 del 删除"
+    },
+    {
+     "code": "a = [1, 2]\nb = a\nb.append(3)\nprint(a)\nc = a.copy()\nc.append(4)\nprint(a)",
+     "out": "[1, 2, 3]\n[1, 2, 3]",
+     "name": "列表复制陷阱"
+    },
+    {
+     "code": "a=[1]\nb=a.copy()\nb.append(2)\nprint(a)",
+     "out": "[1]",
+     "name": "列表复制陷阱"
+    },
+    {
+     "code": "nums = [1, 2, 3]\nprint(nums[::-1])\nprint(nums)",
+     "out": "[3, 2, 1]\n[1, 2, 3]",
+     "name": "列表切片反转"
+    },
+    {
+     "code": "print([1,2,3][::-1])",
+     "out": "[3, 2, 1]",
+     "name": "列表切片反转"
+    }
+   ],
+   "L2": [
+    {
+     "code": "nums = [1, 2, 3]\nnames = [\"小明\", \"小红\"]\nempty = []\n______",
+     "ans": "print(nums)",
+     "out": "[1, 2, 3]",
+     "name": "列表创建",
+     "tip": "列表里可以放不同类型的数据，但一般建议放同一类。",
+     "wrongs": [
+      "print(round(3.6))",
+      "print(type(3.5))",
+      "print(\"aa\".count(\"a\"))"
+     ]
+    },
+    {
+     "code": "a=[1,2]\n______",
+     "ans": "print(a)",
+     "out": "[1, 2]",
+     "name": "列表创建",
+     "tip": "列表里可以放不同类型的数据，但一般建议放同一类。",
+     "wrongs": [
+      "print(1.5+2.5)",
+      "print(list(range(2,6)))",
+      "print(\"n=\"+str(9))"
+     ]
+    },
+    {
+     "code": "nums = [10, 20, 30]\n______\nprint(nums[2])\nprint(nums[-1])",
+     "ans": "print(nums[0])",
+     "out": "10\n30\n30",
+     "name": "列表索引",
+     "tip": "nums[3] 会越界报错，因为只有 3 个元素，下标最大是 2。",
+     "wrongs": [
+      "print(2 ** 3 ** 2)",
+      "print(\"123\".isdigit())",
+      "print(\"n\"+str(1))"
+     ]
+    },
+    {
+     "code": "a=[5,6,7]\n______",
+     "ans": "print(a[1])",
+     "out": "6",
+     "name": "列表索引",
+     "tip": "nums[3] 会越界报错，因为只有 3 个元素，下标最大是 2。",
+     "wrongs": [
+      "print(3 == 3)",
+      "print(\"可以构成三角形\")",
+      "print(\"-\" * 20)"
+     ]
+    },
+    {
+     "code": "nums = [1, 2, 3]\nnums[1] = 99\n______",
+     "ans": "print(nums)",
+     "out": "[1, 99, 3]",
+     "name": "列表修改",
+     "tip": "只能改已存在的下标，不能给不存在的下标赋值。",
+     "wrongs": [
+      "print(\"除数不能为0\")",
+      "print(len([1,2,3]))",
+      "print({x:x for x in range(2)})"
+     ]
+    },
+    {
+     "code": "a=[1,2]\na[0]=9\n______",
+     "ans": "print(a)",
+     "out": "[9, 2]",
+     "name": "列表修改",
+     "tip": "只能改已存在的下标，不能给不存在的下标赋值。",
+     "wrongs": [
+      "print(1 + 2 * 3)",
+      "print((lambda x:x+1)(4))",
+      "print(3 > 5 or 2 > 4)"
+     ]
+    },
+    {
+     "code": "nums = [1, 2]\nnums.append(3)\nnums.append(4)\n______",
+     "ans": "print(nums)",
+     "out": "[1, 2, 3, 4]",
+     "name": "append 追加",
+     "tip": "append 一次只能加一个元素，加列表会变成嵌套列表。",
+     "wrongs": [
+      "print(list(range(2,6)))",
+      "print(max(nums))",
+      "print(round(3.14159, 2))"
+     ]
+    },
+    {
+     "code": "a=[]\na.append(1)\na.append(2)\n______",
+     "ans": "print(a)",
+     "out": "[1, 2]",
+     "name": "append 追加",
+     "tip": "append 一次只能加一个元素，加列表会变成嵌套列表。",
+     "wrongs": [
+      "print(\"一定执行\")",
+      "print(abs(-5))",
+      "print(\"小\")"
+     ]
+    },
+    {
+     "code": "nums = [1, 3]\nnums.insert(1, 2)\n______",
+     "ans": "print(nums)",
+     "out": "[1, 2, 3]",
+     "name": "insert 插入",
+     "tip": "插入位置超出范围时会自动放到末尾，不会报错。",
+     "wrongs": [
+      "print(\"苹果\", 3, \"元\")",
+      "print(\"a-b\".partition(\"-\"))",
+      "print(\"不及格\")"
+     ]
+    },
+    {
+     "code": "a=[2,3]\na.insert(0,1)\n______",
+     "ans": "print(a)",
+     "out": "[1, 2, 3]",
+     "name": "insert 插入",
+     "tip": "插入位置超出范围时会自动放到末尾，不会报错。",
+     "wrongs": [
+      "print(len([1,2,3]))",
+      "print(None is False)",
+      "print(\"优秀或不及格\")"
+     ]
+    },
+    {
+     "code": "nums = [1, 2, 3]\nx = nums.pop()\n______\nnums.pop(0)\nprint(nums)",
+     "ans": "print(x, nums)",
+     "out": "3 [1, 2]\n[2]",
+     "name": "pop 删除",
+     "tip": "pop 会返回被删的值，不接返回值也没关系。",
+     "wrongs": [
+      "print(\"aa\".count(\"a\"))",
+      "print(abs(-5))",
+      "print(min(nums))"
+     ]
+    },
+    {
+     "code": "a=[1,2]\na.pop()\n______",
+     "ans": "print(a)",
+     "out": "[1]",
+     "name": "pop 删除",
+     "tip": "pop 会返回被删的值，不接返回值也没关系。",
+     "wrongs": [
+      "print(\"不及格\")",
+      "print(7 * 3)",
+      "print(\"a\"<\"b\")"
+     ]
+    },
+    {
+     "code": "nums = [1, 2, 2, 3]\nnums.remove(2)\n______",
+     "ans": "print(nums)",
+     "out": "[1, 2, 3]",
+     "name": "remove 删除值",
+     "tip": "值不存在会报错；有多个相同值时只删第一个。",
+     "wrongs": [
+      "print(\"{}!\".format(\"hi\"))",
+      "print(2 ** 3 ** 2)",
+      "print(sum(nums))"
+     ]
+    },
+    {
+     "code": "a=[\"a\",\"b\"]\na.remove(\"a\")\n______",
+     "ans": "print(a)",
+     "out": "['b']",
+     "name": "remove 删除值",
+     "tip": "值不存在会报错；有多个相同值时只删第一个。",
+     "wrongs": [
+      "print(len([1,2,3]))",
+      "print(\"C\")",
+      "print(\"hi\".ljust(5, \"-\"))"
+     ]
+    },
+    {
+     "code": "nums = [1, 2, 3, 4]\nprint(len(nums))\n______",
+     "ans": "print(len(\"hello\"))",
+     "out": "4\n5",
+     "name": "len 长度",
+     "tip": "len 对空列表返回 0。",
+     "wrongs": [
+      "print(\"hi\")",
+      "print(nums[0])",
+      "print(1)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(len([1,2,3]))",
+     "out": "3",
+     "name": "len 长度",
+     "tip": "len 对空列表返回 0。",
+     "wrongs": [
+      "print(\"优秀或不及格\")",
+      "print(1,end=\"\")",
+      "print(3 == 2)"
+     ]
+    },
+    {
+     "code": "nums = [0, 1, 2, 3, 4]\nprint(nums[1:3])\nprint(nums[:2])\n______",
+     "ans": "print(nums[3:])",
+     "out": "[1, 2]\n[0, 1]\n[3, 4]",
+     "name": "列表切片",
+     "tip": "切片不含结束位置；冒号前省略是从 0 开始，后省略是到最后。",
+     "wrongs": [
+      "print(\"是小明\")",
+      "print(\"除数不能为 0\")",
+      "print(\" x \".strip())"
+     ]
+    },
+    {
+     "code": "a=[1,2,3,4]\n______",
+     "ans": "print(a[1:3])",
+     "out": "[2, 3]",
+     "name": "列表切片",
+     "tip": "切片不含结束位置；冒号前省略是从 0 开始，后省略是到最后。",
+     "wrongs": [
+      "print(\"一定执行\")",
+      "print(\"a\" < \"b\")",
+      "print(\"a\")"
+     ]
+    },
+    {
+     "code": "squares = [x*x for x in range(5)]\nprint(squares)\nevens = [x for x in range(10) if x%2==0]\n______",
+     "ans": "print(evens)",
+     "out": "[0, 1, 4, 9, 16]\n[0, 2, 4, 6, 8]",
+     "name": "列表推导式",
+     "tip": "太复杂的逻辑别硬塞进推导式，普通循环更好读。",
+     "wrongs": [
+      "print(3 + 5)",
+      "print(2>=2)",
+      "print(type(\"x\"))"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print([x for x in range(3)])",
+     "out": "[0, 1, 2]",
+     "name": "列表推导式",
+     "tip": "太复杂的逻辑别硬塞进推导式，普通循环更好读。",
+     "wrongs": [
+      "print(\"除数不能为0\")",
+      "print(\"可以构成三角形\")",
+      "print(\"是小明\")"
+     ]
+    },
+    {
+     "code": "nums = [3, 1, 2]\nnums.sort()\nprint(nums)\nnums.sort(reverse=True)\n______",
+     "ans": "print(nums)",
+     "out": "[1, 2, 3]\n[3, 2, 1]",
+     "name": "sort 排序",
+     "tip": "sort() 直接改原列表，返回 None；想要新列表用 sorted()。",
+     "wrongs": [
+      "print(\"7\".zfill(3))",
+      "print(len([1,2,3]))",
+      "print(set([1,1,2]))"
+     ]
+    },
+    {
+     "code": "a=[2,1]\na.sort()\n______",
+     "ans": "print(a)",
+     "out": "[1, 2]",
+     "name": "sort 排序",
+     "tip": "sort() 直接改原列表，返回 None；想要新列表用 sorted()。",
+     "wrongs": [
+      "print(\"a b\".isspace())",
+      "print(\"42\".isdigit())",
+      "print(\"你好，Python\")"
+     ]
+    },
+    {
+     "code": "nums = [3, 9, 2, 7]\nbiggest = nums[0]\nfor n in nums:\n    if n > biggest:\n        biggest = n\n______",
+     "ans": "        print(biggest)",
+     "out": "9",
+     "name": "列表求最大值",
+     "tip": "初始最大值要设为列表第一个元素，不能设为 0（有负数时会错）。",
+     "wrongs": [
+      "print(\"abc\"[1:])",
+      "print(len(\"hello\"))",
+      "print(bool(None), bool(False))"
+     ]
+    },
+    {
+     "code": "a=[1,5,3]\nm=a[0]\n[m:=x for x in a] if False else None\n______",
+     "ans": "print(max(a))",
+     "out": "5",
+     "name": "列表求最大值",
+     "tip": "初始最大值要设为列表第一个元素，不能设为 0（有负数时会错）。",
+     "wrongs": [
+      "print(3 in [1,2,3])",
+      "print(sorted([\"bb\",\"a\"],key=len))",
+      "print(\"{}!\".format(\"hi\"))"
+     ]
+    },
+    {
+     "code": "nums = [1, 2, 2, 3, 2]\n______",
+     "ans": "print(nums.count(2))",
+     "out": "3",
+     "name": "列表 count",
+     "tip": "count 只统计完全相等的元素。",
+     "wrongs": [
+      "print(\"a-a\".replace(\"-\",\"+\"))",
+      "print(10/4)",
+      "print([1,1,2].count(1))"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print([1,1,2].count(1))",
+     "out": "2",
+     "name": "列表 count",
+     "tip": "count 只统计完全相等的元素。",
+     "wrongs": [
+      "print(\"/\".join([\"x\",\"y\"]))",
+      "print()",
+      "print(1)  # 行尾注释"
+     ]
+    },
+    {
+     "code": "nums = [3, 1, 4, 2]\n______\nprint(max(nums))",
+     "ans": "print(min(nums))",
+     "out": "1\n4",
+     "name": "min max",
+     "tip": "min/max 也能直接接收多个参数，如 max(1,2,3)。",
+     "wrongs": [
+      "print(\"abc\" + \"def\")",
+      "print(sum([1,2,3]))",
+      "print(3 in [1,2,3])"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(max(1,9,3))",
+     "out": "9",
+     "name": "min max",
+     "tip": "min/max 也能直接接收多个参数，如 max(1,2,3)。",
+     "wrongs": [
+      "print(\"a-b\".partition(\"-\"))",
+      "print(4%2==0)",
+      "print(\"{}岁\".format(18))"
+     ]
+    },
+    {
+     "code": "nums = [1, 2, 3, 4]\n______",
+     "ans": "print(sum(nums))",
+     "out": "10",
+     "name": "sum 求和",
+     "tip": "sum 只能对数字列表用，对字符串列表会报错。",
+     "wrongs": [
+      "print(2 in {1,2,3})",
+      "print(list(range(5)))",
+      "print(nums[0])"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(sum([1,2,3]))",
+     "out": "6",
+     "name": "sum 求和",
+     "tip": "sum 只能对数字列表用，对字符串列表会报错。",
+     "wrongs": [
+      "print(\"除数不能为 0\")",
+      "print(2<3<4)",
+      "print(\"42\".isdigit())"
+     ]
+    },
+    {
+     "code": "nums = [1, 2, 3]\nnums.reverse()\n______",
+     "ans": "print(nums)",
+     "out": "[3, 2, 1]",
+     "name": "列表 reverse",
+     "tip": "reverse() 改原列表，返回 None；想要新列表用 reversed() 或切片 [::-1]。",
+     "wrongs": [
+      "print(\"A\", \"B\", sep=\"-\")",
+      "print(9//2, 9%2)",
+      "print(list(range(2,6)))"
+     ]
+    },
+    {
+     "code": "a=[1,2]\na.reverse()\n______",
+     "ans": "print(a)",
+     "out": "[2, 1]",
+     "name": "列表 reverse",
+     "tip": "reverse() 改原列表，返回 None；想要新列表用 reversed() 或切片 [::-1]。",
+     "wrongs": [
+      "print({1,2}&{2,3})",
+      "print(\"可以构成三角形\")",
+      "print(\"一定执行\")"
+     ]
+    },
+    {
+     "code": "nums = [1, 2, 3]\nnums.clear()\n______",
+     "ans": "print(nums)",
+     "out": "[]",
+     "name": "列表 clear",
+     "tip": "clear 改的是原列表，不是新建一个空列表。",
+     "wrongs": [
+      "print(sum([1,2,3]))",
+      "print(\" x \".strip())",
+      "print(3 in [1,2,3])"
+     ]
+    },
+    {
+     "code": "a=[1,2]\na.clear()\n______",
+     "ans": "print(a)",
+     "out": "[]",
+     "name": "列表 clear",
+     "tip": "clear 改的是原列表，不是新建一个空列表。",
+     "wrongs": [
+      "print(7 - 3)",
+      "print(\"一定执行\")",
+      "print(\"叫\")"
+     ]
+    },
+    {
+     "code": "words = [\"apple\", \"hi\", \"banana\"]\n______",
+     "ans": "print(max(words, key=len))",
+     "out": "banana",
+     "name": "列表 max 带 key",
+     "tip": "key 接收一个函数，max 用这个函数的返回值来比较。",
+     "wrongs": [
+      "print(\"尝试\")",
+      "print(\"*\"*3)",
+      "print(\"/\".join([\"x\",\"y\"]))"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(max([1,5,2]))",
+     "out": "5",
+     "name": "列表 max 带 key",
+     "tip": "key 接收一个函数，max 用这个函数的返回值来比较。",
+     "wrongs": [
+      "print(\"成年\")",
+      "print(7 / 2)",
+      "print(\"hi\"*2)"
+     ]
+    },
+    {
+     "code": "matrix = [[1, 2], [3, 4]]\n______\nfor row in matrix:\n    print(row)",
+     "ans": "print(matrix[0][1])",
+     "out": "2\n[1, 2]\n[3, 4]",
+     "name": "列表嵌套",
+     "tip": "matrix[0][1] 先取第 0 行，再取该行第 1 个元素。",
+     "wrongs": [
+      "print(3 > 5 or 2 < 4)",
+      "print(\"b\")",
+      "print(3 == 2)"
+     ]
+    },
+    {
+     "code": "m=[[1,2]]\n______",
+     "ans": "print(m[0][0])",
+     "out": "1",
+     "name": "列表嵌套",
+     "tip": "matrix[0][1] 先取第 0 行，再取该行第 1 个元素。",
+     "wrongs": [
+      "print(0.1 + 0.2)",
+      "print(3 + 5)",
+      "print(len([1,2,3]))"
+     ]
+    },
+    {
+     "code": "nums = [3, 1, 2]\ns = sorted(nums)\n______\nprint(nums)",
+     "ans": "print(s)",
+     "out": "[1, 2, 3]\n[3, 1, 2]",
+     "name": "sorted 排序",
+     "tip": "sorted 返回新列表；list.sort() 改原列表，注意区分。",
+     "wrongs": [
+      "print(\"abc\" + \"def\")",
+      "print(\"转换失败，请输入数字\")",
+      "print(2>=2)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(sorted([2,1]))",
+     "out": "[1, 2]",
+     "name": "sorted 排序",
+     "tip": "sorted 返回新列表；list.sort() 改原列表，注意区分。",
+     "wrongs": [
+      "print(100)",
+      "print(\"test.txt\".endswith(\".txt\"))",
+      "print(\" x \".strip())"
+     ]
+    },
+    {
+     "code": "nums = [1, 2, 2, 3, 3, 3]\nunique = list(set(nums))\n______",
+     "ans": "print(unique)",
+     "out": "[1, 2, 3]",
+     "name": "综合 列表去重",
+     "tip": "set 去重会打乱顺序；想保持原顺序要用循环加判断。",
+     "wrongs": [
+      "print(7 * 3)",
+      "print(3 > 2)",
+      "print(2 in nums)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(list(set([1,1,2])))",
+     "out": "[1, 2]",
+     "name": "综合 列表去重",
+     "tip": "set 去重会打乱顺序；想保持原顺序要用循环加判断。",
+     "wrongs": [
+      "print(list(range(3,0,-1)))",
+      "print(round(3.6))",
+      "print(2>=2)"
+     ]
+    },
+    {
+     "code": "squares = []\nfor i in range(4):\n    squares.append(i*i)\n______",
+     "ans": "print(squares)",
+     "out": "[0, 1, 4, 9]",
+     "name": "列表 append 循环",
+     "tip": "空列表要先在循环外创建，否则每次都被重置。",
+     "wrongs": [
+      "print(\"及格区间\")",
+      "print(\"AbC\".lower())",
+      "print(\"你好\")"
+     ]
+    },
+    {
+     "code": "a=[]\n[a.append(i) for i in range(2)]\n______",
+     "ans": "print(a)",
+     "out": "[0, 1]",
+     "name": "列表 append 循环",
+     "tip": "空列表要先在循环外创建，否则每次都被重置。",
+     "wrongs": [
+      "print(\"a\")",
+      "print(\"hi\"*2)",
+      "print(7 + 3)"
+     ]
+    },
+    {
+     "code": "nums = list(range(10000))\nprint(9999 in nums)\ns = set(nums)\n______",
+     "ans": "print(9999 in s)",
+     "out": "True\nTrue",
+     "name": "列表成员判断效率",
+     "tip": "集合查找是常数时间，数据量大时差别明显。",
+     "wrongs": [
+      "print(\"hi\".ljust(5, \"-\"))",
+      "print(len([1,2,3]))",
+      "print(sum(nums))"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(2 in {1,2,3})",
+     "out": "True",
+     "name": "列表成员判断效率",
+     "tip": "集合查找是常数时间，数据量大时差别明显。",
+     "wrongs": [
+      "print(\"a\" + str(5))",
+      "print(7 % 2)",
+      "print(\"aa\".count(\"a\"))"
+     ]
+    },
+    {
+     "code": "words = [\"aaa\", \"a\", \"aa\"]\nwords.sort(key=len)\n______",
+     "ans": "print(words)",
+     "out": "['a', 'aa', 'aaa']",
+     "name": "列表排序 key",
+     "tip": "key 是一个函数，sort 用它处理后的值来排序。",
+     "wrongs": [
+      "print(9//2, 9%2)",
+      "print({1,2}&{2,3})",
+      "print(1<2 and 2<3)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(sorted([\"bb\",\"a\"],key=len))",
+     "out": "['a', 'bb']",
+     "name": "列表排序 key",
+     "tip": "key 是一个函数，sort 用它处理后的值来排序。",
+     "wrongs": [
+      "print(\"a.py\".endswith((\".py\",\".js\")))",
+      "print(\"循环自然结束\")",
+      "print(not True)"
+     ]
+    },
+    {
+     "code": "stack = []\nstack.append(1)\nstack.append(2)\nprint(stack.pop())\n______",
+     "ans": "print(stack.pop())",
+     "out": "2\n1",
+     "name": "列表 pop 栈",
+     "tip": "栈是后进先出（LIFO），和队列的先进先出不同。",
+     "wrongs": [
+      "print(\"ABC\".isupper())",
+      "print(\"abc\" + \"def\")",
+      "print(abs(-5))"
+     ]
+    },
+    {
+     "code": "s=[]\ns.append(1)\ns.append(2)\n______",
+     "ans": "print(s.pop())",
+     "out": "2",
+     "name": "列表 pop 栈",
+     "tip": "栈是后进先出（LIFO），和队列的先进先出不同。",
+     "wrongs": [
+      "print(3 + 5)",
+      "print(list(range(3,0,-1)))",
+      "print(list(range(3)))"
+     ]
+    },
+    {
+     "code": "nums = [1, 2, 3, 4]\ndel nums[1]\n______\ndel nums[1:3]\nprint(nums)",
+     "ans": "print(nums)",
+     "out": "[1, 3, 4]\n[1]",
+     "name": "列表 del 删除",
+     "tip": "del 也能删除变量，del nums 整个列表就没了。",
+     "wrongs": [
+      "print(\"转换失败，请输入数字\")",
+      "print(7 / 2)",
+      "print(\" \".isspace())"
+     ]
+    },
+    {
+     "code": "a=[1,2]\ndel a[0]\n______",
+     "ans": "print(a)",
+     "out": "[2]",
+     "name": "列表 del 删除",
+     "tip": "del 也能删除变量，del nums 整个列表就没了。",
+     "wrongs": [
+      "print(bool(None), bool(False))",
+      "print(\"除数不能为 0\")",
+      "print(2 ** 3)"
+     ]
+    },
+    {
+     "code": "a = [1, 2]\nb = a\nb.append(3)\nprint(a)\nc = a.copy()\nc.append(4)\n______",
+     "ans": "print(a)",
+     "out": "[1, 2, 3]\n[1, 2, 3]",
+     "name": "列表复制陷阱",
+     "tip": "想复制一份独立的列表，用 a.copy() 或 a[:]。",
+     "wrongs": [
+      "print(list(range(3,0,-1)))",
+      "print(7 / 2)",
+      "print(abs(-5))"
+     ]
+    },
+    {
+     "code": "a=[1]\nb=a.copy()\nb.append(2)\n______",
+     "ans": "print(a)",
+     "out": "[1]",
+     "name": "列表复制陷阱",
+     "tip": "想复制一份独立的列表，用 a.copy() 或 a[:]。",
+     "wrongs": [
+      "print(\"   \".isspace())",
+      "print(\"哈\" * 3)",
+      "print(False and 1/0)"
+     ]
+    },
+    {
+     "code": "nums = [1, 2, 3]\nprint(nums[::-1])\n______",
+     "ans": "print(nums)",
+     "out": "[3, 2, 1]\n[1, 2, 3]",
+     "name": "列表切片反转",
+     "tip": "切片生成新列表；reverse() 是原地反转，两者不同。",
+     "wrongs": [
+      "print(len(nums))",
+      "print(\"a-a\".replace(\"-\",\"+\"))",
+      "print(\"n=\"+str(9))"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print([1,2,3][::-1])",
+     "out": "[3, 2, 1]",
+     "name": "列表切片反转",
+     "tip": "切片生成新列表；reverse() 是原地反转，两者不同。",
+     "wrongs": [
+      "print(list(set([1,1,2])))",
+      "print(list(range(2,6)))",
+      "print(\"abc\".capitalize())"
+     ]
+    }
+   ],
+   "L3": []
+  },
+  {
+   "ch": 7,
+   "L1": [
+    {
+     "code": "d = {\"name\": \"小明\", \"age\": 18}\nprint(d[\"name\"])\nprint(d[\"age\"])",
+     "out": "小明\n18",
+     "name": "字典创建"
+    },
+    {
+     "code": "d={\"a\":1}\nprint(d[\"a\"])",
+     "out": "1",
+     "name": "字典创建"
+    },
+    {
+     "code": "d = {\"a\": 1}\nd[\"b\"] = 2\nd[\"a\"] = 9\nprint(d)\ndel d[\"b\"]\nprint(d)",
+     "out": "{'a': 9, 'b': 2}\n{'a': 9}",
+     "name": "字典增删改"
+    },
+    {
+     "code": "d={}\nd[\"x\"]=1\nprint(d)",
+     "out": "{'x': 1}",
+     "name": "字典增删改"
+    },
+    {
+     "code": "d = {\"a\": 1}\nprint(d.get(\"a\"))\nprint(d.get(\"b\", 0))\nprint(d.get(\"b\"))",
+     "out": "1\n0\nNone",
+     "name": "get 安全取值"
+    },
+    {
+     "code": "d={}\nprint(d.get(\"x\",\"无\"))",
+     "out": "无",
+     "name": "get 安全取值"
+    },
+    {
+     "code": "d = {\"a\": 1, \"b\": 2}\nfor k, v in d.items():\n    print(k, v)",
+     "out": "a 1\nb 2",
+     "name": "遍历字典"
+    },
+    {
+     "code": "d={\"x\":1}\nfor k,v in d.items():\n    print(k,v)",
+     "out": "x 1",
+     "name": "遍历字典"
+    },
+    {
+     "code": "s = set([1, 2, 2, 3])\nprint(s)\nprint(len(s))",
+     "out": "{1, 2, 3}\n3",
+     "name": "集合去重"
+    },
+    {
+     "code": "print(set([1,1,2]))",
+     "out": "{1, 2}",
+     "name": "集合去重"
+    },
+    {
+     "code": "a = {1, 2, 3}\nb = {2, 3, 4}\nprint(a & b)\nprint(a | b)\nprint(a - b)",
+     "out": "{2, 3}\n{1, 2, 3, 4}\n{1}",
+     "name": "集合运算"
+    },
+    {
+     "code": "print({1,2}&{2,3})",
+     "out": "{2}",
+     "name": "集合运算"
+    },
+    {
+     "code": "text = \"apple banana apple\"\ncounts = {}\nfor word in text.split():\n    counts[word] = counts.get(word, 0) + 1\nprint(counts)",
+     "out": "{'apple': 2, 'banana': 1}",
+     "name": "字典统计词频"
+    },
+    {
+     "code": "d = {\"a\": 1, \"b\": 2}\nprint(\"a\" in d)\nprint(1 in d)",
+     "out": "True\nFalse",
+     "name": "成员运算 in 字典"
+    },
+    {
+     "code": "d={\"x\":1}\nprint(\"x\" in d)",
+     "out": "True",
+     "name": "成员运算 in 字典"
+    },
+    {
+     "code": "d = {\"a\": 1, \"b\": 2}\nprint(list(d.keys()))\nprint(list(d.values()))",
+     "out": "['a', 'b']\n[1, 2]",
+     "name": "字典 keys values"
+    },
+    {
+     "code": "d={\"x\":1}\nprint(list(d.keys()))",
+     "out": "['x']",
+     "name": "字典 keys values"
+    },
+    {
+     "code": "squares = {x: x*x for x in range(4)}\nprint(squares)",
+     "out": "{0: 0, 1: 1, 2: 4, 3: 9}",
+     "name": "字典推导式"
+    },
+    {
+     "code": "print({x:x for x in range(2)})",
+     "out": "{0: 0, 1: 1}",
+     "name": "字典推导式"
+    },
+    {
+     "code": "data = {\"小明\": {\"语文\": 90, \"数学\": 85}}\nprint(data[\"小明\"][\"语文\"])\ndata[\"小明\"][\"英语\"] = 88\nprint(data)",
+     "out": "90\n{'小明': {'语文': 90, '数学': 85, '英语': 88}}",
+     "name": "字典嵌套"
+    },
+    {
+     "code": "d={\"a\":{\"b\":1}}\nprint(d[\"a\"][\"b\"])",
+     "out": "1",
+     "name": "字典嵌套"
+    },
+    {
+     "code": "d = {}\nd.setdefault(\"count\", 0)\nd[\"count\"] += 1\nprint(d)",
+     "out": "{'count': 1}",
+     "name": "字典 setdefault"
+    },
+    {
+     "code": "d={}\nd.setdefault(\"x\",5)\nprint(d[\"x\"])",
+     "out": "5",
+     "name": "字典 setdefault"
+    },
+    {
+     "code": "s = {1, 2}\ns.add(3)\ns.discard(9)\nprint(s)",
+     "out": "{1, 2, 3}",
+     "name": "集合添加删除"
+    },
+    {
+     "code": "s={1}\ns.add(2)\nprint(s)",
+     "out": "{1, 2}",
+     "name": "集合添加删除"
+    },
+    {
+     "code": "a = {1, 2, 3}\nb = {2, 3, 4}\nprint(a ^ b)",
+     "out": "{1, 4}",
+     "name": "集合对称差"
+    },
+    {
+     "code": "print({1,2}^{2,3})",
+     "out": "{1, 3}",
+     "name": "集合对称差"
+    },
+    {
+     "code": "d = {}\nd[\"z\"] = 1\nd[\"a\"] = 2\nprint(list(d.keys()))",
+     "out": "['z', 'a']",
+     "name": "字典有序性"
+    },
+    {
+     "code": "d={\"b\":1,\"a\":2}\nprint(list(d))",
+     "out": "['b', 'a']",
+     "name": "字典有序性"
+    }
+   ],
+   "L2": [
+    {
+     "code": "d = {\"name\": \"小明\", \"age\": 18}\nprint(d[\"name\"])\n______",
+     "ans": "print(d[\"age\"])",
+     "out": "小明\n18",
+     "name": "字典创建",
+     "tip": "键要用引号（字符串时），取值用方括号加键名。",
+     "wrongs": [
+      "print(\"可以构成三角形\")",
+      "print(2<3<4)",
+      "print(\"hello world\".title())"
+     ]
+    },
+    {
+     "code": "d={\"a\":1}\n______",
+     "ans": "print(d[\"a\"])",
+     "out": "1",
+     "name": "字典创建",
+     "tip": "键要用引号（字符串时），取值用方括号加键名。",
+     "wrongs": [
+      "print(not False)",
+      "print(abs(3))",
+      "print(\"42\".isdigit())"
+     ]
+    },
+    {
+     "code": "d = {\"a\": 1}\nd[\"b\"] = 2\nd[\"a\"] = 9\nprint(d)\ndel d[\"b\"]\n______",
+     "ans": "print(d)",
+     "out": "{'a': 9, 'b': 2}\n{'a': 9}",
+     "name": "字典增删改",
+     "tip": "取不存在的键会报错，安全地取用 get()。",
+     "wrongs": [
+      "print([1,2,3][::-1])",
+      "print(1 + 2 * 3)",
+      "print(\"*\"*3)"
+     ]
+    },
+    {
+     "code": "d={}\nd[\"x\"]=1\n______",
+     "ans": "print(d)",
+     "out": "{'x': 1}",
+     "name": "字典增删改",
+     "tip": "取不存在的键会报错，安全地取用 get()。",
+     "wrongs": [
+      "print((lambda: (1,2))())",
+      "print(d.get(\"Sun\",\"无\"))",
+      "print(list(set([1,1,2])))"
+     ]
+    },
+    {
+     "code": "d = {\"a\": 1}\nprint(d.get(\"a\"))\nprint(d.get(\"b\", 0))\n______",
+     "ans": "print(d.get(\"b\"))",
+     "out": "1\n0\nNone",
+     "name": "get 安全取值",
+     "tip": "get 不传默认值时，键不存在返回 None。",
+     "wrongs": [
+      "print(\"7\".zfill(3))",
+      "print(\" \".isspace())",
+      "print()"
+     ]
+    },
+    {
+     "code": "d={}\n______",
+     "ans": "print(d.get(\"x\",\"无\"))",
+     "out": "无",
+     "name": "get 安全取值",
+     "tip": "get 不传默认值时，键不存在返回 None。",
+     "wrongs": [
+      "print(type(\"abc\"))",
+      "print(\"a b\".isspace())",
+      "print(abs(-2.5))"
+     ]
+    },
+    {
+     "code": "s = set([1, 2, 2, 3])\n______\nprint(len(s))",
+     "ans": "print(s)",
+     "out": "{1, 2, 3}\n3",
+     "name": "集合去重",
+     "tip": "集合不能用下标访问，因为它是无序的。",
+     "wrongs": [
+      "print(\"正偶数\")",
+      "print(2>=2)",
+      "print(not False)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(set([1,1,2]))",
+     "out": "{1, 2}",
+     "name": "集合去重",
+     "tip": "集合不能用下标访问，因为它是无序的。",
+     "wrongs": [
+      "print(round(3.14159, 2))",
+      "print(\"哈\" * 3)",
+      "print(\"n=\"+str(9))"
+     ]
+    },
+    {
+     "code": "a = {1, 2, 3}\nb = {2, 3, 4}\nprint(a & b)\nprint(a | b)\n______",
+     "ans": "print(a - b)",
+     "out": "{2, 3}\n{1, 2, 3, 4}\n{1}",
+     "name": "集合运算",
+     "tip": "交集是共同部分，并集是全部，差集是 a 有 b 没有的。",
+     "wrongs": [
+      "print(\"abc\" + \"def\")",
+      "print((1 + 2) * 3)",
+      "print(2<3<4)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print({1,2}&{2,3})",
+     "out": "{2}",
+     "name": "集合运算",
+     "tip": "交集是共同部分，并集是全部，差集是 a 有 b 没有的。",
+     "wrongs": [
+      "print(\"优秀\")",
+      "print(abs(-2.5))",
+      "print(\"没出错\")"
+     ]
+    },
+    {
+     "code": "text = \"apple banana apple\"\ncounts = {}\nfor word in text.split():\n    counts[word] = counts.get(word, 0) + 1\n______",
+     "ans": "print(counts)",
+     "out": "{'apple': 2, 'banana': 1}",
+     "name": "字典统计词频",
+     "tip": "get(word,0) 让不存在的键从 0 开始计数，避免报错。",
+     "wrongs": [
+      "print(\"偶\")",
+      "print(\"出错\")",
+      "print(list(range(1,10,2)))"
+     ]
+    },
+    {
+     "code": "d = {\"a\": 1, \"b\": 2}\nprint(\"a\" in d)\n______",
+     "ans": "print(1 in d)",
+     "out": "True\nFalse",
+     "name": "成员运算 in 字典",
+     "tip": "in 检查的是键；想检查值要用 \"值\" in d.values()。",
+     "wrongs": [
+      "print(max([3,9,2]))",
+      "print(\"成年\")",
+      "print(2 in {1,2,3})"
+     ]
+    },
+    {
+     "code": "d={\"x\":1}\n______",
+     "ans": "print(\"x\" in d)",
+     "out": "True",
+     "name": "成员运算 in 字典",
+     "tip": "in 检查的是键；想检查值要用 \"值\" in d.values()。",
+     "wrongs": [
+      "print(float(\"2.5\"))",
+      "print(7 / 2)",
+      "print(sorted([2,1]))"
+     ]
+    },
+    {
+     "code": "d = {\"a\": 1, \"b\": 2}\n______\nprint(list(d.values()))",
+     "ans": "print(list(d.keys()))",
+     "out": "['a', 'b']\n[1, 2]",
+     "name": "字典 keys values",
+     "tip": "keys/values 返回的是视图对象，要看到内容用 list() 包起来。",
+     "wrongs": [
+      "print(apply(abs, -3)) if False else print(abs(-3))",
+      "print(float(\"2.5\"))",
+      "print(0.1+0.2==0.3)"
+     ]
+    },
+    {
+     "code": "d={\"x\":1}\n______",
+     "ans": "print(list(d.keys()))",
+     "out": "['x']",
+     "name": "字典 keys values",
+     "tip": "keys/values 返回的是视图对象，要看到内容用 list() 包起来。",
+     "wrongs": [
+      "print(\"一定执行\")",
+      "print(\"a.py\".endswith((\".py\",\".js\")))",
+      "print(\"A\")"
+     ]
+    },
+    {
+     "code": "squares = {x: x*x for x in range(4)}\n______",
+     "ans": "print(squares)",
+     "out": "{0: 0, 1: 1, 2: 4, 3: 9}",
+     "name": "字典推导式",
+     "tip": "左边是键的表达式，右边是值的表达式，中间用冒号。",
+     "wrongs": [
+      "print(\"aa\".count(\"a\"))",
+      "print(not False)",
+      "print(sorted([\"bb\",\"a\"],key=len))"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print({x:x for x in range(2)})",
+     "out": "{0: 0, 1: 1}",
+     "name": "字典推导式",
+     "tip": "左边是键的表达式，右边是值的表达式，中间用冒号。",
+     "wrongs": [
+      "print(1)",
+      "print(\"1 2\".split())",
+      "print((1 + 2) * 3)"
+     ]
+    },
+    {
+     "code": "data = {\"小明\": {\"语文\": 90, \"数学\": 85}}\n______\ndata[\"小明\"][\"英语\"] = 88\nprint(data)",
+     "ans": "print(data[\"小明\"][\"语文\"])",
+     "out": "90\n{'小明': {'语文': 90, '数学': 85, '英语': 88}}",
+     "name": "字典嵌套",
+     "tip": "多层取值要一层一层用方括号。",
+     "wrongs": [
+      "print(\"-\" * 20)",
+      "print(\"a b\".isspace())",
+      "print(\"abc\" + \"def\")"
+     ]
+    },
+    {
+     "code": "d={\"a\":{\"b\":1}}\n______",
+     "ans": "print(d[\"a\"][\"b\"])",
+     "out": "1",
+     "name": "字典嵌套",
+     "tip": "多层取值要一层一层用方括号。",
+     "wrongs": [
+      "print(\"除数不能为0\")",
+      "print(d.get(\"x\",\"无\"))",
+      "print([1,2,3][::-1])"
+     ]
+    },
+    {
+     "code": "d = {}\nd.setdefault(\"count\", 0)\nd[\"count\"] += 1\n______",
+     "ans": "print(d)",
+     "out": "{'count': 1}",
+     "name": "字典 setdefault",
+     "tip": "键已存在时 setdefault 不修改，返回原值。",
+     "wrongs": [
+      "print(\"大\")",
+      "print(\"苹果\", 3, \"元\")",
+      "print(\"a\" < \"b\")"
+     ]
+    },
+    {
+     "code": "d={}\nd.setdefault(\"x\",5)\n______",
+     "ans": "print(d[\"x\"])",
+     "out": "5",
+     "name": "字典 setdefault",
+     "tip": "键已存在时 setdefault 不修改，返回原值。",
+     "wrongs": [
+      "print(\"哈\" * 3)",
+      "print(\"aa\".count(\"a\"))",
+      "print(7 % 2)"
+     ]
+    },
+    {
+     "code": "s = {1, 2}\ns.add(3)\ns.discard(9)\n______",
+     "ans": "print(s)",
+     "out": "{1, 2, 3}",
+     "name": "集合添加删除",
+     "tip": "remove 删除不存在的元素会报错，discard 不会。",
+     "wrongs": [
+      "print(type(\"x\"))",
+      "print(list(range(3)))",
+      "print(\"aa\".count(\"a\"))"
+     ]
+    },
+    {
+     "code": "s={1}\ns.add(2)\n______",
+     "ans": "print(s)",
+     "out": "{1, 2}",
+     "name": "集合添加删除",
+     "tip": "remove 删除不存在的元素会报错，discard 不会。",
+     "wrongs": [
+      "print(\"循环自然结束\")",
+      "print(\"a\" + str(5))",
+      "print(\"{}岁\".format(18))"
+     ]
+    },
+    {
+     "code": "a = {1, 2, 3}\nb = {2, 3, 4}\n______",
+     "ans": "print(a ^ b)",
+     "out": "{1, 4}",
+     "name": "集合对称差",
+     "tip": "对称差 = 并集 - 交集，即两边不重复的部分。",
+     "wrongs": [
+      "print(1 + 2 * 3)",
+      "print(7 * 3)",
+      "print(\"正偶数\")"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print({1,2}^{2,3})",
+     "out": "{1, 3}",
+     "name": "集合对称差",
+     "tip": "对称差 = 并集 - 交集，即两边不重复的部分。",
+     "wrongs": [
+      "print(list(range(5)))",
+      "print(list(range(1,10,2)))",
+      "print(\"汪汪\")"
+     ]
+    },
+    {
+     "code": "d = {}\nd[\"z\"] = 1\nd[\"a\"] = 2\n______",
+     "ans": "print(list(d.keys()))",
+     "out": "['z', 'a']",
+     "name": "字典有序性",
+     "tip": "老版本 Python 字典无序，写代码时不要依赖顺序。",
+     "wrongs": [
+      "print(2)",
+      "print(\"{}!\".format(\"hi\"))",
+      "print(\"没出错\")"
+     ]
+    },
+    {
+     "code": "d={\"b\":1,\"a\":2}\n______",
+     "ans": "print(list(d))",
+     "out": "['b', 'a']",
+     "name": "字典有序性",
+     "tip": "老版本 Python 字典无序，写代码时不要依赖顺序。",
+     "wrongs": [
+      "print(d.get(\"x\",\"无\"))",
+      "print(\"a\"<\"b\")",
+      "print(\"★\" * 5)"
+     ]
+    }
+   ],
+   "L3": []
+  },
+  {
+   "ch": 8,
+   "L1": [
+    {
+     "code": "s = \"Hello\"\nprint(s.upper())\nprint(s.lower())\nprint(s)",
+     "out": "HELLO\nhello\nHello",
+     "name": "upper lower"
+    },
+    {
+     "code": "print(\"AbC\".lower())",
+     "out": "abc",
+     "name": "upper lower"
+    },
+    {
+     "code": "s = \"a,b,c\"\nprint(s.split(\",\"))\nprint(\"a b c\".split())",
+     "out": "['a', 'b', 'c']\n['a', 'b', 'c']",
+     "name": "split 分割"
+    },
+    {
+     "code": "print(\"1 2\".split())",
+     "out": "['1', '2']",
+     "name": "split 分割"
+    },
+    {
+     "code": "words = [\"a\", \"b\", \"c\"]\nprint(\"-\".join(words))",
+     "out": "a-b-c",
+     "name": "join 连接"
+    },
+    {
+     "code": "print(\"/\".join([\"x\",\"y\"]))",
+     "out": "x/y",
+     "name": "join 连接"
+    },
+    {
+     "code": "s = \"hello world\"\nprint(s.replace(\"world\", \"Python\"))\nprint(s)",
+     "out": "hello Python\nhello world",
+     "name": "replace 替换"
+    },
+    {
+     "code": "print(\"a-a\".replace(\"-\",\"+\"))",
+     "out": "a+a",
+     "name": "replace 替换"
+    },
+    {
+     "code": "s = \"  hello  \"\nprint(s.strip())\nprint(s)",
+     "out": "hello\n  hello  ",
+     "name": "strip 去空白"
+    },
+    {
+     "code": "print(\" x \".strip())",
+     "out": "x",
+     "name": "strip 去空白"
+    },
+    {
+     "code": "name = \"小明\"\nage = 18\nprint(f\"{name}今年{age}岁\")\nprint(f\"{3+5}=8\")",
+     "out": "小明今年18岁\n8=8",
+     "name": "f-string 格式化"
+    },
+    {
+     "code": "x=5\nprint(f\"x={x}\")",
+     "out": "x=5",
+     "name": "f-string 格式化"
+    },
+    {
+     "code": "s = \"hello\"\nprint(s[0])\nprint(s[1:4])\nprint(s[-1])",
+     "out": "h\nell\no",
+     "name": "字符串索引切片"
+    },
+    {
+     "code": "print(\"abc\"[1:])",
+     "out": "bc",
+     "name": "字符串索引切片"
+    },
+    {
+     "code": "print(\"123\".isdigit())\nprint(\"12a\".isdigit())",
+     "out": "True\nFalse",
+     "name": "字符串 isdigit"
+    },
+    {
+     "code": "print(\"42\".isdigit())",
+     "out": "True",
+     "name": "字符串 isdigit"
+    },
+    {
+     "code": "s = \"hello\"\nprint(s.find(\"ll\"))\nprint(s.find(\"z\"))",
+     "out": "2\n-1",
+     "name": "字符串 find"
+    },
+    {
+     "code": "print(\"abc\".find(\"b\"))",
+     "out": "1",
+     "name": "字符串 find"
+    },
+    {
+     "code": "s = \"hello.py\"\nprint(s.startswith(\"hello\"))\nprint(s.endswith(\".py\"))",
+     "out": "True\nTrue",
+     "name": "字符串 startswith"
+    },
+    {
+     "code": "print(\"test.txt\".endswith(\".txt\"))",
+     "out": "True",
+     "name": "字符串 startswith"
+    },
+    {
+     "code": "print(\"5\".rjust(3))\nprint(\"hi\".ljust(5, \"-\"))",
+     "out": "  5\nhi---",
+     "name": "字符串 rjust 对齐"
+    },
+    {
+     "code": "print(\"7\".zfill(3))",
+     "out": "007",
+     "name": "字符串 rjust 对齐"
+    },
+    {
+     "code": "s = \"hello\"\nprint(s[::-1])",
+     "out": "olleh",
+     "name": "综合 字符串反转"
+    },
+    {
+     "code": "print(\"abc\"[::-1])",
+     "out": "cba",
+     "name": "综合 字符串反转"
+    },
+    {
+     "code": "print(\"hello WORLD\".capitalize())\nprint(\"hello world\".title())",
+     "out": "Hello world\nHello World",
+     "name": "字符串 capitalize"
+    },
+    {
+     "code": "print(\"abc\".capitalize())",
+     "out": "Abc",
+     "name": "字符串 capitalize"
+    },
+    {
+     "code": "s = \"a:b:c\"\nprint(s.partition(\":\"))",
+     "out": "('a', ':', 'b:c')",
+     "name": "字符串 partition"
+    },
+    {
+     "code": "print(\"a-b\".partition(\"-\"))",
+     "out": "('a', '-', 'b')",
+     "name": "字符串 partition"
+    },
+    {
+     "code": "s = \"banana\"\nprint(s.count(\"a\"))\nprint(s.count(\"na\"))",
+     "out": "3\n2",
+     "name": "字符串 count"
+    },
+    {
+     "code": "print(\"aa\".count(\"a\"))",
+     "out": "2",
+     "name": "字符串 count"
+    },
+    {
+     "code": "print(\"   \".isspace())\nprint(\"a b\".isspace())",
+     "out": "True\nFalse",
+     "name": "字符串 isspace"
+    },
+    {
+     "code": "print(\" \".isspace())",
+     "out": "True",
+     "name": "字符串 isspace"
+    },
+    {
+     "code": "s = \"test.py\"\nprint(s.endswith((\".py\", \".txt\")))",
+     "out": "True",
+     "name": "字符串 startswith 元组"
+    },
+    {
+     "code": "print(\"a.py\".endswith((\".py\",\".js\")))",
+     "out": "True",
+     "name": "字符串 startswith 元组"
+    }
+   ],
+   "L2": [
+    {
+     "code": "s = \"Hello\"\nprint(s.upper())\n______\nprint(s)",
+     "ans": "print(s.lower())",
+     "out": "HELLO\nhello\nHello",
+     "name": "upper lower",
+     "tip": "字符串是不可变的，方法返回新串，原串不变。",
+     "wrongs": [
+      "print(s.endswith((\".py\", \".txt\")))",
+      "print(\"{}!\".format(\"hi\"))",
+      "print(\"及格区间\")"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(\"AbC\".lower())",
+     "out": "abc",
+     "name": "upper lower",
+     "tip": "字符串是不可变的，方法返回新串，原串不变。",
+     "wrongs": [
+      "print(\"7\".zfill(3))",
+      "print(\"a.py\".endswith((\".py\",\".js\")))",
+      "print(type(\"abc\"))"
+     ]
+    },
+    {
+     "code": "s = \"a,b,c\"\n______\nprint(\"a b c\".split())",
+     "ans": "print(s.split(\",\"))",
+     "out": "['a', 'b', 'c']\n['a', 'b', 'c']",
+     "name": "split 分割",
+     "tip": "不传参数时按任意空白字符分割，连续空白会合并。",
+     "wrongs": [
+      "print(type(True))",
+      "print()",
+      "print(2 + 3 * 4)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(\"1 2\".split())",
+     "out": "['1', '2']",
+     "name": "split 分割",
+     "tip": "不传参数时按任意空白字符分割，连续空白会合并。",
+     "wrongs": [
+      "print(list(range(5)))",
+      "print(\"你好，Python\")",
+      "print(\"★\" * 5)"
+     ]
+    },
+    {
+     "code": "words = [\"a\", \"b\", \"c\"]\n______",
+     "ans": "print(\"-\".join(words))",
+     "out": "a-b-c",
+     "name": "join 连接",
+     "tip": "join 是分隔符调用的方法，不是列表调用，写成 \",\".join(list)。",
+     "wrongs": [
+      "print(\"{}-{}\".format(\"a\", \"b\"))",
+      "print(3 > 2 and 5 < 4)",
+      "print(\"苹果\", 3, \"元\")"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(\"/\".join([\"x\",\"y\"]))",
+     "out": "x/y",
+     "name": "join 连接",
+     "tip": "join 是分隔符调用的方法，不是列表调用，写成 \",\".join(list)。",
+     "wrongs": [
+      "print(\"b\")",
+      "print(\"{}岁\".format(18))",
+      "print(int(\"7\")+1)"
+     ]
+    },
+    {
+     "code": "s = \"hello world\"\nprint(s.replace(\"world\", \"Python\"))\n______",
+     "ans": "print(s)",
+     "out": "hello Python\nhello world",
+     "name": "replace 替换",
+     "tip": "默认替换所有匹配项，原字符串不变。",
+     "wrongs": [
+      "print(\"AbC\".lower())",
+      "print(int(\"7\")+1)",
+      "print(\"{}!\".format(\"hi\"))"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(\"a-a\".replace(\"-\",\"+\"))",
+     "out": "a+a",
+     "name": "replace 替换",
+     "tip": "默认替换所有匹配项，原字符串不变。",
+     "wrongs": [
+      "print(3 == 3)",
+      "print({1,2}^{2,3})",
+      "print(\"苹果\", 3, \"元\")"
+     ]
+    },
+    {
+     "code": "s = \"  hello  \"\n______\nprint(s)",
+     "ans": "print(s.strip())",
+     "out": "hello\n  hello  ",
+     "name": "strip 去空白",
+     "tip": "strip 只去首尾，不去中间；lstrip/rstrip 只去一边。",
+     "wrongs": [
+      "print(7 % 2)",
+      "print(\"循环自然结束\")",
+      "print(round(3.14159, 2))"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(\" x \".strip())",
+     "out": "x",
+     "name": "strip 去空白",
+     "tip": "strip 只去首尾，不去中间；lstrip/rstrip 只去一边。",
+     "wrongs": [
+      "print(1)",
+      "print(\"-\" * 20)",
+      "print({1,2}^{2,3})"
+     ]
+    },
+    {
+     "code": "name = \"小明\"\nage = 18\n______\nprint(f\"{3+5}=8\")",
+     "ans": "print(f\"{name}今年{age}岁\")",
+     "out": "小明今年18岁\n8=8",
+     "name": "f-string 格式化",
+     "tip": "f 要在引号前面，花括号里可以写表达式。",
+     "wrongs": [
+      "print(\"我\" + str(age) + \"岁\")",
+      "print(3 in [1,2,3])",
+      "print(sorted([2,1]))"
+     ]
+    },
+    {
+     "code": "x=5\n______",
+     "ans": "print(f\"x={x}\")",
+     "out": "x=5",
+     "name": "f-string 格式化",
+     "tip": "f 要在引号前面，花括号里可以写表达式。",
+     "wrongs": [
+      "print(1)  # 行尾注释",
+      "print(1)",
+      "print(\"A\", \"B\", sep=\"-\")"
+     ]
+    },
+    {
+     "code": "s = \"hello\"\nprint(s[0])\n______\nprint(s[-1])",
+     "ans": "print(s[1:4])",
+     "out": "h\nell\no",
+     "name": "字符串索引切片",
+     "tip": "字符串不能像列表那样按下标修改，s[0]=\"H\" 会报错。",
+     "wrongs": [
+      "print(\"a\")",
+      "print(s.upper())",
+      "print(\"5\".rjust(3))"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(\"abc\"[1:])",
+     "out": "bc",
+     "name": "字符串索引切片",
+     "tip": "字符串不能像列表那样按下标修改，s[0]=\"H\" 会报错。",
+     "wrongs": [
+      "print(bool(None), bool(False))",
+      "print(\"A\")",
+      "print(2)"
+     ]
+    },
+    {
+     "code": "______\nprint(\"12a\".isdigit())",
+     "ans": "print(\"123\".isdigit())",
+     "out": "True\nFalse",
+     "name": "字符串 isdigit",
+     "tip": "isdigit 判断的是字符串，整数 123 没有这个方法。",
+     "wrongs": [
+      "print(\"n=\"+str(9))",
+      "print(\"叫\")",
+      "print(7 * 3)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(\"42\".isdigit())",
+     "out": "True",
+     "name": "字符串 isdigit",
+     "tip": "isdigit 判断的是字符串，整数 123 没有这个方法。",
+     "wrongs": [
+      "print(\"=\"*3)",
+      "print(\"叫\")",
+      "print(\"hello WORLD\".capitalize())"
+     ]
+    },
+    {
+     "code": "s = \"hello\"\n______\nprint(s.find(\"z\"))",
+     "ans": "print(s.find(\"ll\"))",
+     "out": "2\n-1",
+     "name": "字符串 find",
+     "tip": "find 找不到返回 -1 不报错；index() 找不到会报错。",
+     "wrongs": [
+      "print(\"abc\".find(\"b\"))",
+      "print(\"有名字\")",
+      "print(0.1+0.2==0.3)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(\"abc\".find(\"b\"))",
+     "out": "1",
+     "name": "字符串 find",
+     "tip": "find 找不到返回 -1 不报错；index() 找不到会报错。",
+     "wrongs": [
+      "print(1,2,3,sep=\",\")",
+      "print(\"12a\".isdigit())",
+      "print(\"aa\".count(\"a\"))"
+     ]
+    },
+    {
+     "code": "s = \"hello.py\"\n______\nprint(s.endswith(\".py\"))",
+     "ans": "print(s.startswith(\"hello\"))",
+     "out": "True\nTrue",
+     "name": "字符串 startswith",
+     "tip": "startswith 判断开头，endswith 判断结尾，常用来判断文件类型。",
+     "wrongs": [
+      "print(0.1 + 0.2)",
+      "print(\"偶\")",
+      "print(7 % 2)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(\"test.txt\".endswith(\".txt\"))",
+     "out": "True",
+     "name": "字符串 startswith",
+     "tip": "startswith 判断开头，endswith 判断结尾，常用来判断文件类型。",
+     "wrongs": [
+      "print(\"ok\")",
+      "print(list(set([1,1,2])))",
+      "print(\"n=\"+str(9))"
+     ]
+    },
+    {
+     "code": "______\nprint(\"hi\".ljust(5, \"-\"))",
+     "ans": "print(\"5\".rjust(3))",
+     "out": "  5\nhi---",
+     "name": "字符串 rjust 对齐",
+     "tip": "第一个参数是总宽度，第二个参数是填充字符。",
+     "wrongs": [
+      "print(0 and 5)",
+      "print(\"成年\")",
+      "print(2 + 3 * 4)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(\"7\".zfill(3))",
+     "out": "007",
+     "name": "字符串 rjust 对齐",
+     "tip": "第一个参数是总宽度，第二个参数是填充字符。",
+     "wrongs": [
+      "print(\"你好，Python\")",
+      "print(\"转换失败，请输入数字\")",
+      "print(not False)"
+     ]
+    },
+    {
+     "code": "s = \"hello\"\n______",
+     "ans": "print(s[::-1])",
+     "out": "olleh",
+     "name": "综合 字符串反转",
+     "tip": "[::-1] 是步长为 -1 的切片，从后往前取，是反转的常用写法。",
+     "wrongs": [
+      "print(\"abc\"[::-1])",
+      "print({x:x for x in range(2)})",
+      "print(apply(abs, -3)) if False else print(abs(-3))"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(\"abc\"[::-1])",
+     "out": "cba",
+     "name": "综合 字符串反转",
+     "tip": "[::-1] 是步长为 -1 的切片，从后往前取，是反转的常用写法。",
+     "wrongs": [
+      "print(7 + 3)",
+      "print(\"Hello\")",
+      "print((lambda x:x+1)(4))"
+     ]
+    },
+    {
+     "code": "print(\"hello WORLD\".capitalize())\n______",
+     "ans": "print(\"hello world\".title())",
+     "out": "Hello world\nHello World",
+     "name": "字符串 capitalize",
+     "tip": "title 让每个单词首字母大写，capitalize 只管第一个字母。",
+     "wrongs": [
+      "print(sorted([\"bb\",\"a\"],key=len))",
+      "print(\"a b\".isspace())",
+      "print(list(range(3,0,-1)))"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(\"abc\".capitalize())",
+     "out": "Abc",
+     "name": "字符串 capitalize",
+     "tip": "title 让每个单词首字母大写，capitalize 只管第一个字母。",
+     "wrongs": [
+      "print({1,2}^{2,3})",
+      "print(\"及格\")",
+      "print(\"a.py\".endswith((\".py\",\".js\")))"
+     ]
+    },
+    {
+     "code": "s = \"a:b:c\"\n______",
+     "ans": "print(s.partition(\":\"))",
+     "out": "('a', ':', 'b:c')",
+     "name": "字符串 partition",
+     "tip": "返回的是元组，即使找不到分隔符也会返回三段。",
+     "wrongs": [
+      "print({1,2}&{2,3})",
+      "print(not True)",
+      "print(\"hi\"*2)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(\"a-b\".partition(\"-\"))",
+     "out": "('a', '-', 'b')",
+     "name": "字符串 partition",
+     "tip": "返回的是元组，即使找不到分隔符也会返回三段。",
+     "wrongs": [
+      "print(2 + 3 * 4)",
+      "print(max([3,9,2]))",
+      "print(\"优秀\")"
+     ]
+    },
+    {
+     "code": "s = \"banana\"\nprint(s.count(\"a\"))\n______",
+     "ans": "print(s.count(\"na\"))",
+     "out": "3\n2",
+     "name": "字符串 count",
+     "tip": "count 不重叠统计，比如 \"aaa\".count(\"aa\") 是 1 不是 2。",
+     "wrongs": [
+      "print(\"abc\".find(\"b\"))",
+      "print(\"a\\nb\")",
+      "print(1<2 and 2<3)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(\"aa\".count(\"a\"))",
+     "out": "2",
+     "name": "字符串 count",
+     "tip": "count 不重叠统计，比如 \"aaa\".count(\"aa\") 是 1 不是 2。",
+     "wrongs": [
+      "print(\"   \".isspace())",
+      "print(\"-\" * 20)",
+      "print(\"a b\".isspace())"
+     ]
+    },
+    {
+     "code": "print(\"   \".isspace())\n______",
+     "ans": "print(\"a b\".isspace())",
+     "out": "True\nFalse",
+     "name": "字符串 isspace",
+     "tip": "空字符串 \"\" 的 isspace() 是 False。",
+     "wrongs": [
+      "print(123)",
+      "print(\"abc\"[1:])",
+      "print(1 + 2 * 3)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(\" \".isspace())",
+     "out": "True",
+     "name": "字符串 isspace",
+     "tip": "空字符串 \"\" 的 isspace() 是 False。",
+     "wrongs": [
+      "print(10/4)",
+      "print(2+3*2)",
+      "print(\"{}!\".format(\"hi\"))"
+     ]
+    },
+    {
+     "code": "s = \"test.py\"\n______",
+     "ans": "print(s.endswith((\".py\", \".txt\")))",
+     "out": "True",
+     "name": "字符串 startswith 元组",
+     "tip": "传元组可以一次判断多种后缀，比多次调用方便。",
+     "wrongs": [
+      "print(2 ** 3 ** 2)",
+      "print((1 + 2) * 3)",
+      "print(\"hello world\".title())"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(\"a.py\".endswith((\".py\",\".js\")))",
+     "out": "True",
+     "name": "字符串 startswith 元组",
+     "tip": "传元组可以一次判断多种后缀，比多次调用方便。",
+     "wrongs": [
+      "print(1,2,3,sep=\",\")",
+      "print(len(\"hello\"))",
+      "print(not True)"
+     ]
+    }
+   ],
+   "L3": []
+  },
+  {
+   "ch": 9,
+   "L1": [
+    {
+     "code": "def greet():\n    print(\"你好\")\ngreet()\ngreet()",
+     "out": "你好\n你好",
+     "name": "函数定义"
+    },
+    {
+     "code": "def f():\n    print(\"hi\")\nf()",
+     "out": "hi",
+     "name": "函数定义"
+    },
+    {
+     "code": "def greet(name):\n    print(\"你好，\" + name)\ngreet(\"小明\")\ngreet(\"小红\")",
+     "out": "你好，小明\n你好，小红",
+     "name": "函数参数"
+    },
+    {
+     "code": "def f(x):\n    print(x)\nf(3)",
+     "out": "3",
+     "name": "函数参数"
+    },
+    {
+     "code": "def add(a, b):\n    return a + b\nresult = add(3, 5)\nprint(result)",
+     "out": "8",
+     "name": "返回值 return"
+    },
+    {
+     "code": "def f(x):\n    return x*2\nprint(f(4))",
+     "out": "8",
+     "name": "返回值 return"
+    },
+    {
+     "code": "def greet(name, msg=\"你好\"):\n    print(msg + \"，\" + name)\ngreet(\"小明\")\ngreet(\"小红\", \"早上好\")",
+     "out": "你好，小明\n早上好，小红",
+     "name": "默认参数"
+    },
+    {
+     "code": "def f(x=1):\n    print(x)\nf()",
+     "out": "1",
+     "name": "默认参数"
+    },
+    {
+     "code": "def calc(a, b):\n    return a+b, a-b\nx, y = calc(5, 3)\nprint(x, y)",
+     "out": "8 2",
+     "name": "多返回值"
+    },
+    {
+     "code": "def f():\n    return 1,2\nprint(f())",
+     "out": "(1, 2)",
+     "name": "多返回值"
+    },
+    {
+     "code": "def factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n-1)\nprint(factorial(5))",
+     "out": "120",
+     "name": "函数递归"
+    },
+    {
+     "code": "f = lambda x: x * 2\nprint(f(5))\nnums = [3, 1, 2]\nnums.sort(key=lambda x: -x)\nprint(nums)",
+     "out": "10\n[3, 2, 1]",
+     "name": "lambda 匿名函数"
+    },
+    {
+     "code": "print((lambda x:x+1)(4))",
+     "out": "5",
+     "name": "lambda 匿名函数"
+    },
+    {
+     "code": "def add(a, b):\n    \"\"\"返回两个数的和\"\"\"\n    return a + b\nprint(add.__doc__)",
+     "out": "返回两个数的和",
+     "name": "函数文档字符串"
+    },
+    {
+     "code": "def f():\n    \"\"\"说明\"\"\"\nprint(f.__doc__)",
+     "out": "说明",
+     "name": "函数文档字符串"
+    },
+    {
+     "code": "def f():\n    return 1, 2\nr = f()\nprint(r, type(r))",
+     "out": "(1, 2) <class 'tuple'>",
+     "name": "函数返回多个值本质"
+    },
+    {
+     "code": "print((lambda: (1,2))())",
+     "out": "(1, 2)",
+     "name": "函数返回多个值本质"
+    },
+    {
+     "code": "def info(name, age):\n    print(name, age)\ninfo(\"小明\", 18)\ninfo(age=18, name=\"小红\")",
+     "out": "小明 18\n小红 18",
+     "name": "参数位置与关键字"
+    },
+    {
+     "code": "def f(a,b):\n    print(a,b)\nf(b=2,a=1)",
+     "out": "1 2",
+     "name": "参数位置与关键字"
+    },
+    {
+     "code": "def add_all(*nums):\n    return sum(nums)\nprint(add_all(1, 2, 3))\nprint(add_all(1, 2, 3, 4))",
+     "out": "6\n10",
+     "name": "可变参数 args"
+    },
+    {
+     "code": "def f(*a):\n    print(a)\nf(1,2)",
+     "out": "(1, 2)",
+     "name": "可变参数 args"
+    },
+    {
+     "code": "def show(**info):\n    print(info)\nshow(name=\"小明\", age=18)",
+     "out": "{'name': '小明', 'age': 18}",
+     "name": "关键字参数 kwargs"
+    },
+    {
+     "code": "def f(**kw):\n    print(kw)\nf(a=1)",
+     "out": "{'a': 1}",
+     "name": "关键字参数 kwargs"
+    },
+    {
+     "code": "def f1():\n    print(1)\ndef f2():\n    return 2\na = f1()\nb = f2()\nprint(a, b)",
+     "out": "1\nNone 2",
+     "name": "函数打印与返回区别"
+    },
+    {
+     "code": "def f():\n    return 3\nprint(f())",
+     "out": "3",
+     "name": "函数打印与返回区别"
+    },
+    {
+     "code": "count = 0\ndef add():\n    global count\ncount += 1\nadd()\nprint(count)",
+     "out": "1",
+     "name": "全局变量 global"
+    },
+    {
+     "code": "def apply(f, x):\n    return f(x)\nprint(apply(lambda n: n*2, 5))",
+     "out": "10",
+     "name": "高阶函数"
+    },
+    {
+     "code": "print(apply(abs, -3)) if False else print(abs(-3))",
+     "out": "3",
+     "name": "高阶函数"
+    }
+   ],
+   "L2": [
+    {
+     "code": "def add(a, b):\n    return a + b\nresult = add(3, 5)\n______",
+     "ans": "print(result)",
+     "out": "8",
+     "name": "返回值 return",
+     "tip": "没有 return 的函数返回 None；return 之后的代码不会执行。",
+     "wrongs": [
+      "print(sum([1,2,3]))",
+      "print(\"及格\")",
+      "print(1)"
+     ]
+    },
+    {
+     "code": "def f(x):\n    return x*2\n______",
+     "ans": "print(f(4))",
+     "out": "8",
+     "name": "返回值 return",
+     "tip": "没有 return 的函数返回 None；return 之后的代码不会执行。",
+     "wrongs": [
+      "print(len(\"hello\"))",
+      "print(\"正奇数\")",
+      "print(0.1 + 0.2)"
+     ]
+    },
+    {
+     "code": "def calc(a, b):\n    return a+b, a-b\nx, y = calc(5, 3)\n______",
+     "ans": "print(x, y)",
+     "out": "8 2",
+     "name": "多返回值",
+     "tip": "多个返回值本质是元组，可以用两个变量接收。",
+     "wrongs": [
+      "print({1,2}&{2,3})",
+      "print(2<3<4)",
+      "print(round(3.6))"
+     ]
+    },
+    {
+     "code": "def f():\n    return 1,2\n______",
+     "ans": "print(f())",
+     "out": "(1, 2)",
+     "name": "多返回值",
+     "tip": "多个返回值本质是元组，可以用两个变量接收。",
+     "wrongs": [
+      "print(\"ok\")",
+      "print(\"7\".zfill(3))",
+      "print(\"优秀或不及格\")"
+     ]
+    },
+    {
+     "code": "def factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n-1)\n______",
+     "ans": "print(factorial(5))",
+     "out": "120",
+     "name": "函数递归",
+     "tip": "递归必须有终止条件，否则会无限递归导致栈溢出。",
+     "wrongs": [
+      "print(\"看我\")  # 行尾也是注释",
+      "print(\"abc\".islower())",
+      "print(1)  # 行尾注释"
+     ]
+    },
+    {
+     "code": "f = lambda x: x * 2\nprint(f(5))\nnums = [3, 1, 2]\nnums.sort(key=lambda x: -x)\n______",
+     "ans": "print(nums)",
+     "out": "10\n[3, 2, 1]",
+     "name": "lambda 匿名函数",
+     "tip": "lambda 只能写一行表达式，复杂逻辑用 def。",
+     "wrongs": [
+      "print(\"优秀\")",
+      "print(\"汪汪\")",
+      "print(True or 1/0)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print((lambda x:x+1)(4))",
+     "out": "5",
+     "name": "lambda 匿名函数",
+     "tip": "lambda 只能写一行表达式，复杂逻辑用 def。",
+     "wrongs": [
+      "print(False and 1/0)",
+      "print(\"一定执行\")",
+      "print(\"转换失败，请输入数字\")"
+     ]
+    },
+    {
+     "code": "def add(a, b):\n    \"\"\"返回两个数的和\"\"\"\n    return a + b\n______",
+     "ans": "print(add.__doc__)",
+     "out": "返回两个数的和",
+     "name": "函数文档字符串",
+     "tip": "文档字符串用三引号，紧跟着 def 的下一行。",
+     "wrongs": [
+      "print(3 + 5)",
+      "print(7 - 3)",
+      "print(\"未成年\")"
+     ]
+    },
+    {
+     "code": "def f():\n    \"\"\"说明\"\"\"\n______",
+     "ans": "print(f.__doc__)",
+     "out": "说明",
+     "name": "函数文档字符串",
+     "tip": "文档字符串用三引号，紧跟着 def 的下一行。",
+     "wrongs": [
+      "print(\"n\"+str(1))",
+      "print(set([1,1,2]))",
+      "print(\" \".isspace())"
+     ]
+    },
+    {
+     "code": "def f():\n    return 1, 2\nr = f()\n______",
+     "ans": "print(r, type(r))",
+     "out": "(1, 2) <class 'tuple'>",
+     "name": "函数返回多个值本质",
+     "tip": "可以用元组解包接收，也可以直接当元组用。",
+     "wrongs": [
+      "print(bool(None), bool(False))",
+      "print((lambda: (1,2))())",
+      "print(\"一定执行\")"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print((lambda: (1,2))())",
+     "out": "(1, 2)",
+     "name": "函数返回多个值本质",
+     "tip": "可以用元组解包接收，也可以直接当元组用。",
+     "wrongs": [
+      "print(7 / 2)",
+      "print(\"7\".zfill(3))",
+      "print(2 in [1,2,3])"
+     ]
+    },
+    {
+     "code": "def add_all(*nums):\n    return sum(nums)\nprint(add_all(1, 2, 3))\n______",
+     "ans": "print(add_all(1, 2, 3, 4))",
+     "out": "6\n10",
+     "name": "可变参数 args",
+     "tip": "*args 要放在普通参数后面。",
+     "wrongs": [
+      "print(\" x \".strip())",
+      "print(\"{}-{}\".format(\"a\", \"b\"))",
+      "print(round(2.5))"
+     ]
+    },
+    {
+     "code": "def f1():\n    print(1)\ndef f2():\n    return 2\na = f1()\nb = f2()\n______",
+     "ans": "print(a, b)",
+     "out": "1\nNone 2",
+     "name": "函数打印与返回区别",
+     "tip": "没有 return 的函数返回 None；别把 print 当 return 用。",
+     "wrongs": [
+      "print(2 ** 3)",
+      "print((1 + 2) * 3)",
+      "print(7 + 3)"
+     ]
+    },
+    {
+     "code": "def f():\n    return 3\n______",
+     "ans": "print(f())",
+     "out": "3",
+     "name": "函数打印与返回区别",
+     "tip": "没有 return 的函数返回 None；别把 print 当 return 用。",
+     "wrongs": [
+      "print(\"a\" + str(5))",
+      "print(\"可以构成三角形\")",
+      "print(\"大\")"
+     ]
+    },
+    {
+     "code": "count = 0\ndef add():\n    global count\ncount += 1\nadd()\n______",
+     "ans": "print(count)",
+     "out": "1",
+     "name": "全局变量 global",
+     "tip": "不声明 global 时，函数内的赋值会创建局部变量。",
+     "wrongs": [
+      "print(3 > 2 and 5 > 4)",
+      "print(round(2.5))",
+      "print(\"123\".isdigit())"
+     ]
+    },
+    {
+     "code": "def apply(f, x):\n    return f(x)\n______",
+     "ans": "print(apply(lambda n: n*2, 5))",
+     "out": "10",
+     "name": "高阶函数",
+     "tip": "能接收函数作为参数的函数叫高阶函数。",
+     "wrongs": [
+      "print(list(range(2,6)))",
+      "print(\"正奇数\")",
+      "print(2 + 3 * 4)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(apply(abs, -3)) if False else print(abs(-3))",
+     "out": "3",
+     "name": "高阶函数",
+     "tip": "能接收函数作为参数的函数叫高阶函数。",
+     "wrongs": [
+      "print(False and 1/0)",
+      "print(\"n=\"+str(9))",
+      "print(\"12a\".isdigit())"
+     ]
+    }
+   ],
+   "L3": []
+  },
+  {
+   "ch": 10,
+   "L1": [
+    {
+     "code": "try:\n    x = int(\"abc\")\nexcept ValueError:\n    print(\"转换失败，请输入数字\")",
+     "out": "转换失败，请输入数字",
+     "name": "try except"
+    },
+    {
+     "code": "try:\n    1/0\nexcept ZeroDivisionError:\n    print(\"除数不能为0\")",
+     "out": "除数不能为0",
+     "name": "try except"
+    },
+    {
+     "code": "try:\n    print(10 / 0)\nexcept ZeroDivisionError:\n    print(\"除数不能为 0\")",
+     "out": "除数不能为 0",
+     "name": "异常处理 除零"
+    },
+    {
+     "code": "try:\n    x = 1\nexcept:\n    print(\"出错\")\nelse:\n    print(\"没出错\")\nfinally:\n    print(\"一定执行\")",
+     "out": "没出错\n一定执行",
+     "name": "异常 else finally"
+    },
+    {
+     "code": "try:\n    x = int(\"abc\")\nexcept (ValueError, TypeError) as e:\n    print(\"出错了:\", type(e).__name__)",
+     "out": "出错了: ValueError",
+     "name": "捕获多个异常"
+    },
+    {
+     "code": "def check(n):\n    if n < 0:\n        raise ValueError(\"不能是负数\")\n    return n\nprint(check(5))",
+     "out": "5",
+     "name": "raise 主动抛错"
+    },
+    {
+     "code": "try:\n    print(\"尝试\")\nfinally:\n    print(\"清理\")",
+     "out": "尝试\n清理",
+     "name": "finally 清理"
+    }
+   ],
+   "L2": [
+    {
+     "code": "def check(n):\n    if n < 0:\n        raise ValueError(\"不能是负数\")\n    return n\n______",
+     "ans": "print(check(5))",
+     "out": "5",
+     "name": "raise 主动抛错",
+     "tip": "主动抛错用于参数校验，让调用者知道哪里不对。",
+     "wrongs": [
+      "print(1<2 and 2<3)",
+      "print(\"ABC\".isupper())",
+      "print(\"你好，Python\")"
+     ]
+    }
+   ],
+   "L3": []
+  },
+  {
+   "ch": 11,
+   "L1": [
+    {
+     "code": "class Dog:\n    def bark(self):\n        print(\"汪汪\")\nd = Dog()\nd.bark()",
+     "out": "汪汪",
+     "name": "类与对象"
+    },
+    {
+     "code": "class A:\n    def hi(self):\n        print(\"hi\")\nA().hi()",
+     "out": "hi",
+     "name": "类与对象"
+    },
+    {
+     "code": "class Student:\n    def __init__(self, name):\n        self.name = name\ns = Student(\"小明\")\nprint(s.name)",
+     "out": "小明",
+     "name": "__init__ 构造"
+    },
+    {
+     "code": "class P:\n    def __init__(self,x):\n        self.x=x\nprint(P(3).x)",
+     "out": "3",
+     "name": "__init__ 构造"
+    },
+    {
+     "code": "class Student:\n    school = \"一中\"\na = Student()\nb = Student()\na.name = \"小明\"\nprint(a.school, b.school)",
+     "out": "一中 一中",
+     "name": "类属性与实例属性"
+    },
+    {
+     "code": "class A:\n    x=1\nprint(A().x)",
+     "out": "1",
+     "name": "类属性与实例属性"
+    },
+    {
+     "code": "class Counter:\n    def __init__(self):\n        self.n = 0\n    def add(self):\n        self.n += 1\nc = Counter()\nc.add()\nprint(c.n)",
+     "out": "1",
+     "name": "类方法 self"
+    },
+    {
+     "code": "class C:\n    def f(self):\n        return 1\nprint(C().f())",
+     "out": "1",
+     "name": "类方法 self"
+    },
+    {
+     "code": "class Animal:\n    def speak(self):\n        print(\"叫\")\nclass Dog(Animal):\n    pass\nd = Dog()\nd.speak()",
+     "out": "叫",
+     "name": "继承基础"
+    },
+    {
+     "code": "class A:\n    def f(self):\n        print(1)\nclass B(A):\n    pass\nB().f()",
+     "out": "1",
+     "name": "继承基础"
+    },
+    {
+     "code": "class Animal:\n    def speak(self):\n        print(\"叫\")\nclass Dog(Animal):\n    def speak(self):\n        print(\"汪汪\")\nDog().speak()",
+     "out": "汪汪",
+     "name": "方法重写"
+    },
+    {
+     "code": "class A:\n    def f(self):\n        print(\"A\")\nclass B(A):\n    def f(self):\n        super().f()\n        print(\"B\")\nB().f()",
+     "out": "A\nB",
+     "name": "super 调用父类"
+    },
+    {
+     "code": "class Point:\n    def __init__(self, x, y):\n        self.x, self.y = x, y\n    def __str__(self):\n        return f\"({self.x},{self.y})\"\nprint(Point(1, 2))",
+     "out": "(1,2)",
+     "name": "__str__ 方法"
+    }
+   ],
+   "L2": [
+    {
+     "code": "class Student:\n    def __init__(self, name):\n        self.name = name\ns = Student(\"小明\")\n______",
+     "ans": "print(s.name)",
+     "out": "小明",
+     "name": "__init__ 构造",
+     "tip": "__init__ 前后各两个下划线；self.name 是对象属性。",
+     "wrongs": [
+      "print(3 > 2 and 5 > 4)",
+      "print(\"a\\\\nb\")",
+      "print(list(range(3)))"
+     ]
+    },
+    {
+     "code": "class P:\n    def __init__(self,x):\n        self.x=x\n______",
+     "ans": "print(P(3).x)",
+     "out": "3",
+     "name": "__init__ 构造",
+     "tip": "__init__ 前后各两个下划线；self.name 是对象属性。",
+     "wrongs": [
+      "print(\"b\")",
+      "print(123)",
+      "print(2 + 3 * 4)"
+     ]
+    },
+    {
+     "code": "class Student:\n    school = \"一中\"\na = Student()\nb = Student()\na.name = \"小明\"\n______",
+     "ans": "print(a.school, b.school)",
+     "out": "一中 一中",
+     "name": "类属性与实例属性",
+     "tip": "改类属性影响所有对象；改实例属性只影响自己。",
+     "wrongs": [
+      "print(1)",
+      "print(\"{}岁\".format(18))",
+      "print(type(10))"
+     ]
+    },
+    {
+     "code": "class A:\n    x=1\n______",
+     "ans": "print(A().x)",
+     "out": "1",
+     "name": "类属性与实例属性",
+     "tip": "改类属性影响所有对象；改实例属性只影响自己。",
+     "wrongs": [
+      "print(3**2)",
+      "print(\"a.py\".endswith((\".py\",\".js\")))",
+      "print(1,2,3,sep=\",\")"
+     ]
+    },
+    {
+     "code": "class Counter:\n    def __init__(self):\n        self.n = 0\n    def add(self):\n        self.n += 1\nc = Counter()\nc.add()\n______",
+     "ans": "print(c.n)",
+     "out": "1",
+     "name": "类方法 self",
+     "tip": "调用方法时不用传 self，Python 自动传。",
+     "wrongs": [
+      "print(7 + 3)",
+      "print(\"test.txt\".endswith(\".txt\"))",
+      "print()"
+     ]
+    },
+    {
+     "code": "class C:\n    def f(self):\n        return 1\n______",
+     "ans": "print(C().f())",
+     "out": "1",
+     "name": "类方法 self",
+     "tip": "调用方法时不用传 self，Python 自动传。",
+     "wrongs": [
+      "print(\"有名字\")",
+      "print(\"hi\".ljust(5, \"-\"))",
+      "print(\"Hello\")"
+     ]
+    },
+    {
+     "code": "class A:\n    def f(self):\n        print(\"A\")\nclass B(A):\n    def f(self):\n        super().f()\n______\nB().f()",
+     "ans": "        print(\"B\")",
+     "out": "A\nB",
+     "name": "super 调用父类",
+     "tip": "super() 常用于先执行父类逻辑再加自己的逻辑。",
+     "wrongs": [
+      "print(3 <= 3)",
+      "print(int(\"7\")+1)",
+      "print(None is False)"
+     ]
+    },
+    {
+     "code": "class Point:\n    def __init__(self, x, y):\n        self.x, self.y = x, y\n    def __str__(self):\n        return f\"({self.x},{self.y})\"\n______",
+     "ans": "print(Point(1, 2))",
+     "out": "(1,2)",
+     "name": "__str__ 方法",
+     "tip": "__str__ 必须返回字符串。",
+     "wrongs": [
+      "print(float(\"2.5\"))",
+      "print(\"除数不能为0\")",
+      "print(7 * 3)"
+     ]
+    }
+   ],
+   "L3": []
+  },
+  {
+   "ch": 12,
+   "L1": [
+    {
+     "code": "import math\nprint(math.sqrt(16))\nprint(math.pi)",
+     "out": "4.0\n3.141592653589793",
+     "name": "import 导入"
+    },
+    {
+     "code": "import math\nprint(math.floor(2.9))",
+     "out": "2",
+     "name": "import 导入"
+    },
+    {
+     "code": "print(abs(-5))\nprint(abs(3))",
+     "out": "5\n3",
+     "name": "abs 绝对值"
+    },
+    {
+     "code": "print(abs(-2.5))",
+     "out": "2.5",
+     "name": "abs 绝对值"
+    },
+    {
+     "code": "print(round(3.6))\nprint(round(3.14159, 2))",
+     "out": "4\n3.14",
+     "name": "round 舍入规则"
+    },
+    {
+     "code": "print(round(2.5))",
+     "out": "2",
+     "name": "round 舍入规则"
+    },
+    {
+     "code": "import math as m\nprint(m.pi)",
+     "out": "3.141592653589793",
+     "name": "import as 别名"
+    },
+    {
+     "code": "from math import sqrt, pi\nprint(sqrt(16))\nprint(pi)",
+     "out": "4.0\n3.141592653589793",
+     "name": "from import"
+    },
+    {
+     "code": "from math import sqrt\nprint(sqrt(4))",
+     "out": "2.0",
+     "name": "from import"
+    },
+    {
+     "code": "import json\nd = {\"name\": \"小明\", \"age\": 18}\ns = json.dumps(d, ensure_ascii=False)\nprint(s)",
+     "out": "{\"name\": \"小明\", \"age\": 18}",
+     "name": "json dumps"
+    },
+    {
+     "code": "import json\ns = '{\"a\": 1}'\nd = json.loads(s)\nprint(d[\"a\"])",
+     "out": "1",
+     "name": "json loads"
+    }
+   ],
+   "L2": [
+    {
+     "code": "import math\n______\nprint(math.pi)",
+     "ans": "print(math.sqrt(16))",
+     "out": "4.0\n3.141592653589793",
+     "name": "import 导入",
+     "tip": "导入后的功能要用 模块名.功能名 的形式调用。",
+     "wrongs": [
+      "print([1,1,2].count(1))",
+      "print(\"正奇数\")",
+      "print(list(set([1,1,2])))"
+     ]
+    },
+    {
+     "code": "import math\n______",
+     "ans": "print(math.floor(2.9))",
+     "out": "2",
+     "name": "import 导入",
+     "tip": "导入后的功能要用 模块名.功能名 的形式调用。",
+     "wrongs": [
+      "print(None is False)",
+      "print(type(\"abc\"))",
+      "print(2 in [1,2,3])"
+     ]
+    },
+    {
+     "code": "print(abs(-5))\n______",
+     "ans": "print(abs(3))",
+     "out": "5\n3",
+     "name": "abs 绝对值",
+     "tip": "abs 对浮点数也可用，返回类型不变。",
+     "wrongs": [
+      "print(1<2 and 2<3)",
+      "print(\"Abc\".islower())",
+      "print(3 == 2)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(abs(-2.5))",
+     "out": "2.5",
+     "name": "abs 绝对值",
+     "tip": "abs 对浮点数也可用，返回类型不变。",
+     "wrongs": [
+      "print(\"ABC\".isupper())",
+      "print(\"A\".isupper())",
+      "print(\"除数不能为0\")"
+     ]
+    },
+    {
+     "code": "______\nprint(round(3.14159, 2))",
+     "ans": "print(round(3.6))",
+     "out": "4\n3.14",
+     "name": "round 舍入规则",
+     "tip": "round(2.5) 得 2、round(3.5) 得 4；需要传统四舍五入请用 Decimal。",
+     "wrongs": [
+      "print(\"-\" * 20)",
+      "print(\"hi\")",
+      "print(\"*\", end=\"\")"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(round(2.5))",
+     "out": "2",
+     "name": "round 舍入规则",
+     "tip": "round(2.5) 得 2、round(3.5) 得 4；需要传统四舍五入请用 Decimal。",
+     "wrongs": [
+      "print(list(range(3)))",
+      "print(\"hi\"*2)",
+      "print(\"*\", end=\"\")"
+     ]
+    },
+    {
+     "code": "import math as m\n______",
+     "ans": "print(m.pi)",
+     "out": "3.141592653589793",
+     "name": "import as 别名",
+     "tip": "别名只在当前文件有效，是常用写法。",
+     "wrongs": [
+      "print(\"C\")",
+      "print(\"abc\".islower())",
+      "print(\"a\" + str(5))"
+     ]
+    },
+    {
+     "code": "from math import sqrt, pi\n______\nprint(pi)",
+     "ans": "print(sqrt(16))",
+     "out": "4.0\n3.141592653589793",
+     "name": "from import",
+     "tip": "from 导入后直接用名字，但可能和自己的变量重名，要小心。",
+     "wrongs": [
+      "print(not False)",
+      "print(\"a\"<\"b\")",
+      "print(\"没出错\")"
+     ]
+    },
+    {
+     "code": "from math import sqrt\n______",
+     "ans": "print(sqrt(4))",
+     "out": "2.0",
+     "name": "from import",
+     "tip": "from 导入后直接用名字，但可能和自己的变量重名，要小心。",
+     "wrongs": [
+      "print(\"a b\".isspace())",
+      "print(10/4)",
+      "print(\"Hello\")"
+     ]
+    },
+    {
+     "code": "import json\nd = {\"name\": \"小明\", \"age\": 18}\ns = json.dumps(d, ensure_ascii=False)\n______",
+     "ans": "print(s)",
+     "out": "{\"name\": \"小明\", \"age\": 18}",
+     "name": "json dumps",
+     "tip": "ensure_ascii=False 让中文正常显示，否则会变成 \\u 编码。",
+     "wrongs": [
+      "print(abs(-2.5))",
+      "print(2 ** 3)",
+      "print(d[\"name\"])"
+     ]
+    },
+    {
+     "code": "import json\ns = '{\"a\": 1}'\nd = json.loads(s)\n______",
+     "ans": "print(d[\"a\"])",
+     "out": "1",
+     "name": "json loads",
+     "tip": "JSON 的键和字符串必须用双引号。",
+     "wrongs": [
+      "print(1<2 and 2<3)",
+      "print(\"Hello\")",
+      "print(list(set([1,1,2])))"
+     ]
+    }
+   ],
+   "L3": []
+  },
+  {
+   "ch": 13,
+   "L1": [
+    {
+     "code": "def is_prime(n):\n    if n < 2:\n        return False\n    for i in range(2, int(n**0.5)+1):\n        if n % i == 0:\n            return False\n    return True\nprint(is_prime(7), is_prime(8))",
+     "out": "True False",
+     "name": "判断素数"
+    },
+    {
+     "code": "scores = [85, 92, 76, 88]\navg = sum(scores) / len(scores)\nprint(f\"平均分 {avg:.1f}\")",
+     "out": "平均分 85.2",
+     "name": "计算平均分"
+    },
+    {
+     "code": "a=[1,2,3]\nprint(sum(a)/len(a))",
+     "out": "2.0",
+     "name": "计算平均分"
+    },
+    {
+     "code": "scores = [85, 92, 76, 88]\nprint(\"最高分\", max(scores))\nprint(\"最低分\", min(scores))",
+     "out": "最高分 92\n最低分 76",
+     "name": "求最高分"
+    },
+    {
+     "code": "print(max([3,9,2]))",
+     "out": "9",
+     "name": "求最高分"
+    },
+    {
+     "code": "scores = [85, 56, 92, 48, 70]\npassed = 0\nfor s in scores:\n    if s >= 60:\n        passed += 1\nprint(\"及格\", passed, \"人\")",
+     "out": "及格 3 人",
+     "name": "统计及格人数"
+    },
+    {
+     "code": "a=[50,60,70]\nprint(sum(1 for x in a if x>=60))",
+     "out": "2",
+     "name": "统计及格人数"
+    },
+    {
+     "code": "todos = []\ntodos.append(\"买菜\")\ntodos.append(\"写代码\")\nprint(\"待办：\", todos)\ndone = todos.pop(0)\nprint(\"完成：\", done)\nprint(\"剩余：\", todos)",
+     "out": "待办： ['买菜', '写代码']\n完成： 买菜\n剩余： ['写代码']",
+     "name": "待办清单项目"
+    },
+    {
+     "code": "x = None\nprint(x)\nprint(x is None)",
+     "out": "None\nTrue",
+     "name": "空值 None"
+    },
+    {
+     "code": "print(None is None)",
+     "out": "True",
+     "name": "空值 None"
+    },
+    {
+     "code": "print(\"-\" * 20)\nprint(\"★\" * 5)",
+     "out": "--------------------\n★★★★★",
+     "name": "字符串乘法应用"
+    },
+    {
+     "code": "print(\"=\"*3)",
+     "out": "===",
+     "name": "字符串乘法应用"
+    },
+    {
+     "code": "a, b = 1, 2\nprint(a, b)\na, b = b, a\nprint(a, b)",
+     "out": "1 2\n2 1",
+     "name": "多重赋值"
+    },
+    {
+     "code": "x,y=3,4\nprint(x+y)",
+     "out": "7",
+     "name": "多重赋值"
+    },
+    {
+     "code": "print(\"ABC\".isupper())\nprint(\"abc\".islower())\nprint(\"Abc\".islower())",
+     "out": "True\nTrue\nFalse",
+     "name": "字符串大小写判断"
+    },
+    {
+     "code": "print(\"A\".isupper())",
+     "out": "True",
+     "name": "字符串大小写判断"
+    },
+    {
+     "code": "for i in range(1, 3):\n    for j in range(1, i+1):\n        print(f\"{j}x{i}={i*j}\", end=\"\\t\")\n    print()",
+     "out": "1x1=1\t\n1x2=2\t2x2=4\t",
+     "name": "打印九九乘法表"
+    },
+    {
+     "code": "scores = [85, 92, 56, 78]\navg = sum(scores) / len(scores)\npassed = sum(1 for s in scores if s >= 60)\nprint(f\"平均分{avg:.1f}，及格{passed}人\")",
+     "out": "平均分77.8，及格3人",
+     "name": "综合 成绩统计"
+    },
+    {
+     "code": "def is_leap(y):\n    return y % 4 == 0 and y % 100 != 0 or y % 400 == 0\nprint(is_leap(2024), is_leap(1900))",
+     "out": "True False",
+     "name": "综合 判断闰年"
+    },
+    {
+     "code": "data = [1.02, 0.98, 1.01, 0.99]\navg = sum(data) / len(data)\nprint(f\"平均值 {avg:.3f}\")",
+     "out": "平均值 1.000",
+     "name": "统计实验数据平均值"
+    },
+    {
+     "code": "a=[1.0,2.0]\nprint(sum(a)/len(a))",
+     "out": "1.5",
+     "name": "统计实验数据平均值"
+    },
+    {
+     "code": "data = [10, 11, 99, 12]\nfor x in data:\n    if x > 50:\n        print(\"异常值\", x)",
+     "out": "异常值 99",
+     "name": "找出异常数据"
+    },
+    {
+     "code": "for x in [1,9,2]:\n    if x>5: print(x)",
+     "out": "9",
+     "name": "找出异常数据"
+    },
+    {
+     "code": "scores = [92, 58, 85, 45, 90]\nstat = {\"优秀\":0, \"及格\":0, \"不及格\":0}\nfor s in scores:\n    if s >= 90: stat[\"优秀\"] += 1\n    elif s >= 60: stat[\"及格\"] += 1\n    else: stat[\"不及格\"] += 1\nprint(stat)",
+     "out": "{'优秀': 2, '及格': 1, '不及格': 2}",
+     "name": "统计成绩等级"
+    },
+    {
+     "code": "d={\"a\":0}\nd[\"a\"]+=1\nprint(d)",
+     "out": "{'a': 1}",
+     "name": "统计成绩等级"
+    },
+    {
+     "code": "schedule = {\"周一\":\"高数\", \"周二\":\"力学\", \"周三\":\"Python\"}\nday = \"周二\"\nprint(schedule.get(day, \"没课\"))",
+     "out": "力学",
+     "name": "课程表查询"
+    },
+    {
+     "code": "d={\"Mon\":\"A\"}\nprint(d.get(\"Sun\",\"无\"))",
+     "out": "无",
+     "name": "课程表查询"
+    },
+    {
+     "code": "def calc(a, b, op):\n    if op == \"+\":\n        return a + b\n    elif op == \"-\":\n        return a - b\n    return None\nprint(calc(3, 2, \"+\"))",
+     "out": "5",
+     "name": "综合 计算器"
+    },
+    {
+     "code": "s = \"aabbc\"\nd = {}\nfor c in s:\n    d[c] = d.get(c, 0) + 1\nprint(d)",
+     "out": "{'a': 2, 'b': 2, 'c': 1}",
+     "name": "综合 统计字符"
+    },
+    {
+     "code": "nums = [3, 1, 2]\nfor i in range(len(nums)):\n    for j in range(len(nums)-1-i):\n        if nums[j] > nums[j+1]:\n            nums[j], nums[j+1] = nums[j+1], nums[j]\nprint(nums)",
+     "out": "[1, 2, 3]",
+     "name": "综合 冒泡排序"
+    }
+   ],
+   "L2": [
+    {
+     "code": "def is_prime(n):\n    if n < 2:\n        return False\n    for i in range(2, int(n**0.5)+1):\n        if n % i == 0:\n            return False\n    return True\n______",
+     "ans": "print(is_prime(7), is_prime(8))",
+     "out": "True False",
+     "name": "判断素数",
+     "tip": "只需试除到平方根即可，不用除到 n-1；别忘记处理小于 2 的数。",
+     "wrongs": [
+      "print(list(range(1,10,2)))",
+      "print(1 + 2 * 3)",
+      "print(\"abc\".find(\"b\"))"
+     ]
+    },
+    {
+     "code": "scores = [85, 92, 76, 88]\navg = sum(scores) / len(scores)\n______",
+     "ans": "print(f\"平均分 {avg:.1f}\")",
+     "out": "平均分 85.2",
+     "name": "计算平均分",
+     "tip": "sum 求和、len 求个数；:.1f 让结果保留一位小数。",
+     "wrongs": [
+      "print(\"hi\".ljust(5, \"-\"))",
+      "print(\"test.txt\".endswith(\".txt\"))",
+      "print(set([1,1,2]))"
+     ]
+    },
+    {
+     "code": "a=[1,2,3]\n______",
+     "ans": "print(sum(a)/len(a))",
+     "out": "2.0",
+     "name": "计算平均分",
+     "tip": "sum 求和、len 求个数；:.1f 让结果保留一位小数。",
+     "wrongs": [
+      "print(10/4)",
+      "print(\"{}!\".format(\"hi\"))",
+      "print(\"A\\tB\")"
+     ]
+    },
+    {
+     "code": "scores = [85, 92, 76, 88]\n______\nprint(\"最低分\", min(scores))",
+     "ans": "print(\"最高分\", max(scores))",
+     "out": "最高分 92\n最低分 76",
+     "name": "求最高分",
+     "tip": "max/min 直接接收列表，返回最大/最小元素。",
+     "wrongs": [
+      "print(not False)",
+      "print(round(2.5))",
+      "print(\"a\")"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(max([3,9,2]))",
+     "out": "9",
+     "name": "求最高分",
+     "tip": "max/min 直接接收列表，返回最大/最小元素。",
+     "wrongs": [
+      "print(int(\"7\")+1)",
+      "print(2 in [1,2,3])",
+      "print(2+3*2)"
+     ]
+    },
+    {
+     "code": "scores = [85, 56, 92, 48, 70]\npassed = 0\nfor s in scores:\n    if s >= 60:\n        passed += 1\n______",
+     "ans": "print(\"及格\", passed, \"人\")",
+     "out": "及格 3 人",
+     "name": "统计及格人数",
+     "tip": "计数变量要在循环外初始化为 0。",
+     "wrongs": [
+      "print(4%2==0)",
+      "print(\"哈\" * 3)",
+      "print({x:x for x in range(2)})"
+     ]
+    },
+    {
+     "code": "a=[50,60,70]\n______",
+     "ans": "print(sum(1 for x in a if x>=60))",
+     "out": "2",
+     "name": "统计及格人数",
+     "tip": "计数变量要在循环外初始化为 0。",
+     "wrongs": [
+      "print(\"a-a\".replace(\"-\",\"+\"))",
+      "print(7 * 3)",
+      "print(2 in {1,2,3})"
+     ]
+    },
+    {
+     "code": "todos = []\ntodos.append(\"买菜\")\ntodos.append(\"写代码\")\nprint(\"待办：\", todos)\ndone = todos.pop(0)\nprint(\"完成：\", done)\n______",
+     "ans": "print(\"剩余：\", todos)",
+     "out": "待办： ['买菜', '写代码']\n完成： 买菜\n剩余： ['写代码']",
+     "name": "待办清单项目",
+     "tip": "pop(0) 删除第一个；pop() 删除最后一个，注意区别。",
+     "wrongs": [
+      "print(2>=2)",
+      "print(\"a\"<\"b\")",
+      "print(None == False)"
+     ]
+    },
+    {
+     "code": "x = None\nprint(x)\n______",
+     "ans": "print(x is None)",
+     "out": "None\nTrue",
+     "name": "空值 None",
+     "tip": "判断 None 用 is，不用 ==，这是 Python 的习惯写法。",
+     "wrongs": [
+      "print(round(3.6))",
+      "print(\"循环自然结束\")",
+      "print(\"第一行\\n第二行\")"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(None is None)",
+     "out": "True",
+     "name": "空值 None",
+     "tip": "判断 None 用 is，不用 ==，这是 Python 的习惯写法。",
+     "wrongs": [
+      "print(1)",
+      "print((1 + 2) * 3)",
+      "print(\"A\\tB\")"
+     ]
+    },
+    {
+     "code": "______\nprint(\"★\" * 5)",
+     "ans": "print(\"-\" * 20)",
+     "out": "--------------------\n★★★★★",
+     "name": "字符串乘法应用",
+     "tip": "只能乘以整数，乘以字符串会报错。",
+     "wrongs": [
+      "print(\"7\".zfill(3))",
+      "print(\"汪汪\")",
+      "print(2<3<4)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(\"=\"*3)",
+     "out": "===",
+     "name": "字符串乘法应用",
+     "tip": "只能乘以整数，乘以字符串会报错。",
+     "wrongs": [
+      "print(\"小\")",
+      "print(2<3<4)",
+      "print(\"*\"*3)"
+     ]
+    },
+    {
+     "code": "a, b = 1, 2\nprint(a, b)\na, b = b, a\n______",
+     "ans": "print(a, b)",
+     "out": "1 2\n2 1",
+     "name": "多重赋值",
+     "tip": "右边的值个数要和左边变量个数一致，否则报错。",
+     "wrongs": [
+      "print(\"hi\"*2)",
+      "print(list(range(5)))",
+      "print(\"{}岁\".format(18))"
+     ]
+    },
+    {
+     "code": "x,y=3,4\n______",
+     "ans": "print(x+y)",
+     "out": "7",
+     "name": "多重赋值",
+     "tip": "右边的值个数要和左边变量个数一致，否则报错。",
+     "wrongs": [
+      "print(3 > 5 or 2 < 4)",
+      "print(\"ok\")",
+      "print(type(3.5))"
+     ]
+    },
+    {
+     "code": "______\nprint(\"abc\".islower())\nprint(\"Abc\".islower())",
+     "ans": "print(\"ABC\".isupper())",
+     "out": "True\nTrue\nFalse",
+     "name": "字符串大小写判断",
+     "tip": "必须所有字母都满足才算，混合大小写返回 False。",
+     "wrongs": [
+      "print(\"hi\"*2)",
+      "print((1 + 2) * 3)",
+      "print(3 == 2)"
+     ]
+    },
+    {
+     "code": "______",
+     "ans": "print(\"A\".isupper())",
+     "out": "True",
+     "name": "字符串大小写判断",
+     "tip": "必须所有字母都满足才算，混合大小写返回 False。",
+     "wrongs": [
+      "print(7 * 3)",
+      "print((lambda x:x+1)(4))",
+      "print(\"正奇数\")"
+     ]
+    },
+    {
+     "code": "for i in range(1, 3):\n    for j in range(1, i+1):\n        print(f\"{j}x{i}={i*j}\", end=\"\\t\")\n______",
+     "ans": "    print()",
+     "out": "1x1=1\t\n1x2=2\t2x2=4\t",
+     "name": "打印九九乘法表",
+     "tip": "end=\"\\t\" 让结果在同一行，内层结束后 print() 换行。",
+     "wrongs": [
+      "print(\"/\".join([\"x\",\"y\"]))",
+      "print(3 > 5 or 2 > 4)",
+      "print(not True)"
+     ]
+    },
+    {
+     "code": "scores = [85, 92, 56, 78]\navg = sum(scores) / len(scores)\npassed = sum(1 for s in scores if s >= 60)\n______",
+     "ans": "print(f\"平均分{avg:.1f}，及格{passed}人\")",
+     "out": "平均分77.8，及格3人",
+     "name": "综合 成绩统计",
+     "tip": "生成器表达式配合 sum 可以简洁地计数。",
+     "wrongs": [
+      "print()",
+      "print(bool(None), bool(False))",
+      "print(f\"平均分 {avg:.1f}\")"
+     ]
+    },
+    {
+     "code": "def is_leap(y):\n    return y % 4 == 0 and y % 100 != 0 or y % 400 == 0\n______",
+     "ans": "print(is_leap(2024), is_leap(1900))",
+     "out": "True False",
+     "name": "综合 判断闰年",
+     "tip": "and 优先级高于 or，这里不用加括号也能对，但加上更清楚。",
+     "wrongs": [
+      "print(\"5\".rjust(3))",
+      "print(123)",
+      "print(\"大\")"
+     ]
+    },
+    {
+     "code": "data = [1.02, 0.98, 1.01, 0.99]\navg = sum(data) / len(data)\n______",
+     "ans": "print(f\"平均值 {avg:.3f}\")",
+     "out": "平均值 1.000",
+     "name": "统计实验数据平均值",
+     "tip": "测量值是浮点数，sum 和 len 一样能用。",
+     "wrongs": [
+      "print({1,2}&{2,3})",
+      "print(\"C\")",
+      "print(\"a\\\\tb\")"
+     ]
+    },
+    {
+     "code": "a=[1.0,2.0]\n______",
+     "ans": "print(sum(a)/len(a))",
+     "out": "1.5",
+     "name": "统计实验数据平均值",
+     "tip": "测量值是浮点数，sum 和 len 一样能用。",
+     "wrongs": [
+      "print({x:x for x in range(2)})",
+      "print(\"优秀\")",
+      "print(\"b\")"
+     ]
+    },
+    {
+     "code": "______\n    if x>5: print(x)",
+     "ans": "for x in [1,9,2]:",
+     "out": "9",
+     "name": "找出异常数据",
+     "tip": "判断条件按实际需求定，这里是大于 50 算异常。",
+     "wrongs": [
+      "def info(name, age):",
+      "def f(x=1):",
+      "def f1():"
+     ]
+    },
+    {
+     "code": "scores = [92, 58, 85, 45, 90]\nstat = {\"优秀\":0, \"及格\":0, \"不及格\":0}\nfor s in scores:\n    if s >= 90: stat[\"优秀\"] += 1\n    elif s >= 60: stat[\"及格\"] += 1\n    else: stat[\"不及格\"] += 1\n______",
+     "ans": "print(stat)",
+     "out": "{'优秀': 2, '及格': 1, '不及格': 2}",
+     "name": "统计成绩等级",
+     "tip": "字典计数要先给每个键设初始值 0。",
+     "wrongs": [
+      "print((1 + 2) * 3)",
+      "print(sorted([2,1]))",
+      "print(None is None)"
+     ]
+    },
+    {
+     "code": "d={\"a\":0}\nd[\"a\"]+=1\n______",
+     "ans": "print(d)",
+     "out": "{'a': 1}",
+     "name": "统计成绩等级",
+     "tip": "字典计数要先给每个键设初始值 0。",
+     "wrongs": [
+      "print(3 <= 3)",
+      "print(\"test.txt\".endswith(\".txt\"))",
+      "print(\"成年\")"
+     ]
+    },
+    {
+     "code": "schedule = {\"周一\":\"高数\", \"周二\":\"力学\", \"周三\":\"Python\"}\nday = \"周二\"\n______",
+     "ans": "print(schedule.get(day, \"没课\"))",
+     "out": "力学",
+     "name": "课程表查询",
+     "tip": "get 带默认值，查不到时不会报错。",
+     "wrongs": [
+      "print(float(\"2.5\"))",
+      "print(\"a\\\\tb\")",
+      "print(\"a-b\".partition(\"-\"))"
+     ]
+    },
+    {
+     "code": "d={\"Mon\":\"A\"}\n______",
+     "ans": "print(d.get(\"Sun\",\"无\"))",
+     "out": "无",
+     "name": "课程表查询",
+     "tip": "get 带默认值，查不到时不会报错。",
+     "wrongs": [
+      "print(\"42\".isdigit())",
+      "print(\"a-a\".replace(\"-\",\"+\"))",
+      "print(\"b\")"
+     ]
+    },
+    {
+     "code": "def calc(a, b, op):\n    if op == \"+\":\n        return a + b\n    elif op == \"-\":\n        return a - b\n    return None\n______",
+     "ans": "print(calc(3, 2, \"+\"))",
+     "out": "5",
+     "name": "综合 计算器",
+     "tip": "实际项目要考虑除数为 0 等异常情况。",
+     "wrongs": [
+      "print(8 % 2)",
+      "print(2 ** 3 ** 2)",
+      "print(\"你好\")"
+     ]
+    },
+    {
+     "code": "s = \"aabbc\"\nd = {}\nfor c in s:\n    d[c] = d.get(c, 0) + 1\n______",
+     "ans": "print(d)",
+     "out": "{'a': 2, 'b': 2, 'c': 1}",
+     "name": "综合 统计字符",
+     "tip": "get 的默认值让计数逻辑很简洁。",
+     "wrongs": [
+      "print(2<3<4)",
+      "print(7 % 2)",
+      "print(\"z\" in s)"
+     ]
+    },
+    {
+     "code": "nums = [3, 1, 2]\nfor i in range(len(nums)):\n    for j in range(len(nums)-1-i):\n        if nums[j] > nums[j+1]:\n            nums[j], nums[j+1] = nums[j+1], nums[j]\n______",
+     "ans": "print(nums)",
+     "out": "[1, 2, 3]",
+     "name": "综合 冒泡排序",
+     "tip": "内层循环次数随 i 递减，因为大的数已经\"浮\"到后面了。",
+     "wrongs": [
+      "print(\"出错\")",
+      "print(\"42\".isdigit())",
+      "print(\"b\")"
+     ]
+    }
+   ],
+   "L3": []
+  }
+ ]
+}

@@ -1,0 +1,3266 @@
+[
+ {
+  "ch": 1,
+  "pid": 0,
+  "type": "cloze",
+  "stem": "______\nprint(123)\nprint(3 + 5)",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "你好，Python\n123\n8",
+  "opts": [
+   "print(\"及格\")",
+   "print(\"你好，Python\")",
+   "print(\"a b c\".split())",
+   "print(abs(3))"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nprint(\"你好，Python\")\nprint(123)\nprint(3 + 5)\n\n运行结果：\n你好，Python\n123\n8"
+ },
+ {
+  "ch": 1,
+  "pid": 2,
+  "type": "cloze",
+  "stem": "name = \"小明\"\nage = 18\n______\nprint(age)",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "小明\n18",
+  "opts": [
+   "print(3 == 2)",
+   "print(name)",
+   "print(round(3.14159, 2))",
+   "print(\"哈\" * 3)"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nname = \"小明\"\nage = 18\nprint(name)\nprint(age)\n\n运行结果：\n小明\n18"
+ },
+ {
+  "ch": 1,
+  "pid": 2,
+  "type": "cloze",
+  "stem": "x = 5\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "5",
+  "opts": [
+   "print(\"正偶数\")",
+   "print(x)",
+   "print(\"异常值\", x)",
+   "print(7 % 2)"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nx = 5\nprint(x)\n\n运行结果：\n5"
+ },
+ {
+  "ch": 1,
+  "pid": 2,
+  "type": "cloze",
+  "stem": "a = \"hi\"\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "hi",
+  "opts": [
+   "print(3 > 2 and 5 > 4)",
+   "print(a)",
+   "print(round(0.1 + 0.2, 2))",
+   "print(\"5\".rjust(3))"
+  ],
+  "ans": 1,
+  "why": "完整代码：\na = \"hi\"\nprint(a)\n\n运行结果：\nhi"
+ },
+ {
+  "ch": 1,
+  "pid": 3,
+  "type": "cloze",
+  "stem": "my_name = \"A\"\ncount2 = 10\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "A 10",
+  "opts": [
+   "print(\"你好，Python\")",
+   "print(not True)",
+   "print(\"b\")",
+   "print(my_name, count2)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\nmy_name = \"A\"\ncount2 = 10\nprint(my_name, count2)\n\n运行结果：\nA 10"
+ },
+ {
+  "ch": 1,
+  "pid": 3,
+  "type": "cloze",
+  "stem": "user1 = \"Tom\"\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "Tom",
+  "opts": [
+   "print(\"清理\")",
+   "print(user1)",
+   "print(\"-\" * 20)",
+   "print(\"hello world\".title())"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nuser1 = \"Tom\"\nprint(user1)\n\n运行结果：\nTom"
+ },
+ {
+  "ch": 1,
+  "pid": 5,
+  "type": "cloze",
+  "stem": "print(\"苹果\", 3, \"元\")\n______\nprint(\"不换行\", end=\"!\")",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "苹果 3 元\nA-B\n不换行!",
+  "opts": [
+   "print(\"A\", end=\"\")",
+   "print(\"叫\")",
+   "print(\"A\", \"B\", sep=\"-\")",
+   "print(\"ok\")"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nprint(\"苹果\", 3, \"元\")\nprint(\"A\", \"B\", sep=\"-\")\nprint(\"不换行\", end=\"!\")\n\n运行结果：\n苹果 3 元\nA-B\n不换行!"
+ },
+ {
+  "ch": 1,
+  "pid": 6,
+  "type": "cloze",
+  "stem": "______\nprint(\"A\\tB\")\nprint(\"他说\\\"你好\\\"\")",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "第一行\n第二行\nA\tB\n他说\"你好\"",
+  "opts": [
+   "print(\"大\")",
+   "print(\"A\", end=\"\")",
+   "print(\"第一行\\n第二行\")",
+   "print((1 + 2) * 3)"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nprint(\"第一行\\n第二行\")\nprint(\"A\\tB\")\nprint(\"他说\\\"你好\\\"\")\n\n运行结果：\n第一行\n第二行\nA\tB\n他说\"你好\""
+ },
+ {
+  "ch": 1,
+  "pid": 7,
+  "type": "cloze",
+  "stem": "______\nprint(\"哈\" * 3)\nprint(\"a\" + str(5))",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "abcdef\n哈哈哈\na5",
+  "opts": [
+   "print(\"不及格\")",
+   "print(\"优秀\")",
+   "print(\"a\")",
+   "print(\"abc\" + \"def\")"
+  ],
+  "ans": 3,
+  "why": "完整代码：\nprint(\"abc\" + \"def\")\nprint(\"哈\" * 3)\nprint(\"a\" + str(5))\n\n运行结果：\nabcdef\n哈哈哈\na5"
+ },
+ {
+  "ch": 1,
+  "pid": 8,
+  "type": "cloze",
+  "stem": "x = 10\ndef f():\n    x = 5\n______\nf()\nprint(x)",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "5\n10",
+  "opts": [
+   "print(3 <= 3)",
+   "    print(x)",
+   "print(1 < x < 10)",
+   "print(3 != 3)"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nx = 10\ndef f():\n    x = 5\n    print(x)\nf()\nprint(x)\n\n运行结果：\n5\n10"
+ },
+ {
+  "ch": 1,
+  "pid": 8,
+  "type": "cloze",
+  "stem": "x=1\ndef f():\n    global x\n    x=2\nf()\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "2",
+  "opts": [
+   "print(\"优秀或不及格\")",
+   "print(x)",
+   "print(\"除数不能为 0\")",
+   "print(\"是小明\")"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nx=1\ndef f():\n    global x\n    x=2\nf()\nprint(x)\n\n运行结果：\n2"
+ },
+ {
+  "ch": 1,
+  "pid": 9,
+  "type": "cloze",
+  "stem": "______\nprint(\"a\\\\tb\")",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "a\\nb\na\\tb",
+  "opts": [
+   "print(type(3.5))",
+   "print(\"及格区间\")",
+   "print(\"a\\\\nb\")",
+   "print(\"hi\".ljust(5, \"-\"))"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nprint(\"a\\\\nb\")\nprint(\"a\\\\tb\")\n\n运行结果：\na\\nb\na\\tb"
+ },
+ {
+  "ch": 1,
+  "pid": 10,
+  "type": "cloze",
+  "stem": "______\nprint(\"B\")",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "AB",
+  "opts": [
+   "print(\"#\",end=\"\")",
+   "print(\"A\", end=\"\")",
+   "print(\"及格\")",
+   "print(\"汪汪\")"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nprint(\"A\", end=\"\")\nprint(\"B\")\n\n运行结果：\nAB"
+ },
+ {
+  "ch": 1,
+  "pid": 10,
+  "type": "cloze",
+  "stem": "print(1,end=\"\")\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "12",
+  "opts": [
+   "print(\"除数不能为0\")",
+   "print(\"★\" * 5)",
+   "print(type(True))",
+   "print(2)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\nprint(1,end=\"\")\nprint(2)\n\n运行结果：\n12"
+ },
+ {
+  "ch": 1,
+  "pid": 11,
+  "type": "cloze",
+  "stem": "a = 1\nb = a\na = 2\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "2 1",
+  "opts": [
+   "print(a, b)",
+   "print(8 % 2)",
+   "print(\"成年\")",
+   "print(\"12a\".isdigit())"
+  ],
+  "ans": 0,
+  "why": "完整代码：\na = 1\nb = a\na = 2\nprint(a, b)\n\n运行结果：\n2 1"
+ },
+ {
+  "ch": 1,
+  "pid": 11,
+  "type": "cloze",
+  "stem": "x=3\ny=x\nx=9\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "3",
+  "opts": [
+   "print(\"   \".isspace())",
+   "print(\"5\".rjust(3))",
+   "print(y)",
+   "print(\"a\")"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nx=3\ny=x\nx=9\nprint(y)\n\n运行结果：\n3"
+ },
+ {
+  "ch": 2,
+  "pid": 13,
+  "type": "cloze",
+  "stem": "a = 10\nb = -3\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "10 -3 <class 'int'>",
+  "opts": [
+   "print(3 != 3)",
+   "print(\"a\\\\nb\")",
+   "print(\"12a\".isdigit())",
+   "print(a, b, type(a))"
+  ],
+  "ans": 3,
+  "why": "完整代码：\na = 10\nb = -3\nprint(a, b, type(a))\n\n运行结果：\n10 -3 <class 'int'>"
+ },
+ {
+  "ch": 2,
+  "pid": 13,
+  "type": "cloze",
+  "stem": "x = -5\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "<class 'int'>",
+  "opts": [
+   "print(round(3.6))",
+   "print(\"A\\tB\")",
+   "print(type(x))",
+   "print(list(range(2,6)))"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nx = -5\nprint(type(x))\n\n运行结果：\n<class 'int'>"
+ },
+ {
+  "ch": 2,
+  "pid": 14,
+  "type": "cloze",
+  "stem": "pi = 3.14\nprice = 9.9\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "13.040000000000001 <class 'float'>",
+  "opts": [
+   "print(7 % 2)",
+   "print(\"hi\")",
+   "print(pi + price, type(pi))",
+   "print(\"-\" * 20)"
+  ],
+  "ans": 2,
+  "why": "完整代码：\npi = 3.14\nprice = 9.9\nprint(pi + price, type(pi))\n\n运行结果：\n13.040000000000001 <class 'float'>"
+ },
+ {
+  "ch": 2,
+  "pid": 15,
+  "type": "cloze",
+  "stem": "s1 = 'hello'\ns2 = \"世界\"\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "hello 世界 <class 'str'>",
+  "opts": [
+   "print(\"哈\" * 3)",
+   "print(\"不换行\", end=\"!\")",
+   "print(type(3.5))",
+   "print(s1, s2, type(s1))"
+  ],
+  "ans": 3,
+  "why": "完整代码：\ns1 = 'hello'\ns2 = \"世界\"\nprint(s1, s2, type(s1))\n\n运行结果：\nhello 世界 <class 'str'>"
+ },
+ {
+  "ch": 2,
+  "pid": 15,
+  "type": "cloze",
+  "stem": "s=\"abc\"\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "3",
+  "opts": [
+   "print(8 % 2)",
+   "print(\"不行\")",
+   "print(0.1 + 0.2)",
+   "print(len(s))"
+  ],
+  "ans": 3,
+  "why": "完整代码：\ns=\"abc\"\nprint(len(s))\n\n运行结果：\n3"
+ },
+ {
+  "ch": 2,
+  "pid": 16,
+  "type": "cloze",
+  "stem": "print(3 > 2)\n______\nprint(type(True))",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "True\nFalse\n<class 'bool'>",
+  "opts": [
+   "print(\"a\\\\nb\")",
+   "print(3 == 2)",
+   "print(\"有名字\")",
+   "print(\"汪汪\")"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nprint(3 > 2)\nprint(3 == 2)\nprint(type(True))\n\n运行结果：\nTrue\nFalse\n<class 'bool'>"
+ },
+ {
+  "ch": 2,
+  "pid": 17,
+  "type": "cloze",
+  "stem": "______\nprint(type(3.5))\nprint(type(\"abc\"))\nprint(type(True))",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "<class 'int'>\n<class 'float'>\n<class 'str'>\n<class 'bool'>",
+  "opts": [
+   "print(type(10))",
+   "print(\"A\")",
+   "print(None == False)",
+   "print(\"12a\".isdigit())"
+  ],
+  "ans": 0,
+  "why": "完整代码：\nprint(type(10))\nprint(type(3.5))\nprint(type(\"abc\"))\nprint(type(True))\n\n运行结果：\n<class 'int'>\n<class 'float'>\n<class 'str'>\n<class 'bool'>"
+ },
+ {
+  "ch": 2,
+  "pid": 18,
+  "type": "cloze",
+  "stem": "a = int(\"18\")\nb = int(3.9)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "18 3",
+  "opts": [
+   "print(a, b)",
+   "print(\"可以构成三角形\")",
+   "print(\"正奇数\")",
+   "print(3 > 5 or 2 > 4)"
+  ],
+  "ans": 0,
+  "why": "完整代码：\na = int(\"18\")\nb = int(3.9)\nprint(a, b)\n\n运行结果：\n18 3"
+ },
+ {
+  "ch": 2,
+  "pid": 19,
+  "type": "cloze",
+  "stem": "a = float(\"3.14\")\nb = float(5)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "3.14 5.0",
+  "opts": [
+   "print(a, b)",
+   "print(\"除数不能为 0\")",
+   "print(\"优秀\")",
+   "print(\"没出错\")"
+  ],
+  "ans": 0,
+  "why": "完整代码：\na = float(\"3.14\")\nb = float(5)\nprint(a, b)\n\n运行结果：\n3.14 5.0"
+ },
+ {
+  "ch": 2,
+  "pid": 20,
+  "type": "cloze",
+  "stem": "a = str(123)\n______\nprint(type(a))",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "123个\n<class 'str'>",
+  "opts": [
+   "print((1 + 2) * 3)",
+   "print(a + \"个\")",
+   "print(3 > 2 and 5 > 4)",
+   "print(\"A\", \"B\", sep=\"-\")"
+  ],
+  "ans": 1,
+  "why": "完整代码：\na = str(123)\nprint(a + \"个\")\nprint(type(a))\n\n运行结果：\n123个\n<class 'str'>"
+ },
+ {
+  "ch": 2,
+  "pid": 21,
+  "type": "cloze",
+  "stem": "s = \"abc\"\ns2 = s.replace(\"a\", \"x\")\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "abc xbc",
+  "opts": [
+   "print(s.count(\"na\"))",
+   "print(s, s2)",
+   "print(7 / 2)",
+   "print(\"hello world\".title())"
+  ],
+  "ans": 1,
+  "why": "完整代码：\ns = \"abc\"\ns2 = s.replace(\"a\", \"x\")\nprint(s, s2)\n\n运行结果：\nabc xbc"
+ },
+ {
+  "ch": 2,
+  "pid": 21,
+  "type": "cloze",
+  "stem": "s=\"hi\"\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "HI",
+  "opts": [
+   "print(s.upper())",
+   "print(type(3.5))",
+   "print(\"-\" * 20)",
+   "print(\"*\", end=\"\")"
+  ],
+  "ans": 0,
+  "why": "完整代码：\ns=\"hi\"\nprint(s.upper())\n\n运行结果：\nHI"
+ },
+ {
+  "ch": 2,
+  "pid": 22,
+  "type": "cloze",
+  "stem": "______\nprint(True or 1/0)",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "False\nTrue",
+  "opts": [
+   "print(\"a\\\\nb\")",
+   "print(7 / 2)",
+   "print(False and 1/0)",
+   "print(type(3.5))"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nprint(False and 1/0)\nprint(True or 1/0)\n\n运行结果：\nFalse\nTrue"
+ },
+ {
+  "ch": 2,
+  "pid": 23,
+  "type": "cloze",
+  "stem": "______\nprint(bool(None), bool(False))",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "False\nFalse False",
+  "opts": [
+   "print(\"及格区间\")",
+   "print(7 // 2)",
+   "print(None == False)",
+   "print(\"a\\\\nb\")"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nprint(None == False)\nprint(bool(None), bool(False))\n\n运行结果：\nFalse\nFalse False"
+ },
+ {
+  "ch": 2,
+  "pid": 24,
+  "type": "cloze",
+  "stem": "age = 20\nprint(\"我\" + str(age) + \"岁\")\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "我20岁\n我20岁",
+  "opts": [
+   "print(3 == 3)",
+   "print(f\"我{age}岁\")",
+   "print(\"及格\")",
+   "print(\"hi\".ljust(5, \"-\"))"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nage = 20\nprint(\"我\" + str(age) + \"岁\")\nprint(f\"我{age}岁\")\n\n运行结果：\n我20岁\n我20岁"
+ },
+ {
+  "ch": 3,
+  "pid": 25,
+  "type": "cloze",
+  "stem": "print(7 + 3)\n______\nprint(7 * 3)\nprint(7 / 2)",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "10\n4\n21\n3.5",
+  "opts": [
+   "print(\"5\".rjust(3))",
+   "print(7 - 3)",
+   "print(\"a\")",
+   "print(\"正奇数\")"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nprint(7 + 3)\nprint(7 - 3)\nprint(7 * 3)\nprint(7 / 2)\n\n运行结果：\n10\n4\n21\n3.5"
+ },
+ {
+  "ch": 3,
+  "pid": 26,
+  "type": "cloze",
+  "stem": "print(7 // 2)\nprint(7 % 2)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "3\n1\n0",
+  "opts": [
+   "print(\"12a\".isdigit())",
+   "print(8 % 2)",
+   "print(\"成年\")",
+   "print(\"hi\")"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nprint(7 // 2)\nprint(7 % 2)\nprint(8 % 2)\n\n运行结果：\n3\n1\n0"
+ },
+ {
+  "ch": 3,
+  "pid": 27,
+  "type": "cloze",
+  "stem": "print(2 ** 3)\n______\nprint((2 + 3) * 4)",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "8\n14\n20",
+  "opts": [
+   "print(\"及格\")",
+   "print(\"尝试\")",
+   "print(2 ** 3)",
+   "print(2 + 3 * 4)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\nprint(2 ** 3)\nprint(2 + 3 * 4)\nprint((2 + 3) * 4)\n\n运行结果：\n8\n14\n20"
+ },
+ {
+  "ch": 3,
+  "pid": 28,
+  "type": "cloze",
+  "stem": "print(3 > 2)\nprint(3 <= 3)\nprint(3 == 3)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "True\nTrue\nTrue\nFalse",
+  "opts": [
+   "print(3 != 3)",
+   "print(\"{}岁\".format(18))",
+   "print(\"hello WORLD\".capitalize())",
+   "print(\"★\" * 5)"
+  ],
+  "ans": 0,
+  "why": "完整代码：\nprint(3 > 2)\nprint(3 <= 3)\nprint(3 == 3)\nprint(3 != 3)\n\n运行结果：\nTrue\nTrue\nTrue\nFalse"
+ },
+ {
+  "ch": 3,
+  "pid": 29,
+  "type": "cloze",
+  "stem": "print(3 > 2 and 5 > 4)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "True\nFalse",
+  "opts": [
+   "print(abs(3))",
+   "print(7 + 3)",
+   "print(1)",
+   "print(3 > 2 and 5 < 4)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\nprint(3 > 2 and 5 > 4)\nprint(3 > 2 and 5 < 4)\n\n运行结果：\nTrue\nFalse"
+ },
+ {
+  "ch": 3,
+  "pid": 30,
+  "type": "cloze",
+  "stem": "print(3 > 5 or 2 < 4)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "True\nFalse",
+  "opts": [
+   "print(3 > 5 or 2 < 4)",
+   "print(\"hello world\".title())",
+   "print(3 > 5 or 2 > 4)",
+   "print(type(True))"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nprint(3 > 5 or 2 < 4)\nprint(3 > 5 or 2 > 4)\n\n运行结果：\nTrue\nFalse"
+ },
+ {
+  "ch": 3,
+  "pid": 31,
+  "type": "cloze",
+  "stem": "______\nprint(not (3 > 5))",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "False\nTrue",
+  "opts": [
+   "print(\"你好\")",
+   "print(not True)",
+   "print(3 > 2)",
+   "print(\"5\".rjust(3))"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nprint(not True)\nprint(not (3 > 5))\n\n运行结果：\nFalse\nTrue"
+ },
+ {
+  "ch": 3,
+  "pid": 32,
+  "type": "cloze",
+  "stem": "n = 5\nn += 3\nn *= 2\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "16",
+  "opts": [
+   "print(\"ABC\".isupper())",
+   "print(3 == 2)",
+   "print(2 + 3 * 4)",
+   "print(n)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\nn = 5\nn += 3\nn *= 2\nprint(n)\n\n运行结果：\n16"
+ },
+ {
+  "ch": 3,
+  "pid": 32,
+  "type": "cloze",
+  "stem": "x=1\nx+=2\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "3",
+  "opts": [
+   "print(2)",
+   "print(\"#\",end=\"\")",
+   "print(\"转换失败，请输入数字\")",
+   "print(x)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\nx=1\nx+=2\nprint(x)\n\n运行结果：\n3"
+ },
+ {
+  "ch": 3,
+  "pid": 33,
+  "type": "cloze",
+  "stem": "print(\"a\" < \"b\")\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "True\nTrue",
+  "opts": [
+   "print(\"-\" * 20)",
+   "print(\"abc\" < \"abd\")",
+   "print(\"偶\")",
+   "print(2 ** 3)"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nprint(\"a\" < \"b\")\nprint(\"abc\" < \"abd\")\n\n运行结果：\nTrue\nTrue"
+ },
+ {
+  "ch": 3,
+  "pid": 35,
+  "type": "cloze",
+  "stem": "______\nprint(round(0.1 + 0.2, 2))",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "0.30000000000000004\n0.3",
+  "opts": [
+   "print(\"hello WORLD\".capitalize())",
+   "print(\"优秀\")",
+   "print(0.1 + 0.2)",
+   "print(\"有名字\")"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nprint(0.1 + 0.2)\nprint(round(0.1 + 0.2, 2))\n\n运行结果：\n0.30000000000000004\n0.3"
+ },
+ {
+  "ch": 3,
+  "pid": 36,
+  "type": "cloze",
+  "stem": "print((1 + 2) * 3)\n______\nprint(2 ** 3 ** 2)",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "9\n7\n512",
+  "opts": [
+   "print(\"abc\" < \"abd\")",
+   "print(1 + 2 * 3)",
+   "print(\"小\")",
+   "print(\"出错\")"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nprint((1 + 2) * 3)\nprint(1 + 2 * 3)\nprint(2 ** 3 ** 2)\n\n运行结果：\n9\n7\n512"
+ },
+ {
+  "ch": 3,
+  "pid": 37,
+  "type": "cloze",
+  "stem": "x = 5\nprint(1 < x < 10)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "True\nFalse",
+  "opts": [
+   "print(\"正偶数\")",
+   "print(1 < x < 3)",
+   "print(\"   \".isspace())",
+   "print(\"正奇数\")"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nx = 5\nprint(1 < x < 10)\nprint(1 < x < 3)\n\n运行结果：\nTrue\nFalse"
+ },
+ {
+  "ch": 4,
+  "pid": 42,
+  "type": "cloze",
+  "stem": "s = \"hello\"\nprint(\"h\" in s)\n______\nprint(\"z\" not in s)",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "True\nFalse\nTrue",
+  "opts": [
+   "print(round(0.1 + 0.2, 2))",
+   "print(\"z\" in s)",
+   "print(\"有名字\")",
+   "print(\"a\" + str(5))"
+  ],
+  "ans": 1,
+  "why": "完整代码：\ns = \"hello\"\nprint(\"h\" in s)\nprint(\"z\" in s)\nprint(\"z\" not in s)\n\n运行结果：\nTrue\nFalse\nTrue"
+ },
+ {
+  "ch": 4,
+  "pid": 43,
+  "type": "cloze",
+  "stem": "age = 20\nmsg = \"成年\" if age >= 18 else \"未成年\"\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "成年",
+  "opts": [
+   "print(7 / 2)",
+   "print(\"5\".rjust(3))",
+   "print(\"★\" * 5)",
+   "print(msg)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\nage = 20\nmsg = \"成年\" if age >= 18 else \"未成年\"\nprint(msg)\n\n运行结果：\n成年"
+ },
+ {
+  "ch": 4,
+  "pid": 43,
+  "type": "cloze",
+  "stem": "x=3\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "奇",
+  "opts": [
+   "print(\"*\", end=\"\")",
+   "print(\"奇\" if x%2 else \"偶\")",
+   "print(len(\"hello\"))",
+   "print(type(\"abc\"))"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nx=3\nprint(\"奇\" if x%2 else \"偶\")\n\n运行结果：\n奇"
+ },
+ {
+  "ch": 4,
+  "pid": 44,
+  "type": "cloze",
+  "stem": "nums = [1, 2, 3]\nprint(2 in nums)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "True\nFalse",
+  "opts": [
+   "print(\"他说\\\"你好\\\"\")",
+   "print(\"是小明\")",
+   "print(9 in nums)",
+   "print(list(range(5)))"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nnums = [1, 2, 3]\nprint(2 in nums)\nprint(9 in nums)\n\n运行结果：\nTrue\nFalse"
+ },
+ {
+  "ch": 5,
+  "pid": 49,
+  "type": "cloze",
+  "stem": "print(list(range(5)))\n______\nprint(list(range(1,10,2)))",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[0, 1, 2, 3, 4]\n[2, 3, 4, 5]\n[1, 3, 5, 7, 9]",
+  "opts": [
+   "print(\"a\" < \"b\")",
+   "print(list(range(2,6)))",
+   "print(type(10))",
+   "print(\"成年\")"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nprint(list(range(5)))\nprint(list(range(2,6)))\nprint(list(range(1,10,2)))\n\n运行结果：\n[0, 1, 2, 3, 4]\n[2, 3, 4, 5]\n[1, 3, 5, 7, 9]"
+ },
+ {
+  "ch": 5,
+  "pid": 52,
+  "type": "cloze",
+  "stem": "for i in range(10):\n    if i == 3:\n        break\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "0\n1\n2",
+  "opts": [
+   "    print(i)",
+   "print(False and 1/0)",
+   "print(\"优秀或不及格\")",
+   "print(\"成年\")"
+  ],
+  "ans": 0,
+  "why": "完整代码：\nfor i in range(10):\n    if i == 3:\n        break\n    print(i)\n\n运行结果：\n0\n1\n2"
+ },
+ {
+  "ch": 5,
+  "pid": 52,
+  "type": "cloze",
+  "stem": "for i in range(5):\n    if i==2: break\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "0\n1",
+  "opts": [
+   "print(3 == 3)",
+   "print(\"hi\".ljust(5, \"-\"))",
+   "print(3 > 2 and 5 > 4)",
+   "    print(i)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\nfor i in range(5):\n    if i==2: break\n    print(i)\n\n运行结果：\n0\n1"
+ },
+ {
+  "ch": 5,
+  "pid": 53,
+  "type": "cloze",
+  "stem": "for i in range(5):\n    if i == 2:\n        continue\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "0\n1\n3\n4",
+  "opts": [
+   "    print(i)",
+   "print(3 == 2)",
+   "print(type(\"abc\"))",
+   "print(\"成年\")"
+  ],
+  "ans": 0,
+  "why": "完整代码：\nfor i in range(5):\n    if i == 2:\n        continue\n    print(i)\n\n运行结果：\n0\n1\n3\n4"
+ },
+ {
+  "ch": 5,
+  "pid": 53,
+  "type": "cloze",
+  "stem": "for i in range(3):\n    if i==1: continue\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "0\n2",
+  "opts": [
+   "print(\"有名字\")",
+   "print(\"优秀或不及格\")",
+   "    print(i)",
+   "print(7 // 2)"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nfor i in range(3):\n    if i==1: continue\n    print(i)\n\n运行结果：\n0\n2"
+ },
+ {
+  "ch": 5,
+  "pid": 54,
+  "type": "cloze",
+  "stem": "total = 0\nfor i in range(1, 5):\n    total = total + i\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "10",
+  "opts": [
+   "print(\"哈\" * 3)",
+   "print(total)",
+   "print(list(range(1,10,2)))",
+   "print(len(\"hello\"))"
+  ],
+  "ans": 1,
+  "why": "完整代码：\ntotal = 0\nfor i in range(1, 5):\n    total = total + i\nprint(total)\n\n运行结果：\n10"
+ },
+ {
+  "ch": 5,
+  "pid": 54,
+  "type": "cloze",
+  "stem": "s=0\nfor i in range(1,4):\n    s+=i\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "6",
+  "opts": [
+   "print(\"b\")",
+   "print(s)",
+   "print(3 == 2)",
+   "print(\"abc\" < \"abd\")"
+  ],
+  "ans": 1,
+  "why": "完整代码：\ns=0\nfor i in range(1,4):\n    s+=i\nprint(s)\n\n运行结果：\n6"
+ },
+ {
+  "ch": 5,
+  "pid": 55,
+  "type": "cloze",
+  "stem": "for i in range(3):\n    for j in range(3):\n        print(\"*\", end=\"\")\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "***\n***\n***",
+  "opts": [
+   "print(\"优秀或不及格\")",
+   "print(2)",
+   "    print()",
+   "print(\"尝试\")"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nfor i in range(3):\n    for j in range(3):\n        print(\"*\", end=\"\")\n    print()\n\n运行结果：\n***\n***\n***"
+ },
+ {
+  "ch": 5,
+  "pid": 55,
+  "type": "cloze",
+  "stem": "for i in range(2):\n    for j in range(2):\n        print(\"#\",end=\"\")\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "##\n##",
+  "opts": [
+   "print(\"除数不能为0\")",
+   "print(\"出错\")",
+   "    print()",
+   "print(\"hello WORLD\".capitalize())"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nfor i in range(2):\n    for j in range(2):\n        print(\"#\",end=\"\")\n    print()\n\n运行结果：\n##\n##"
+ },
+ {
+  "ch": 5,
+  "pid": 56,
+  "type": "cloze",
+  "stem": "print(\"{}岁\".format(18))\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "18岁\na-b",
+  "opts": [
+   "print(\"是小明\")",
+   "print(\"A\")",
+   "print(\"未成年\")",
+   "print(\"{}-{}\".format(\"a\", \"b\"))"
+  ],
+  "ans": 3,
+  "why": "完整代码：\nprint(\"{}岁\".format(18))\nprint(\"{}-{}\".format(\"a\", \"b\"))\n\n运行结果：\n18岁\na-b"
+ },
+ {
+  "ch": 5,
+  "pid": 57,
+  "type": "cloze",
+  "stem": "total = 0\ni = 1\nwhile i <= 5:\n    total += i\n    i += 1\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "15",
+  "opts": [
+   "print(\"苹果\", 3, \"元\")",
+   "print(\"abc\" + \"def\")",
+   "print(1 + 2 * 3)",
+   "print(total)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\ntotal = 0\ni = 1\nwhile i <= 5:\n    total += i\n    i += 1\nprint(total)\n\n运行结果：\n15"
+ },
+ {
+  "ch": 5,
+  "pid": 57,
+  "type": "cloze",
+  "stem": "n=3\ns=0\nwhile n:\n    s+=n\n    n-=1\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "6",
+  "opts": [
+   "print(7 // 2)",
+   "print(s)",
+   "print(\"a\\\\tb\")",
+   "print(\"小\")"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nn=3\ns=0\nwhile n:\n    s+=n\n    n-=1\nprint(s)\n\n运行结果：\n6"
+ },
+ {
+  "ch": 5,
+  "pid": 62,
+  "type": "cloze",
+  "stem": "n = 5\nresult = 1\nfor i in range(1, n+1):\n    result *= i\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "120",
+  "opts": [
+   "print(\"ok\")",
+   "print(\"abc\".islower())",
+   "print(round(0.1 + 0.2, 2))",
+   "print(result)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\nn = 5\nresult = 1\nfor i in range(1, n+1):\n    result *= i\nprint(result)\n\n运行结果：\n120"
+ },
+ {
+  "ch": 6,
+  "pid": 63,
+  "type": "cloze",
+  "stem": "nums = [1, 2, 3]\nnames = [\"小明\", \"小红\"]\nempty = []\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[1, 2, 3]",
+  "opts": [
+   "print(False and 1/0)",
+   "print(\"成年了\")",
+   "print(2 + 3 * 4)",
+   "print(nums)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\nnums = [1, 2, 3]\nnames = [\"小明\", \"小红\"]\nempty = []\nprint(nums)\n\n运行结果：\n[1, 2, 3]"
+ },
+ {
+  "ch": 6,
+  "pid": 63,
+  "type": "cloze",
+  "stem": "a=[1,2]\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[1, 2]",
+  "opts": [
+   "print(\"B\")",
+   "print(\"a\")",
+   "print(a)",
+   "print(\"*\", end=\"\")"
+  ],
+  "ans": 2,
+  "why": "完整代码：\na=[1,2]\nprint(a)\n\n运行结果：\n[1, 2]"
+ },
+ {
+  "ch": 6,
+  "pid": 64,
+  "type": "cloze",
+  "stem": "nums = [10, 20, 30]\n______\nprint(nums[2])\nprint(nums[-1])",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "10\n30\n30",
+  "opts": [
+   "print(\"a\\\\nb\")",
+   "print(2 ** 3)",
+   "print(\"成年了\")",
+   "print(nums[0])"
+  ],
+  "ans": 3,
+  "why": "完整代码：\nnums = [10, 20, 30]\nprint(nums[0])\nprint(nums[2])\nprint(nums[-1])\n\n运行结果：\n10\n30\n30"
+ },
+ {
+  "ch": 6,
+  "pid": 64,
+  "type": "cloze",
+  "stem": "a=[5,6,7]\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "6",
+  "opts": [
+   "print(max(a))",
+   "print(a[1])",
+   "print(\"除数不能为0\")",
+   "print(\"苹果\", 3, \"元\")"
+  ],
+  "ans": 1,
+  "why": "完整代码：\na=[5,6,7]\nprint(a[1])\n\n运行结果：\n6"
+ },
+ {
+  "ch": 6,
+  "pid": 65,
+  "type": "cloze",
+  "stem": "nums = [1, 2, 3]\nnums[1] = 99\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[1, 99, 3]",
+  "opts": [
+   "print(nums)",
+   "print(\"成年了\")",
+   "print(round(3.6))",
+   "print(\"A\")"
+  ],
+  "ans": 0,
+  "why": "完整代码：\nnums = [1, 2, 3]\nnums[1] = 99\nprint(nums)\n\n运行结果：\n[1, 99, 3]"
+ },
+ {
+  "ch": 6,
+  "pid": 65,
+  "type": "cloze",
+  "stem": "a=[1,2]\na[0]=9\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[9, 2]",
+  "opts": [
+   "print(abs(-5))",
+   "print(\"你好，Python\")",
+   "print(\"B\")",
+   "print(a)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\na=[1,2]\na[0]=9\nprint(a)\n\n运行结果：\n[9, 2]"
+ },
+ {
+  "ch": 6,
+  "pid": 66,
+  "type": "cloze",
+  "stem": "nums = [1, 2]\nnums.append(3)\nnums.append(4)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[1, 2, 3, 4]",
+  "opts": [
+   "print(\"是小明\")",
+   "print(nums)",
+   "print(\"未成年\")",
+   "print(1)"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nnums = [1, 2]\nnums.append(3)\nnums.append(4)\nprint(nums)\n\n运行结果：\n[1, 2, 3, 4]"
+ },
+ {
+  "ch": 6,
+  "pid": 66,
+  "type": "cloze",
+  "stem": "a=[]\na.append(1)\na.append(2)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[1, 2]",
+  "opts": [
+   "print(len(\"hello\"))",
+   "print(\"*\", end=\"\")",
+   "print(a)",
+   "print(\"Abc\".islower())"
+  ],
+  "ans": 2,
+  "why": "完整代码：\na=[]\na.append(1)\na.append(2)\nprint(a)\n\n运行结果：\n[1, 2]"
+ },
+ {
+  "ch": 6,
+  "pid": 67,
+  "type": "cloze",
+  "stem": "nums = [1, 3]\nnums.insert(1, 2)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[1, 2, 3]",
+  "opts": [
+   "print(nums)",
+   "print(\"可以构成三角形\")",
+   "print(round(0.1 + 0.2, 2))",
+   "print(\"abc\" < \"abd\")"
+  ],
+  "ans": 0,
+  "why": "完整代码：\nnums = [1, 3]\nnums.insert(1, 2)\nprint(nums)\n\n运行结果：\n[1, 2, 3]"
+ },
+ {
+  "ch": 6,
+  "pid": 67,
+  "type": "cloze",
+  "stem": "a=[2,3]\na.insert(0,1)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[1, 2, 3]",
+  "opts": [
+   "print(True or 1/0)",
+   "print(\"hello WORLD\".capitalize())",
+   "print(a)",
+   "print(type(3.5))"
+  ],
+  "ans": 2,
+  "why": "完整代码：\na=[2,3]\na.insert(0,1)\nprint(a)\n\n运行结果：\n[1, 2, 3]"
+ },
+ {
+  "ch": 6,
+  "pid": 68,
+  "type": "cloze",
+  "stem": "nums = [1, 2, 3]\nx = nums.pop()\nprint(x, nums)\nnums.pop(0)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "3 [1, 2]\n[2]",
+  "opts": [
+   "print(len(nums))",
+   "print(\"hi\")",
+   "print(2)",
+   "print(nums)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\nnums = [1, 2, 3]\nx = nums.pop()\nprint(x, nums)\nnums.pop(0)\nprint(nums)\n\n运行结果：\n3 [1, 2]\n[2]"
+ },
+ {
+  "ch": 6,
+  "pid": 68,
+  "type": "cloze",
+  "stem": "a=[1,2]\na.pop()\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[1]",
+  "opts": [
+   "print(\"除数不能为 0\")",
+   "print(\"12a\".isdigit())",
+   "print(1,end=\"\")",
+   "print(a)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\na=[1,2]\na.pop()\nprint(a)\n\n运行结果：\n[1]"
+ },
+ {
+  "ch": 6,
+  "pid": 69,
+  "type": "cloze",
+  "stem": "nums = [1, 2, 2, 3]\nnums.remove(2)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[1, 2, 3]",
+  "opts": [
+   "print(nums)",
+   "print(round(3.6))",
+   "print(sum(nums))",
+   "print(2 ** 3 ** 2)"
+  ],
+  "ans": 0,
+  "why": "完整代码：\nnums = [1, 2, 2, 3]\nnums.remove(2)\nprint(nums)\n\n运行结果：\n[1, 2, 3]"
+ },
+ {
+  "ch": 6,
+  "pid": 69,
+  "type": "cloze",
+  "stem": "a=[\"a\",\"b\"]\na.remove(\"a\")\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "['b']",
+  "opts": [
+   "print(a)",
+   "print(\"hi\".ljust(5, \"-\"))",
+   "print(\"A\\tB\")",
+   "print(True or 1/0)"
+  ],
+  "ans": 0,
+  "why": "完整代码：\na=[\"a\",\"b\"]\na.remove(\"a\")\nprint(a)\n\n运行结果：\n['b']"
+ },
+ {
+  "ch": 6,
+  "pid": 70,
+  "type": "cloze",
+  "stem": "nums = [1, 2, 3, 4]\nprint(len(nums))\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "4\n5",
+  "opts": [
+   "print(3 > 2 and 5 < 4)",
+   "print(len(\"hello\"))",
+   "print(\"a\" + str(5))",
+   "print(round(3.14159, 2))"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nnums = [1, 2, 3, 4]\nprint(len(nums))\nprint(len(\"hello\"))\n\n运行结果：\n4\n5"
+ },
+ {
+  "ch": 6,
+  "pid": 71,
+  "type": "cloze",
+  "stem": "nums = [0, 1, 2, 3, 4]\nprint(nums[1:3])\nprint(nums[:2])\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[1, 2]\n[0, 1]\n[3, 4]",
+  "opts": [
+   "print(nums[3:])",
+   "print(7 // 2)",
+   "print(\"及格\")",
+   "print(\"ok\")"
+  ],
+  "ans": 0,
+  "why": "完整代码：\nnums = [0, 1, 2, 3, 4]\nprint(nums[1:3])\nprint(nums[:2])\nprint(nums[3:])\n\n运行结果：\n[1, 2]\n[0, 1]\n[3, 4]"
+ },
+ {
+  "ch": 6,
+  "pid": 71,
+  "type": "cloze",
+  "stem": "a=[1,2,3,4]\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[2, 3]",
+  "opts": [
+   "print(\"hello world\".title())",
+   "print(\"hello WORLD\".capitalize())",
+   "print(\"★\" * 5)",
+   "print(a[1:3])"
+  ],
+  "ans": 3,
+  "why": "完整代码：\na=[1,2,3,4]\nprint(a[1:3])\n\n运行结果：\n[2, 3]"
+ },
+ {
+  "ch": 6,
+  "pid": 73,
+  "type": "cloze",
+  "stem": "squares = [x*x for x in range(5)]\n______\nevens = [x for x in range(10) if x%2==0]\nprint(evens)",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[0, 1, 4, 9, 16]\n[0, 2, 4, 6, 8]",
+  "opts": [
+   "print(\"除数不能为0\")",
+   "print(squares)",
+   "print(\"b\")",
+   "print(\"不及格\")"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nsquares = [x*x for x in range(5)]\nprint(squares)\nevens = [x for x in range(10) if x%2==0]\nprint(evens)\n\n运行结果：\n[0, 1, 4, 9, 16]\n[0, 2, 4, 6, 8]"
+ },
+ {
+  "ch": 6,
+  "pid": 74,
+  "type": "cloze",
+  "stem": "nums = [3, 1, 2]\nnums.sort()\nprint(nums)\nnums.sort(reverse=True)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[1, 2, 3]\n[3, 2, 1]",
+  "opts": [
+   "print(nums)",
+   "print(\"Abc\".islower())",
+   "print(sum(nums))",
+   "print(2 ** 3)"
+  ],
+  "ans": 0,
+  "why": "完整代码：\nnums = [3, 1, 2]\nnums.sort()\nprint(nums)\nnums.sort(reverse=True)\nprint(nums)\n\n运行结果：\n[1, 2, 3]\n[3, 2, 1]"
+ },
+ {
+  "ch": 6,
+  "pid": 74,
+  "type": "cloze",
+  "stem": "a=[2,1]\na.sort()\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[1, 2]",
+  "opts": [
+   "print(a)",
+   "print(3 > 2)",
+   "print(\"abc\".islower())",
+   "print(type(a))"
+  ],
+  "ans": 0,
+  "why": "完整代码：\na=[2,1]\na.sort()\nprint(a)\n\n运行结果：\n[1, 2]"
+ },
+ {
+  "ch": 6,
+  "pid": 75,
+  "type": "cloze",
+  "stem": "nums = [3, 9, 2, 7]\nbiggest = nums[0]\nfor n in nums:\n    if n > biggest:\n        biggest = n\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "9",
+  "opts": [
+   "print(1)",
+   "        print(biggest)",
+   "print(\"尝试\")",
+   "print(9 in nums)"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nnums = [3, 9, 2, 7]\nbiggest = nums[0]\nfor n in nums:\n    if n > biggest:\n        biggest = n\n        print(biggest)\n\n运行结果：\n9"
+ },
+ {
+  "ch": 6,
+  "pid": 75,
+  "type": "cloze",
+  "stem": "a=[1,5,3]\nm=a[0]\n[m:=x for x in a] if False else None\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "5",
+  "opts": [
+   "print(\"abc\" + \"def\")",
+   "print(\"汪汪\")",
+   "print(round(0.1 + 0.2, 2))",
+   "print(max(a))"
+  ],
+  "ans": 3,
+  "why": "完整代码：\na=[1,5,3]\nm=a[0]\n[m:=x for x in a] if False else None\nprint(max(a))\n\n运行结果：\n5"
+ },
+ {
+  "ch": 6,
+  "pid": 77,
+  "type": "cloze",
+  "stem": "nums = [1, 2, 2, 3, 2]\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "3",
+  "opts": [
+   "print(nums.count(2))",
+   "print(round(3.14159, 2))",
+   "print(9999 in nums)",
+   "print(\"-\" * 20)"
+  ],
+  "ans": 0,
+  "why": "完整代码：\nnums = [1, 2, 2, 3, 2]\nprint(nums.count(2))\n\n运行结果：\n3"
+ },
+ {
+  "ch": 6,
+  "pid": 78,
+  "type": "cloze",
+  "stem": "nums = [3, 1, 4, 2]\nprint(min(nums))\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "1\n4",
+  "opts": [
+   "print(\"没出错\")",
+   "print(\"出错\")",
+   "print(\"小\")",
+   "print(max(nums))"
+  ],
+  "ans": 3,
+  "why": "完整代码：\nnums = [3, 1, 4, 2]\nprint(min(nums))\nprint(max(nums))\n\n运行结果：\n1\n4"
+ },
+ {
+  "ch": 6,
+  "pid": 79,
+  "type": "cloze",
+  "stem": "nums = [1, 2, 3, 4]\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "10",
+  "opts": [
+   "print(sum(nums))",
+   "print(1)",
+   "print(type(3.5))",
+   "print(nums[-1])"
+  ],
+  "ans": 0,
+  "why": "完整代码：\nnums = [1, 2, 3, 4]\nprint(sum(nums))\n\n运行结果：\n10"
+ },
+ {
+  "ch": 6,
+  "pid": 80,
+  "type": "cloze",
+  "stem": "nums = [1, 2, 3]\nnums.reverse()\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[3, 2, 1]",
+  "opts": [
+   "print(f\"{3+5}=8\")",
+   "print(\"a\\\\tb\")",
+   "print(3 == 3)",
+   "print(nums)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\nnums = [1, 2, 3]\nnums.reverse()\nprint(nums)\n\n运行结果：\n[3, 2, 1]"
+ },
+ {
+  "ch": 6,
+  "pid": 80,
+  "type": "cloze",
+  "stem": "a=[1,2]\na.reverse()\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[2, 1]",
+  "opts": [
+   "print(a)",
+   "print(2 ** 3)",
+   "print(type(\"abc\"))",
+   "print(\"正奇数\")"
+  ],
+  "ans": 0,
+  "why": "完整代码：\na=[1,2]\na.reverse()\nprint(a)\n\n运行结果：\n[2, 1]"
+ },
+ {
+  "ch": 6,
+  "pid": 81,
+  "type": "cloze",
+  "stem": "nums = [1, 2, 3]\nnums.clear()\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[]",
+  "opts": [
+   "print(\"不及格\")",
+   "print(nums)",
+   "print(\"a b c\".split())",
+   "print(\"可以构成三角形\")"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nnums = [1, 2, 3]\nnums.clear()\nprint(nums)\n\n运行结果：\n[]"
+ },
+ {
+  "ch": 6,
+  "pid": 81,
+  "type": "cloze",
+  "stem": "a=[1,2]\na.clear()\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[]",
+  "opts": [
+   "print(3 > 5 or 2 < 4)",
+   "print(a)",
+   "print(type(10))",
+   "print((1 + 2) * 3)"
+  ],
+  "ans": 1,
+  "why": "完整代码：\na=[1,2]\na.clear()\nprint(a)\n\n运行结果：\n[]"
+ },
+ {
+  "ch": 6,
+  "pid": 82,
+  "type": "cloze",
+  "stem": "words = [\"apple\", \"hi\", \"banana\"]\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "banana",
+  "opts": [
+   "print(\"你好，Python\")",
+   "print(\"abc\" < \"abd\")",
+   "print(\"B\")",
+   "print(max(words, key=len))"
+  ],
+  "ans": 3,
+  "why": "完整代码：\nwords = [\"apple\", \"hi\", \"banana\"]\nprint(max(words, key=len))\n\n运行结果：\nbanana"
+ },
+ {
+  "ch": 6,
+  "pid": 83,
+  "type": "cloze",
+  "stem": "matrix = [[1, 2], [3, 4]]\n______\nfor row in matrix:\n    print(row)",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "2\n[1, 2]\n[3, 4]",
+  "opts": [
+   "print(\"a\" < \"b\")",
+   "print(matrix[0][1])",
+   "print(type(\"abc\"))",
+   "print(\"a b\".isspace())"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nmatrix = [[1, 2], [3, 4]]\nprint(matrix[0][1])\nfor row in matrix:\n    print(row)\n\n运行结果：\n2\n[1, 2]\n[3, 4]"
+ },
+ {
+  "ch": 6,
+  "pid": 83,
+  "type": "cloze",
+  "stem": "m=[[1,2]]\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "1",
+  "opts": [
+   "print(\"{}-{}\".format(\"a\", \"b\"))",
+   "print(\"★\" * 5)",
+   "print(round(3.6))",
+   "print(m[0][0])"
+  ],
+  "ans": 3,
+  "why": "完整代码：\nm=[[1,2]]\nprint(m[0][0])\n\n运行结果：\n1"
+ },
+ {
+  "ch": 6,
+  "pid": 84,
+  "type": "cloze",
+  "stem": "nums = [3, 1, 2]\ns = sorted(nums)\n______\nprint(nums)",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[1, 2, 3]\n[3, 1, 2]",
+  "opts": [
+   "print(7 // 2)",
+   "print(\"a\\\\nb\")",
+   "print(s)",
+   "print(\"h\" in s)"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nnums = [3, 1, 2]\ns = sorted(nums)\nprint(s)\nprint(nums)\n\n运行结果：\n[1, 2, 3]\n[3, 1, 2]"
+ },
+ {
+  "ch": 6,
+  "pid": 85,
+  "type": "cloze",
+  "stem": "nums = [1, 2, 2, 3, 3, 3]\nunique = list(set(nums))\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[1, 2, 3]",
+  "opts": [
+   "print(unique)",
+   "print(True or 1/0)",
+   "print(\"他说\\\"你好\\\"\")",
+   "print(len(nums))"
+  ],
+  "ans": 0,
+  "why": "完整代码：\nnums = [1, 2, 2, 3, 3, 3]\nunique = list(set(nums))\nprint(unique)\n\n运行结果：\n[1, 2, 3]"
+ },
+ {
+  "ch": 6,
+  "pid": 86,
+  "type": "cloze",
+  "stem": "squares = []\nfor i in range(4):\n    squares.append(i*i)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[0, 1, 4, 9]",
+  "opts": [
+   "print(None == False)",
+   "print(squares)",
+   "print(\"你好，Python\")",
+   "print(list(range(5)))"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nsquares = []\nfor i in range(4):\n    squares.append(i*i)\nprint(squares)\n\n运行结果：\n[0, 1, 4, 9]"
+ },
+ {
+  "ch": 6,
+  "pid": 86,
+  "type": "cloze",
+  "stem": "a=[]\n[a.append(i) for i in range(2)]\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[0, 1]",
+  "opts": [
+   "print(123)",
+   "print(\"Abc\".islower())",
+   "print(7 // 2)",
+   "print(a)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\na=[]\n[a.append(i) for i in range(2)]\nprint(a)\n\n运行结果：\n[0, 1]"
+ },
+ {
+  "ch": 6,
+  "pid": 87,
+  "type": "cloze",
+  "stem": "nums = list(range(10000))\nprint(9999 in nums)\ns = set(nums)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "True\nTrue",
+  "opts": [
+   "print(7 * 3)",
+   "print(nums[3:])",
+   "print(\"偶\")",
+   "print(9999 in s)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\nnums = list(range(10000))\nprint(9999 in nums)\ns = set(nums)\nprint(9999 in s)\n\n运行结果：\nTrue\nTrue"
+ },
+ {
+  "ch": 6,
+  "pid": 88,
+  "type": "cloze",
+  "stem": "words = [\"aaa\", \"a\", \"aa\"]\nwords.sort(key=len)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "['a', 'aa', 'aaa']",
+  "opts": [
+   "print(\"小\")",
+   "print(\"C\")",
+   "print(words)",
+   "print(\"除数不能为0\")"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nwords = [\"aaa\", \"a\", \"aa\"]\nwords.sort(key=len)\nprint(words)\n\n运行结果：\n['a', 'aa', 'aaa']"
+ },
+ {
+  "ch": 6,
+  "pid": 89,
+  "type": "cloze",
+  "stem": "stack = []\nstack.append(1)\nstack.append(2)\n______\nprint(stack.pop())",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "2\n1",
+  "opts": [
+   "print(stack.pop())",
+   "print(3 + 5)",
+   "print(7 % 2)",
+   "print(\"苹果\", 3, \"元\")"
+  ],
+  "ans": 0,
+  "why": "完整代码：\nstack = []\nstack.append(1)\nstack.append(2)\nprint(stack.pop())\nprint(stack.pop())\n\n运行结果：\n2\n1"
+ },
+ {
+  "ch": 6,
+  "pid": 89,
+  "type": "cloze",
+  "stem": "s=[]\ns.append(1)\ns.append(2)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "2",
+  "opts": [
+   "print(\"不换行\", end=\"!\")",
+   "print(\"大\")",
+   "print(s.pop())",
+   "print(3 != 3)"
+  ],
+  "ans": 2,
+  "why": "完整代码：\ns=[]\ns.append(1)\ns.append(2)\nprint(s.pop())\n\n运行结果：\n2"
+ },
+ {
+  "ch": 6,
+  "pid": 90,
+  "type": "cloze",
+  "stem": "nums = [1, 2, 3, 4]\ndel nums[1]\nprint(nums)\ndel nums[1:3]\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[1, 3, 4]\n[1]",
+  "opts": [
+   "print(\"a\" < \"b\")",
+   "print(3 == 2)",
+   "print(nums)",
+   "print(\"abc\".islower())"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nnums = [1, 2, 3, 4]\ndel nums[1]\nprint(nums)\ndel nums[1:3]\nprint(nums)\n\n运行结果：\n[1, 3, 4]\n[1]"
+ },
+ {
+  "ch": 6,
+  "pid": 90,
+  "type": "cloze",
+  "stem": "a=[1,2]\ndel a[0]\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[2]",
+  "opts": [
+   "print(\"A\", end=\"\")",
+   "print(\"优秀或不及格\")",
+   "print(7 // 2)",
+   "print(a)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\na=[1,2]\ndel a[0]\nprint(a)\n\n运行结果：\n[2]"
+ },
+ {
+  "ch": 6,
+  "pid": 91,
+  "type": "cloze",
+  "stem": "a = [1, 2]\nb = a\nb.append(3)\nprint(a)\nc = a.copy()\nc.append(4)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[1, 2, 3]\n[1, 2, 3]",
+  "opts": [
+   "print(8 % 2)",
+   "print(\"{}-{}\".format(\"a\", \"b\"))",
+   "print(7 // 2)",
+   "print(a)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\na = [1, 2]\nb = a\nb.append(3)\nprint(a)\nc = a.copy()\nc.append(4)\nprint(a)\n\n运行结果：\n[1, 2, 3]\n[1, 2, 3]"
+ },
+ {
+  "ch": 6,
+  "pid": 91,
+  "type": "cloze",
+  "stem": "a=[1]\nb=a.copy()\nb.append(2)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[1]",
+  "opts": [
+   "print(round(3.14159, 2))",
+   "print(3 > 2)",
+   "print(2)",
+   "print(a)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\na=[1]\nb=a.copy()\nb.append(2)\nprint(a)\n\n运行结果：\n[1]"
+ },
+ {
+  "ch": 6,
+  "pid": 92,
+  "type": "cloze",
+  "stem": "nums = [1, 2, 3]\nprint(nums[::-1])\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[3, 2, 1]\n[1, 2, 3]",
+  "opts": [
+   "print(\"循环自然结束\")",
+   "print(type(3.5))",
+   "print(len(\"hello\"))",
+   "print(nums)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\nnums = [1, 2, 3]\nprint(nums[::-1])\nprint(nums)\n\n运行结果：\n[3, 2, 1]\n[1, 2, 3]"
+ },
+ {
+  "ch": 7,
+  "pid": 93,
+  "type": "cloze",
+  "stem": "d = {\"name\": \"小明\", \"age\": 18}\n______\nprint(d[\"age\"])",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "小明\n18",
+  "opts": [
+   "print(d[\"name\"])",
+   "print(\"C\")",
+   "print(\"汪汪\")",
+   "print(bool(None), bool(False))"
+  ],
+  "ans": 0,
+  "why": "完整代码：\nd = {\"name\": \"小明\", \"age\": 18}\nprint(d[\"name\"])\nprint(d[\"age\"])\n\n运行结果：\n小明\n18"
+ },
+ {
+  "ch": 7,
+  "pid": 93,
+  "type": "cloze",
+  "stem": "d={\"a\":1}\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "1",
+  "opts": [
+   "print(list(range(1,10,2)))",
+   "print(d[\"a\"])",
+   "print(\"他说\\\"你好\\\"\")",
+   "print(\"是小明\")"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nd={\"a\":1}\nprint(d[\"a\"])\n\n运行结果：\n1"
+ },
+ {
+  "ch": 7,
+  "pid": 94,
+  "type": "cloze",
+  "stem": "d = {\"a\": 1}\nd[\"b\"] = 2\nd[\"a\"] = 9\nprint(d)\ndel d[\"b\"]\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "{'a': 9, 'b': 2}\n{'a': 9}",
+  "opts": [
+   "print(\"不换行\", end=\"!\")",
+   "print(3 > 5 or 2 > 4)",
+   "print(d)",
+   "print(3 <= 3)"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nd = {\"a\": 1}\nd[\"b\"] = 2\nd[\"a\"] = 9\nprint(d)\ndel d[\"b\"]\nprint(d)\n\n运行结果：\n{'a': 9, 'b': 2}\n{'a': 9}"
+ },
+ {
+  "ch": 7,
+  "pid": 94,
+  "type": "cloze",
+  "stem": "d={}\nd[\"x\"]=1\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "{'x': 1}",
+  "opts": [
+   "print(d)",
+   "print(2 ** 3)",
+   "print(\"abc\".islower())",
+   "print(2)"
+  ],
+  "ans": 0,
+  "why": "完整代码：\nd={}\nd[\"x\"]=1\nprint(d)\n\n运行结果：\n{'x': 1}"
+ },
+ {
+  "ch": 7,
+  "pid": 95,
+  "type": "cloze",
+  "stem": "d = {\"a\": 1}\nprint(d.get(\"a\"))\nprint(d.get(\"b\", 0))\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "1\n0\nNone",
+  "opts": [
+   "print(3 != 3)",
+   "print(\"是小明\")",
+   "print(\"叫\")",
+   "print(d.get(\"b\"))"
+  ],
+  "ans": 3,
+  "why": "完整代码：\nd = {\"a\": 1}\nprint(d.get(\"a\"))\nprint(d.get(\"b\", 0))\nprint(d.get(\"b\"))\n\n运行结果：\n1\n0\nNone"
+ },
+ {
+  "ch": 7,
+  "pid": 95,
+  "type": "cloze",
+  "stem": "d={}\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "无",
+  "opts": [
+   "print(d.get(\"x\",\"无\"))",
+   "print(3 <= 3)",
+   "print(abs(3))",
+   "print(0.1 + 0.2)"
+  ],
+  "ans": 0,
+  "why": "完整代码：\nd={}\nprint(d.get(\"x\",\"无\"))\n\n运行结果：\n无"
+ },
+ {
+  "ch": 7,
+  "pid": 97,
+  "type": "cloze",
+  "stem": "s = set([1, 2, 2, 3])\n______\nprint(len(s))",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "{1, 2, 3}\n3",
+  "opts": [
+   "print(s)",
+   "print(1)",
+   "print(\"b\")",
+   "print((2 + 3) * 4)"
+  ],
+  "ans": 0,
+  "why": "完整代码：\ns = set([1, 2, 2, 3])\nprint(s)\nprint(len(s))\n\n运行结果：\n{1, 2, 3}\n3"
+ },
+ {
+  "ch": 7,
+  "pid": 98,
+  "type": "cloze",
+  "stem": "a = {1, 2, 3}\nb = {2, 3, 4}\nprint(a & b)\n______\nprint(a - b)",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "{2, 3}\n{1, 2, 3, 4}\n{1}",
+  "opts": [
+   "print(None == False)",
+   "print(1,end=\"\")",
+   "print(\"A\")",
+   "print(a | b)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\na = {1, 2, 3}\nb = {2, 3, 4}\nprint(a & b)\nprint(a | b)\nprint(a - b)\n\n运行结果：\n{2, 3}\n{1, 2, 3, 4}\n{1}"
+ },
+ {
+  "ch": 7,
+  "pid": 99,
+  "type": "cloze",
+  "stem": "text = \"apple banana apple\"\ncounts = {}\nfor word in text.split():\n    counts[word] = counts.get(word, 0) + 1\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "{'apple': 2, 'banana': 1}",
+  "opts": [
+   "print(counts)",
+   "print(\"A\\tB\")",
+   "print(\"a\" + str(5))",
+   "print(not (3 > 5))"
+  ],
+  "ans": 0,
+  "why": "完整代码：\ntext = \"apple banana apple\"\ncounts = {}\nfor word in text.split():\n    counts[word] = counts.get(word, 0) + 1\nprint(counts)\n\n运行结果：\n{'apple': 2, 'banana': 1}"
+ },
+ {
+  "ch": 7,
+  "pid": 100,
+  "type": "cloze",
+  "stem": "d = {\"a\": 1, \"b\": 2}\n______\nprint(1 in d)",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "True\nFalse",
+  "opts": [
+   "print(d.get(\"b\", 0))",
+   "print(\"a\" in d)",
+   "print(f\"{3+5}=8\")",
+   "print(d.get(\"b\"))"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nd = {\"a\": 1, \"b\": 2}\nprint(\"a\" in d)\nprint(1 in d)\n\n运行结果：\nTrue\nFalse"
+ },
+ {
+  "ch": 7,
+  "pid": 100,
+  "type": "cloze",
+  "stem": "d={\"x\":1}\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "True",
+  "opts": [
+   "print(7 * 3)",
+   "print(\"x\" in d)",
+   "print(\"苹果\", 3, \"元\")",
+   "print(123)"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nd={\"x\":1}\nprint(\"x\" in d)\n\n运行结果：\nTrue"
+ },
+ {
+  "ch": 7,
+  "pid": 101,
+  "type": "cloze",
+  "stem": "d = {\"a\": 1, \"b\": 2}\n______\nprint(list(d.values()))",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "['a', 'b']\n[1, 2]",
+  "opts": [
+   "print(\"苹果\", 3, \"元\")",
+   "print(list(d.keys()))",
+   "print(list(range(1,10,2)))",
+   "print(3 != 3)"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nd = {\"a\": 1, \"b\": 2}\nprint(list(d.keys()))\nprint(list(d.values()))\n\n运行结果：\n['a', 'b']\n[1, 2]"
+ },
+ {
+  "ch": 7,
+  "pid": 101,
+  "type": "cloze",
+  "stem": "d={\"x\":1}\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "['x']",
+  "opts": [
+   "print(\"可以构成三角形\")",
+   "print(d)",
+   "print(list(d.keys()))",
+   "print(\"C\")"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nd={\"x\":1}\nprint(list(d.keys()))\n\n运行结果：\n['x']"
+ },
+ {
+  "ch": 7,
+  "pid": 102,
+  "type": "cloze",
+  "stem": "squares = {x: x*x for x in range(4)}\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "{0: 0, 1: 1, 2: 4, 3: 9}",
+  "opts": [
+   "print(\"ABC\".isupper())",
+   "print(type(3.5))",
+   "print(\"hi\".ljust(5, \"-\"))",
+   "print(squares)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\nsquares = {x: x*x for x in range(4)}\nprint(squares)\n\n运行结果：\n{0: 0, 1: 1, 2: 4, 3: 9}"
+ },
+ {
+  "ch": 7,
+  "pid": 103,
+  "type": "cloze",
+  "stem": "data = {\"小明\": {\"语文\": 90, \"数学\": 85}}\n______\ndata[\"小明\"][\"英语\"] = 88\nprint(data)",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "90\n{'小明': {'语文': 90, '数学': 85, '英语': 88}}",
+  "opts": [
+   "print(round(3.6))",
+   "print(\"B\")",
+   "print(data[\"小明\"][\"语文\"])",
+   "print(\"及格区间\")"
+  ],
+  "ans": 2,
+  "why": "完整代码：\ndata = {\"小明\": {\"语文\": 90, \"数学\": 85}}\nprint(data[\"小明\"][\"语文\"])\ndata[\"小明\"][\"英语\"] = 88\nprint(data)\n\n运行结果：\n90\n{'小明': {'语文': 90, '数学': 85, '英语': 88}}"
+ },
+ {
+  "ch": 7,
+  "pid": 103,
+  "type": "cloze",
+  "stem": "d={\"a\":{\"b\":1}}\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "1",
+  "opts": [
+   "print(bool(None), bool(False))",
+   "print(d[\"a\"][\"b\"])",
+   "print(\"及格区间\")",
+   "print(type(10))"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nd={\"a\":{\"b\":1}}\nprint(d[\"a\"][\"b\"])\n\n运行结果：\n1"
+ },
+ {
+  "ch": 7,
+  "pid": 104,
+  "type": "cloze",
+  "stem": "d = {}\nd.setdefault(\"count\", 0)\nd[\"count\"] += 1\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "{'count': 1}",
+  "opts": [
+   "print(3 > 2 and 5 > 4)",
+   "print(\"哈\" * 3)",
+   "print(\"hi\".ljust(5, \"-\"))",
+   "print(d)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\nd = {}\nd.setdefault(\"count\", 0)\nd[\"count\"] += 1\nprint(d)\n\n运行结果：\n{'count': 1}"
+ },
+ {
+  "ch": 7,
+  "pid": 104,
+  "type": "cloze",
+  "stem": "d={}\nd.setdefault(\"x\",5)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "5",
+  "opts": [
+   "print(\"大\")",
+   "print(\"不换行\", end=\"!\")",
+   "print(d[\"x\"])",
+   "print(type(10))"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nd={}\nd.setdefault(\"x\",5)\nprint(d[\"x\"])\n\n运行结果：\n5"
+ },
+ {
+  "ch": 7,
+  "pid": 105,
+  "type": "cloze",
+  "stem": "s = {1, 2}\ns.add(3)\ns.discard(9)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "{1, 2, 3}",
+  "opts": [
+   "print(s)",
+   "print(\"转换失败，请输入数字\")",
+   "print(8 % 2)",
+   "print(bool(None), bool(False))"
+  ],
+  "ans": 0,
+  "why": "完整代码：\ns = {1, 2}\ns.add(3)\ns.discard(9)\nprint(s)\n\n运行结果：\n{1, 2, 3}"
+ },
+ {
+  "ch": 7,
+  "pid": 105,
+  "type": "cloze",
+  "stem": "s={1}\ns.add(2)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "{1, 2}",
+  "opts": [
+   "print(\"可以构成三角形\")",
+   "print(\"及格区间\")",
+   "print(\"转换失败，请输入数字\")",
+   "print(s)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\ns={1}\ns.add(2)\nprint(s)\n\n运行结果：\n{1, 2}"
+ },
+ {
+  "ch": 7,
+  "pid": 106,
+  "type": "cloze",
+  "stem": "a = {1, 2, 3}\nb = {2, 3, 4}\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "{1, 4}",
+  "opts": [
+   "print(type(True))",
+   "print(\"清理\")",
+   "print(a ^ b)",
+   "print(7 + 3)"
+  ],
+  "ans": 2,
+  "why": "完整代码：\na = {1, 2, 3}\nb = {2, 3, 4}\nprint(a ^ b)\n\n运行结果：\n{1, 4}"
+ },
+ {
+  "ch": 7,
+  "pid": 107,
+  "type": "cloze",
+  "stem": "d = {}\nd[\"z\"] = 1\nd[\"a\"] = 2\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "['z', 'a']",
+  "opts": [
+   "print(list(d.keys()))",
+   "print(type(3.5))",
+   "print(\"ABC\".isupper())",
+   "print(f\"{3+5}=8\")"
+  ],
+  "ans": 0,
+  "why": "完整代码：\nd = {}\nd[\"z\"] = 1\nd[\"a\"] = 2\nprint(list(d.keys()))\n\n运行结果：\n['z', 'a']"
+ },
+ {
+  "ch": 7,
+  "pid": 107,
+  "type": "cloze",
+  "stem": "d={\"b\":1,\"a\":2}\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "['b', 'a']",
+  "opts": [
+   "print(\"除数不能为0\")",
+   "print(list(d))",
+   "print(\"12a\".isdigit())",
+   "print(123)"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nd={\"b\":1,\"a\":2}\nprint(list(d))\n\n运行结果：\n['b', 'a']"
+ },
+ {
+  "ch": 8,
+  "pid": 108,
+  "type": "cloze",
+  "stem": "s = \"Hello\"\nprint(s.upper())\n______\nprint(s)",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "HELLO\nhello\nHello",
+  "opts": [
+   "print(\"不行\")",
+   "print(3 > 5 or 2 < 4)",
+   "print(s.lower())",
+   "print(\"可以构成三角形\")"
+  ],
+  "ans": 2,
+  "why": "完整代码：\ns = \"Hello\"\nprint(s.upper())\nprint(s.lower())\nprint(s)\n\n运行结果：\nHELLO\nhello\nHello"
+ },
+ {
+  "ch": 8,
+  "pid": 109,
+  "type": "cloze",
+  "stem": "s = \"a,b,c\"\nprint(s.split(\",\"))\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "['a', 'b', 'c']\n['a', 'b', 'c']",
+  "opts": [
+   "print(\"ok\")",
+   "print(\"除数不能为 0\")",
+   "print(\"a b c\".split())",
+   "print(7 // 2)"
+  ],
+  "ans": 2,
+  "why": "完整代码：\ns = \"a,b,c\"\nprint(s.split(\",\"))\nprint(\"a b c\".split())\n\n运行结果：\n['a', 'b', 'c']\n['a', 'b', 'c']"
+ },
+ {
+  "ch": 8,
+  "pid": 110,
+  "type": "cloze",
+  "stem": "words = [\"a\", \"b\", \"c\"]\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "a-b-c",
+  "opts": [
+   "print(\"ok\")",
+   "print(\"-\".join(words))",
+   "print(round(0.1 + 0.2, 2))",
+   "print(\"5\".rjust(3))"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nwords = [\"a\", \"b\", \"c\"]\nprint(\"-\".join(words))\n\n运行结果：\na-b-c"
+ },
+ {
+  "ch": 8,
+  "pid": 111,
+  "type": "cloze",
+  "stem": "s = \"hello world\"\nprint(s.replace(\"world\", \"Python\"))\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "hello Python\nhello world",
+  "opts": [
+   "print((2 + 3) * 4)",
+   "print(\"可以构成三角形\")",
+   "print(\"ok\")",
+   "print(s)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\ns = \"hello world\"\nprint(s.replace(\"world\", \"Python\"))\nprint(s)\n\n运行结果：\nhello Python\nhello world"
+ },
+ {
+  "ch": 8,
+  "pid": 112,
+  "type": "cloze",
+  "stem": "s = \"  hello  \"\nprint(s.strip())\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "hello\n  hello  ",
+  "opts": [
+   "print(s)",
+   "print(\"出错\")",
+   "print(\"z\" in s)",
+   "print(\"小\")"
+  ],
+  "ans": 0,
+  "why": "完整代码：\ns = \"  hello  \"\nprint(s.strip())\nprint(s)\n\n运行结果：\nhello\n  hello  "
+ },
+ {
+  "ch": 8,
+  "pid": 113,
+  "type": "cloze",
+  "stem": "name = \"小明\"\nage = 18\n______\nprint(f\"{3+5}=8\")",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "小明今年18岁\n8=8",
+  "opts": [
+   "print((1 + 2) * 3)",
+   "print(f\"{name}今年{age}岁\")",
+   "print(\"不行\")",
+   "print(\"hi\")"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nname = \"小明\"\nage = 18\nprint(f\"{name}今年{age}岁\")\nprint(f\"{3+5}=8\")\n\n运行结果：\n小明今年18岁\n8=8"
+ },
+ {
+  "ch": 8,
+  "pid": 113,
+  "type": "cloze",
+  "stem": "x=5\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "x=5",
+  "opts": [
+   "print(\"#\",end=\"\")",
+   "print(False and 1/0)",
+   "print(f\"x={x}\")",
+   "print(not (3 > 5))"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nx=5\nprint(f\"x={x}\")\n\n运行结果：\nx=5"
+ },
+ {
+  "ch": 8,
+  "pid": 114,
+  "type": "cloze",
+  "stem": "s = \"hello\"\nprint(s[0])\nprint(s[1:4])\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "h\nell\no",
+  "opts": [
+   "print(\"不及格\")",
+   "print(3 == 2)",
+   "print(\"正奇数\")",
+   "print(s[-1])"
+  ],
+  "ans": 3,
+  "why": "完整代码：\ns = \"hello\"\nprint(s[0])\nprint(s[1:4])\nprint(s[-1])\n\n运行结果：\nh\nell\no"
+ },
+ {
+  "ch": 8,
+  "pid": 115,
+  "type": "cloze",
+  "stem": "______\nprint(\"12a\".isdigit())",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "True\nFalse",
+  "opts": [
+   "print(8 % 2)",
+   "print(\"hi\")",
+   "print(\"123\".isdigit())",
+   "print(abs(-5))"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nprint(\"123\".isdigit())\nprint(\"12a\".isdigit())\n\n运行结果：\nTrue\nFalse"
+ },
+ {
+  "ch": 8,
+  "pid": 116,
+  "type": "cloze",
+  "stem": "s = \"hello\"\nprint(s.find(\"ll\"))\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "2\n-1",
+  "opts": [
+   "print(\"成年\")",
+   "print(3 == 3)",
+   "print(s.find(\"z\"))",
+   "print(\"hi\".ljust(5, \"-\"))"
+  ],
+  "ans": 2,
+  "why": "完整代码：\ns = \"hello\"\nprint(s.find(\"ll\"))\nprint(s.find(\"z\"))\n\n运行结果：\n2\n-1"
+ },
+ {
+  "ch": 8,
+  "pid": 117,
+  "type": "cloze",
+  "stem": "s = \"hello.py\"\nprint(s.startswith(\"hello\"))\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "True\nTrue",
+  "opts": [
+   "print(3 != 3)",
+   "print(s.endswith(\".py\"))",
+   "print(\"hello WORLD\".capitalize())",
+   "print(\"B\")"
+  ],
+  "ans": 1,
+  "why": "完整代码：\ns = \"hello.py\"\nprint(s.startswith(\"hello\"))\nprint(s.endswith(\".py\"))\n\n运行结果：\nTrue\nTrue"
+ },
+ {
+  "ch": 8,
+  "pid": 118,
+  "type": "cloze",
+  "stem": "print(\"5\".rjust(3))\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "  5\nhi---",
+  "opts": [
+   "print(\"hi\".ljust(5, \"-\"))",
+   "print(\"不换行\", end=\"!\")",
+   "print(type(10))",
+   "print(\"有名字\")"
+  ],
+  "ans": 0,
+  "why": "完整代码：\nprint(\"5\".rjust(3))\nprint(\"hi\".ljust(5, \"-\"))\n\n运行结果：\n  5\nhi---"
+ },
+ {
+  "ch": 8,
+  "pid": 119,
+  "type": "cloze",
+  "stem": "s = \"hello\"\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "olleh",
+  "opts": [
+   "print(\"循环自然结束\")",
+   "print(\"成年了\")",
+   "print(s[::-1])",
+   "print(\"成年\")"
+  ],
+  "ans": 2,
+  "why": "完整代码：\ns = \"hello\"\nprint(s[::-1])\n\n运行结果：\nolleh"
+ },
+ {
+  "ch": 8,
+  "pid": 120,
+  "type": "cloze",
+  "stem": "______\nprint(\"hello world\".title())",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "Hello world\nHello World",
+  "opts": [
+   "print(\"hello WORLD\".capitalize())",
+   "print(\"优秀或不及格\")",
+   "print(round(0.1 + 0.2, 2))",
+   "print(\"a\\\\nb\")"
+  ],
+  "ans": 0,
+  "why": "完整代码：\nprint(\"hello WORLD\".capitalize())\nprint(\"hello world\".title())\n\n运行结果：\nHello world\nHello World"
+ },
+ {
+  "ch": 8,
+  "pid": 121,
+  "type": "cloze",
+  "stem": "s = \"a:b:c\"\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "('a', ':', 'b:c')",
+  "opts": [
+   "print(\"A\\tB\")",
+   "print(3 > 5 or 2 > 4)",
+   "print(type(\"abc\"))",
+   "print(s.partition(\":\"))"
+  ],
+  "ans": 3,
+  "why": "完整代码：\ns = \"a:b:c\"\nprint(s.partition(\":\"))\n\n运行结果：\n('a', ':', 'b:c')"
+ },
+ {
+  "ch": 8,
+  "pid": 122,
+  "type": "cloze",
+  "stem": "s = \"banana\"\n______\nprint(s.count(\"na\"))",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "3\n2",
+  "opts": [
+   "print(\"hi\".ljust(5, \"-\"))",
+   "print(\"b\")",
+   "print(s.find(\"z\"))",
+   "print(s.count(\"a\"))"
+  ],
+  "ans": 3,
+  "why": "完整代码：\ns = \"banana\"\nprint(s.count(\"a\"))\nprint(s.count(\"na\"))\n\n运行结果：\n3\n2"
+ },
+ {
+  "ch": 8,
+  "pid": 123,
+  "type": "cloze",
+  "stem": "______\nprint(\"a b\".isspace())",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "True\nFalse",
+  "opts": [
+   "print(\"{}-{}\".format(\"a\", \"b\"))",
+   "print(\"   \".isspace())",
+   "print(\"{}岁\".format(18))",
+   "print(\"优秀\")"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nprint(\"   \".isspace())\nprint(\"a b\".isspace())\n\n运行结果：\nTrue\nFalse"
+ },
+ {
+  "ch": 8,
+  "pid": 124,
+  "type": "cloze",
+  "stem": "s = \"test.py\"\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "True",
+  "opts": [
+   "print(round(3.14159, 2))",
+   "print(s.endswith((\".py\", \".txt\")))",
+   "print(type(\"abc\"))",
+   "print(2 ** 3)"
+  ],
+  "ans": 1,
+  "why": "完整代码：\ns = \"test.py\"\nprint(s.endswith((\".py\", \".txt\")))\n\n运行结果：\nTrue"
+ },
+ {
+  "ch": 9,
+  "pid": 127,
+  "type": "cloze",
+  "stem": "def add(a, b):\n    return a + b\nresult = add(3, 5)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "8",
+  "opts": [
+   "print(2 + 3 * 4)",
+   "print((2 + 3) * 4)",
+   "print(0.1 + 0.2)",
+   "print(result)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\ndef add(a, b):\n    return a + b\nresult = add(3, 5)\nprint(result)\n\n运行结果：\n8"
+ },
+ {
+  "ch": 9,
+  "pid": 127,
+  "type": "cloze",
+  "stem": "def f(x):\n    return x*2\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "8",
+  "opts": [
+   "print(\"你好\")",
+   "print(\"{}-{}\".format(\"a\", \"b\"))",
+   "print(\"及格区间\")",
+   "print(f(4))"
+  ],
+  "ans": 3,
+  "why": "完整代码：\ndef f(x):\n    return x*2\nprint(f(4))\n\n运行结果：\n8"
+ },
+ {
+  "ch": 9,
+  "pid": 129,
+  "type": "cloze",
+  "stem": "def calc(a, b):\n    return a+b, a-b\nx, y = calc(5, 3)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "8 2",
+  "opts": [
+   "print(\"优秀或不及格\")",
+   "print()",
+   "print(\"第一行\\n第二行\")",
+   "print(x, y)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\ndef calc(a, b):\n    return a+b, a-b\nx, y = calc(5, 3)\nprint(x, y)\n\n运行结果：\n8 2"
+ },
+ {
+  "ch": 9,
+  "pid": 129,
+  "type": "cloze",
+  "stem": "def f():\n    return 1,2\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "(1, 2)",
+  "opts": [
+   "print(\"hello world\".title())",
+   "print(\"偶\")",
+   "print(\"C\")",
+   "print(f())"
+  ],
+  "ans": 3,
+  "why": "完整代码：\ndef f():\n    return 1,2\nprint(f())\n\n运行结果：\n(1, 2)"
+ },
+ {
+  "ch": 9,
+  "pid": 130,
+  "type": "cloze",
+  "stem": "def factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n-1)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "120",
+  "opts": [
+   "print(factorial(5))",
+   "print(7 + 3)",
+   "print(2 ** 3)",
+   "print(\"A\\tB\")"
+  ],
+  "ans": 0,
+  "why": "完整代码：\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n-1)\nprint(factorial(5))\n\n运行结果：\n120"
+ },
+ {
+  "ch": 9,
+  "pid": 131,
+  "type": "cloze",
+  "stem": "f = lambda x: x * 2\n______\nnums = [3, 1, 2]\nnums.sort(key=lambda x: -x)\nprint(nums)",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "10\n[3, 2, 1]",
+  "opts": [
+   "print(f(5))",
+   "print(1 + 2 * 3)",
+   "print(type(\"abc\"))",
+   "print(\"hello world\".title())"
+  ],
+  "ans": 0,
+  "why": "完整代码：\nf = lambda x: x * 2\nprint(f(5))\nnums = [3, 1, 2]\nnums.sort(key=lambda x: -x)\nprint(nums)\n\n运行结果：\n10\n[3, 2, 1]"
+ },
+ {
+  "ch": 9,
+  "pid": 132,
+  "type": "cloze",
+  "stem": "def add(a, b):\n    \"\"\"返回两个数的和\"\"\"\n    return a + b\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "返回两个数的和",
+  "opts": [
+   "print(\"A\", end=\"\")",
+   "print(\"除数不能为 0\")",
+   "print(add.__doc__)",
+   "print(\"你好，Python\")"
+  ],
+  "ans": 2,
+  "why": "完整代码：\ndef add(a, b):\n    \"\"\"返回两个数的和\"\"\"\n    return a + b\nprint(add.__doc__)\n\n运行结果：\n返回两个数的和"
+ },
+ {
+  "ch": 9,
+  "pid": 132,
+  "type": "cloze",
+  "stem": "def f():\n    \"\"\"说明\"\"\"\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "说明",
+  "opts": [
+   "print(f.__doc__)",
+   "print(\"不及格\")",
+   "print(3 > 2 and 5 < 4)",
+   "print(\"循环自然结束\")"
+  ],
+  "ans": 0,
+  "why": "完整代码：\ndef f():\n    \"\"\"说明\"\"\"\nprint(f.__doc__)\n\n运行结果：\n说明"
+ },
+ {
+  "ch": 9,
+  "pid": 133,
+  "type": "cloze",
+  "stem": "def f():\n    return 1, 2\nr = f()\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "(1, 2) <class 'tuple'>",
+  "opts": [
+   "print(\"#\",end=\"\")",
+   "print(r, type(r))",
+   "print(3 == 2)",
+   "print(\"5\".rjust(3))"
+  ],
+  "ans": 1,
+  "why": "完整代码：\ndef f():\n    return 1, 2\nr = f()\nprint(r, type(r))\n\n运行结果：\n(1, 2) <class 'tuple'>"
+ },
+ {
+  "ch": 9,
+  "pid": 135,
+  "type": "cloze",
+  "stem": "def add_all(*nums):\n    return sum(nums)\n______\nprint(add_all(1, 2, 3, 4))",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "6\n10",
+  "opts": [
+   "print(3 > 2 and 5 < 4)",
+   "print(8 % 2)",
+   "print(\"清理\")",
+   "print(add_all(1, 2, 3))"
+  ],
+  "ans": 3,
+  "why": "完整代码：\ndef add_all(*nums):\n    return sum(nums)\nprint(add_all(1, 2, 3))\nprint(add_all(1, 2, 3, 4))\n\n运行结果：\n6\n10"
+ },
+ {
+  "ch": 9,
+  "pid": 137,
+  "type": "cloze",
+  "stem": "def f1():\n    print(1)\ndef f2():\n    return 2\na = f1()\nb = f2()\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "1\nNone 2",
+  "opts": [
+   "print(\"除数不能为0\")",
+   "print(0.1 + 0.2)",
+   "print(a, b)",
+   "print(\"hello WORLD\".capitalize())"
+  ],
+  "ans": 2,
+  "why": "完整代码：\ndef f1():\n    print(1)\ndef f2():\n    return 2\na = f1()\nb = f2()\nprint(a, b)\n\n运行结果：\n1\nNone 2"
+ },
+ {
+  "ch": 9,
+  "pid": 137,
+  "type": "cloze",
+  "stem": "def f():\n    return 3\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "3",
+  "opts": [
+   "print(f())",
+   "print(\"C\")",
+   "print(\"不及格\")",
+   "print(type(10))"
+  ],
+  "ans": 0,
+  "why": "完整代码：\ndef f():\n    return 3\nprint(f())\n\n运行结果：\n3"
+ },
+ {
+  "ch": 9,
+  "pid": 138,
+  "type": "cloze",
+  "stem": "count = 0\ndef add():\n    global count\ncount += 1\nadd()\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "1",
+  "opts": [
+   "print(\"A\", end=\"\")",
+   "print(3 != 3)",
+   "print(False and 1/0)",
+   "print(count)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\ncount = 0\ndef add():\n    global count\ncount += 1\nadd()\nprint(count)\n\n运行结果：\n1"
+ },
+ {
+  "ch": 9,
+  "pid": 139,
+  "type": "cloze",
+  "stem": "def apply(f, x):\n    return f(x)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "10",
+  "opts": [
+   "print(\"hi\")",
+   "print(abs(3))",
+   "print(\"第一行\\n第二行\")",
+   "print(apply(lambda n: n*2, 5))"
+  ],
+  "ans": 3,
+  "why": "完整代码：\ndef apply(f, x):\n    return f(x)\nprint(apply(lambda n: n*2, 5))\n\n运行结果：\n10"
+ },
+ {
+  "ch": 10,
+  "pid": 151,
+  "type": "cloze",
+  "stem": "def check(n):\n    if n < 0:\n        raise ValueError(\"不能是负数\")\n    return n\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "5",
+  "opts": [
+   "print(\"abc\" < \"abd\")",
+   "print(3 > 2 and 5 < 4)",
+   "print(\"hi\".ljust(5, \"-\"))",
+   "print(check(5))"
+  ],
+  "ans": 3,
+  "why": "完整代码：\ndef check(n):\n    if n < 0:\n        raise ValueError(\"不能是负数\")\n    return n\nprint(check(5))\n\n运行结果：\n5"
+ },
+ {
+  "ch": 11,
+  "pid": 154,
+  "type": "cloze",
+  "stem": "class Student:\n    def __init__(self, name):\n        self.name = name\ns = Student(\"小明\")\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "小明",
+  "opts": [
+   "print(s.name)",
+   "print(type(10))",
+   "print(\"你好\")",
+   "print(round(3.14159, 2))"
+  ],
+  "ans": 0,
+  "why": "完整代码：\nclass Student:\n    def __init__(self, name):\n        self.name = name\ns = Student(\"小明\")\nprint(s.name)\n\n运行结果：\n小明"
+ },
+ {
+  "ch": 11,
+  "pid": 154,
+  "type": "cloze",
+  "stem": "class P:\n    def __init__(self,x):\n        self.x=x\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "3",
+  "opts": [
+   "print(type(True))",
+   "print(P(3).x)",
+   "print(\"a\")",
+   "print(\"转换失败，请输入数字\")"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nclass P:\n    def __init__(self,x):\n        self.x=x\nprint(P(3).x)\n\n运行结果：\n3"
+ },
+ {
+  "ch": 11,
+  "pid": 155,
+  "type": "cloze",
+  "stem": "class Student:\n    school = \"一中\"\na = Student()\nb = Student()\na.name = \"小明\"\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "一中 一中",
+  "opts": [
+   "print(\"是小明\")",
+   "print(\"清理\")",
+   "print(a.school, b.school)",
+   "print(\"尝试\")"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nclass Student:\n    school = \"一中\"\na = Student()\nb = Student()\na.name = \"小明\"\nprint(a.school, b.school)\n\n运行结果：\n一中 一中"
+ },
+ {
+  "ch": 11,
+  "pid": 155,
+  "type": "cloze",
+  "stem": "class A:\n    x=1\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "1",
+  "opts": [
+   "print(round(3.14159, 2))",
+   "print(\"ABC\".isupper())",
+   "print(\"哈\" * 3)",
+   "print(A().x)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\nclass A:\n    x=1\nprint(A().x)\n\n运行结果：\n1"
+ },
+ {
+  "ch": 11,
+  "pid": 156,
+  "type": "cloze",
+  "stem": "class Counter:\n    def __init__(self):\n        self.n = 0\n    def add(self):\n        self.n += 1\nc = Counter()\nc.add()\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "1",
+  "opts": [
+   "print(type(10))",
+   "print(round(3.14159, 2))",
+   "print(2 ** 3)",
+   "print(c.n)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\nclass Counter:\n    def __init__(self):\n        self.n = 0\n    def add(self):\n        self.n += 1\nc = Counter()\nc.add()\nprint(c.n)\n\n运行结果：\n1"
+ },
+ {
+  "ch": 11,
+  "pid": 156,
+  "type": "cloze",
+  "stem": "class C:\n    def f(self):\n        return 1\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "1",
+  "opts": [
+   "print(\"a\" + str(5))",
+   "print(C().f())",
+   "print(bool(None), bool(False))",
+   "print(\"大\")"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nclass C:\n    def f(self):\n        return 1\nprint(C().f())\n\n运行结果：\n1"
+ },
+ {
+  "ch": 11,
+  "pid": 159,
+  "type": "cloze",
+  "stem": "class A:\n    def f(self):\n        print(\"A\")\nclass B(A):\n    def f(self):\n        super().f()\n______\nB().f()",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "A\nB",
+  "opts": [
+   "print(0.1 + 0.2)",
+   "print(\"有名字\")",
+   "print(\"除数不能为0\")",
+   "        print(\"B\")"
+  ],
+  "ans": 3,
+  "why": "完整代码：\nclass A:\n    def f(self):\n        print(\"A\")\nclass B(A):\n    def f(self):\n        super().f()\n        print(\"B\")\nB().f()\n\n运行结果：\nA\nB"
+ },
+ {
+  "ch": 11,
+  "pid": 160,
+  "type": "cloze",
+  "stem": "class Point:\n    def __init__(self, x, y):\n        self.x, self.y = x, y\n    def __str__(self):\n        return f\"({self.x},{self.y})\"\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "(1,2)",
+  "opts": [
+   "print(2 ** 3 ** 2)",
+   "print(7 // 2)",
+   "print(Point(1, 2))",
+   "print(1)"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nclass Point:\n    def __init__(self, x, y):\n        self.x, self.y = x, y\n    def __str__(self):\n        return f\"({self.x},{self.y})\"\nprint(Point(1, 2))\n\n运行结果：\n(1,2)"
+ },
+ {
+  "ch": 12,
+  "pid": 161,
+  "type": "cloze",
+  "stem": "import math\n______\nprint(math.pi)",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "4.0\n3.141592653589793",
+  "opts": [
+   "print(round(3.14159, 2))",
+   "print(math.sqrt(16))",
+   "print(\"*\", end=\"\")",
+   "print(type(10))"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nimport math\nprint(math.sqrt(16))\nprint(math.pi)\n\n运行结果：\n4.0\n3.141592653589793"
+ },
+ {
+  "ch": 12,
+  "pid": 161,
+  "type": "cloze",
+  "stem": "import math\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "2",
+  "opts": [
+   "print(\"大\")",
+   "print(math.floor(2.9))",
+   "print(None == False)",
+   "print(3 > 2 and 5 < 4)"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nimport math\nprint(math.floor(2.9))\n\n运行结果：\n2"
+ },
+ {
+  "ch": 12,
+  "pid": 163,
+  "type": "cloze",
+  "stem": "print(abs(-5))\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "5\n3",
+  "opts": [
+   "print(\"不换行\", end=\"!\")",
+   "print(\"hello WORLD\".capitalize())",
+   "print(abs(3))",
+   "print(round(3.6))"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nprint(abs(-5))\nprint(abs(3))\n\n运行结果：\n5\n3"
+ },
+ {
+  "ch": 12,
+  "pid": 164,
+  "type": "cloze",
+  "stem": "print(round(3.6))\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "4\n3.14",
+  "opts": [
+   "print(False and 1/0)",
+   "print(round(3.14159, 2))",
+   "print(\"可以构成三角形\")",
+   "print(\"尝试\")"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nprint(round(3.6))\nprint(round(3.14159, 2))\n\n运行结果：\n4\n3.14"
+ },
+ {
+  "ch": 12,
+  "pid": 165,
+  "type": "cloze",
+  "stem": "import math as m\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "3.141592653589793",
+  "opts": [
+   "print(m.pi)",
+   "print(\"#\",end=\"\")",
+   "print(\"A\", \"B\", sep=\"-\")",
+   "print(bool(None), bool(False))"
+  ],
+  "ans": 0,
+  "why": "完整代码：\nimport math as m\nprint(m.pi)\n\n运行结果：\n3.141592653589793"
+ },
+ {
+  "ch": 12,
+  "pid": 166,
+  "type": "cloze",
+  "stem": "from math import sqrt, pi\n______\nprint(pi)",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "4.0\n3.141592653589793",
+  "opts": [
+   "print(sqrt(16))",
+   "print(7 % 2)",
+   "print(len(\"hello\"))",
+   "print(\"5\".rjust(3))"
+  ],
+  "ans": 0,
+  "why": "完整代码：\nfrom math import sqrt, pi\nprint(sqrt(16))\nprint(pi)\n\n运行结果：\n4.0\n3.141592653589793"
+ },
+ {
+  "ch": 12,
+  "pid": 166,
+  "type": "cloze",
+  "stem": "from math import sqrt\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "2.0",
+  "opts": [
+   "print(7 + 3)",
+   "print(\"一定执行\")",
+   "print(sqrt(4))",
+   "print(not True)"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nfrom math import sqrt\nprint(sqrt(4))\n\n运行结果：\n2.0"
+ },
+ {
+  "ch": 12,
+  "pid": 169,
+  "type": "cloze",
+  "stem": "import json\nd = {\"name\": \"小明\", \"age\": 18}\ns = json.dumps(d, ensure_ascii=False)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "{\"name\": \"小明\", \"age\": 18}",
+  "opts": [
+   "print(s)",
+   "print(d.get(\"a\"))",
+   "print(1,end=\"\")",
+   "print(\"他说\\\"你好\\\"\")"
+  ],
+  "ans": 0,
+  "why": "完整代码：\nimport json\nd = {\"name\": \"小明\", \"age\": 18}\ns = json.dumps(d, ensure_ascii=False)\nprint(s)\n\n运行结果：\n{\"name\": \"小明\", \"age\": 18}"
+ },
+ {
+  "ch": 12,
+  "pid": 170,
+  "type": "cloze",
+  "stem": "import json\ns = '{\"a\": 1}'\nd = json.loads(s)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "1",
+  "opts": [
+   "print(\"转换失败，请输入数字\")",
+   "print(d[\"a\"])",
+   "print(list(range(5)))",
+   "print(1 in d)"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nimport json\ns = '{\"a\": 1}'\nd = json.loads(s)\nprint(d[\"a\"])\n\n运行结果：\n1"
+ },
+ {
+  "ch": 13,
+  "pid": 172,
+  "type": "cloze",
+  "stem": "def is_prime(n):\n    if n < 2:\n        return False\n    for i in range(2, int(n**0.5)+1):\n        if n % i == 0:\n            return False\n    return True\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "True False",
+  "opts": [
+   "print(is_prime(7), is_prime(8))",
+   "print(\"A\", \"B\", sep=\"-\")",
+   "print(2 ** 3)",
+   "print(\"成年了\")"
+  ],
+  "ans": 0,
+  "why": "完整代码：\ndef is_prime(n):\n    if n < 2:\n        return False\n    for i in range(2, int(n**0.5)+1):\n        if n % i == 0:\n            return False\n    return True\nprint(is_prime(7), is_prime(8))\n\n运行结果：\nTrue False"
+ },
+ {
+  "ch": 13,
+  "pid": 173,
+  "type": "cloze",
+  "stem": "scores = [85, 92, 76, 88]\navg = sum(scores) / len(scores)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "平均分 85.2",
+  "opts": [
+   "print(f\"平均分 {avg:.1f}\")",
+   "print(f\"{3+5}=8\")",
+   "print(\"优秀或不及格\")",
+   "print(\"hi\")"
+  ],
+  "ans": 0,
+  "why": "完整代码：\nscores = [85, 92, 76, 88]\navg = sum(scores) / len(scores)\nprint(f\"平均分 {avg:.1f}\")\n\n运行结果：\n平均分 85.2"
+ },
+ {
+  "ch": 13,
+  "pid": 173,
+  "type": "cloze",
+  "stem": "a=[1,2,3]\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "2.0",
+  "opts": [
+   "print(\"abc\".islower())",
+   "print(\"a\\\\tb\")",
+   "print(f\"{3+5}=8\")",
+   "print(sum(a)/len(a))"
+  ],
+  "ans": 3,
+  "why": "完整代码：\na=[1,2,3]\nprint(sum(a)/len(a))\n\n运行结果：\n2.0"
+ },
+ {
+  "ch": 13,
+  "pid": 174,
+  "type": "cloze",
+  "stem": "scores = [85, 92, 76, 88]\n______\nprint(\"最低分\", min(scores))",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "最高分 92\n最低分 76",
+  "opts": [
+   "print(3 > 5 or 2 > 4)",
+   "print(\"最高分\", max(scores))",
+   "print(1)",
+   "print(abs(-5))"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nscores = [85, 92, 76, 88]\nprint(\"最高分\", max(scores))\nprint(\"最低分\", min(scores))\n\n运行结果：\n最高分 92\n最低分 76"
+ },
+ {
+  "ch": 13,
+  "pid": 175,
+  "type": "cloze",
+  "stem": "scores = [85, 56, 92, 48, 70]\npassed = 0\nfor s in scores:\n    if s >= 60:\n        passed += 1\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "及格 3 人",
+  "opts": [
+   "print(type(True))",
+   "print(\"5\".rjust(3))",
+   "print(\"及格\", passed, \"人\")",
+   "print(not (3 > 5))"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nscores = [85, 56, 92, 48, 70]\npassed = 0\nfor s in scores:\n    if s >= 60:\n        passed += 1\nprint(\"及格\", passed, \"人\")\n\n运行结果：\n及格 3 人"
+ },
+ {
+  "ch": 13,
+  "pid": 175,
+  "type": "cloze",
+  "stem": "a=[50,60,70]\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "2",
+  "opts": [
+   "print(max(a))",
+   "print(sum(1 for x in a if x>=60))",
+   "print(\"-\" * 20)",
+   "print(2 + 3 * 4)"
+  ],
+  "ans": 1,
+  "why": "完整代码：\na=[50,60,70]\nprint(sum(1 for x in a if x>=60))\n\n运行结果：\n2"
+ },
+ {
+  "ch": 13,
+  "pid": 176,
+  "type": "cloze",
+  "stem": "todos = []\ntodos.append(\"买菜\")\ntodos.append(\"写代码\")\n______\ndone = todos.pop(0)\nprint(\"完成：\", done)\nprint(\"剩余：\", todos)",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "待办： ['买菜', '写代码']\n完成： 买菜\n剩余： ['写代码']",
+  "opts": [
+   "print((1 + 2) * 3)",
+   "print(\"及格区间\")",
+   "print(\"待办：\", todos)",
+   "print(not True)"
+  ],
+  "ans": 2,
+  "why": "完整代码：\ntodos = []\ntodos.append(\"买菜\")\ntodos.append(\"写代码\")\nprint(\"待办：\", todos)\ndone = todos.pop(0)\nprint(\"完成：\", done)\nprint(\"剩余：\", todos)\n\n运行结果：\n待办： ['买菜', '写代码']\n完成： 买菜\n剩余： ['写代码']"
+ },
+ {
+  "ch": 13,
+  "pid": 177,
+  "type": "cloze",
+  "stem": "x = None\nprint(x)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "None\nTrue",
+  "opts": [
+   "print(\"hi\".ljust(5, \"-\"))",
+   "print(\"-\" * 20)",
+   "print(x is None)",
+   "print(\"abc\" + \"def\")"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nx = None\nprint(x)\nprint(x is None)\n\n运行结果：\nNone\nTrue"
+ },
+ {
+  "ch": 13,
+  "pid": 179,
+  "type": "cloze",
+  "stem": "______\nprint(\"★\" * 5)",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "--------------------\n★★★★★",
+  "opts": [
+   "print(\"A\")",
+   "print(None == False)",
+   "print(\"abc\".islower())",
+   "print(\"-\" * 20)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\nprint(\"-\" * 20)\nprint(\"★\" * 5)\n\n运行结果：\n--------------------\n★★★★★"
+ },
+ {
+  "ch": 13,
+  "pid": 180,
+  "type": "cloze",
+  "stem": "a, b = 1, 2\n______\na, b = b, a\nprint(a, b)",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "1 2\n2 1",
+  "opts": [
+   "print(\"123\".isdigit())",
+   "print(type(10))",
+   "print(a, b)",
+   "print(type(3.5))"
+  ],
+  "ans": 2,
+  "why": "完整代码：\na, b = 1, 2\nprint(a, b)\na, b = b, a\nprint(a, b)\n\n运行结果：\n1 2\n2 1"
+ },
+ {
+  "ch": 13,
+  "pid": 180,
+  "type": "cloze",
+  "stem": "x,y=3,4\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "7",
+  "opts": [
+   "print(x+y)",
+   "print(\"hi\")",
+   "print(len(\"hello\"))",
+   "print(\"他说\\\"你好\\\"\")"
+  ],
+  "ans": 0,
+  "why": "完整代码：\nx,y=3,4\nprint(x+y)\n\n运行结果：\n7"
+ },
+ {
+  "ch": 13,
+  "pid": 181,
+  "type": "cloze",
+  "stem": "print(\"ABC\".isupper())\nprint(\"abc\".islower())\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "True\nTrue\nFalse",
+  "opts": [
+   "print(\"不及格\")",
+   "print(list(range(2,6)))",
+   "print(1,end=\"\")",
+   "print(\"Abc\".islower())"
+  ],
+  "ans": 3,
+  "why": "完整代码：\nprint(\"ABC\".isupper())\nprint(\"abc\".islower())\nprint(\"Abc\".islower())\n\n运行结果：\nTrue\nTrue\nFalse"
+ },
+ {
+  "ch": 13,
+  "pid": 182,
+  "type": "cloze",
+  "stem": "for i in range(1, 3):\n    for j in range(1, i+1):\n        print(f\"{j}x{i}={i*j}\", end=\"\\t\")\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "1x1=1\t\n1x2=2\t2x2=4\t",
+  "opts": [
+   "    print()",
+   "print(\"优秀或不及格\")",
+   "print(\"123\".isdigit())",
+   "print(\"hi\")"
+  ],
+  "ans": 0,
+  "why": "完整代码：\nfor i in range(1, 3):\n    for j in range(1, i+1):\n        print(f\"{j}x{i}={i*j}\", end=\"\\t\")\n    print()\n\n运行结果：\n1x1=1\t\n1x2=2\t2x2=4\t"
+ },
+ {
+  "ch": 13,
+  "pid": 183,
+  "type": "cloze",
+  "stem": "scores = [85, 92, 56, 78]\navg = sum(scores) / len(scores)\npassed = sum(1 for s in scores if s >= 60)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "平均分77.8，及格3人",
+  "opts": [
+   "print(\"b\")",
+   "print(f\"平均分{avg:.1f}，及格{passed}人\")",
+   "print(\"a\")",
+   "print(\"最高分\", max(scores))"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nscores = [85, 92, 56, 78]\navg = sum(scores) / len(scores)\npassed = sum(1 for s in scores if s >= 60)\nprint(f\"平均分{avg:.1f}，及格{passed}人\")\n\n运行结果：\n平均分77.8，及格3人"
+ },
+ {
+  "ch": 13,
+  "pid": 185,
+  "type": "cloze",
+  "stem": "def is_leap(y):\n    return y % 4 == 0 and y % 100 != 0 or y % 400 == 0\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "True False",
+  "opts": [
+   "print(1,end=\"\")",
+   "print(\"hello WORLD\".capitalize())",
+   "print(type(\"abc\"))",
+   "print(is_leap(2024), is_leap(1900))"
+  ],
+  "ans": 3,
+  "why": "完整代码：\ndef is_leap(y):\n    return y % 4 == 0 and y % 100 != 0 or y % 400 == 0\nprint(is_leap(2024), is_leap(1900))\n\n运行结果：\nTrue False"
+ },
+ {
+  "ch": 13,
+  "pid": 186,
+  "type": "cloze",
+  "stem": "data = [1.02, 0.98, 1.01, 0.99]\navg = sum(data) / len(data)\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "平均值 1.000",
+  "opts": [
+   "print(f\"平均值 {avg:.3f}\")",
+   "print(\"{}-{}\".format(\"a\", \"b\"))",
+   "print(3 == 3)",
+   "print(\"*\", end=\"\")"
+  ],
+  "ans": 0,
+  "why": "完整代码：\ndata = [1.02, 0.98, 1.01, 0.99]\navg = sum(data) / len(data)\nprint(f\"平均值 {avg:.3f}\")\n\n运行结果：\n平均值 1.000"
+ },
+ {
+  "ch": 13,
+  "pid": 186,
+  "type": "cloze",
+  "stem": "a=[1.0,2.0]\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "1.5",
+  "opts": [
+   "print(sum(1 for x in a if x>=60))",
+   "print(sum(a)/len(a))",
+   "print(7 % 2)",
+   "print(\"尝试\")"
+  ],
+  "ans": 1,
+  "why": "完整代码：\na=[1.0,2.0]\nprint(sum(a)/len(a))\n\n运行结果：\n1.5"
+ },
+ {
+  "ch": 13,
+  "pid": 187,
+  "type": "cloze",
+  "stem": "______\n    if x>5: print(x)",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "9",
+  "opts": [
+   "def info(name, age):",
+   "for x in [1,2]:",
+   "for x in [1,9,2]:",
+   "def is_prime(n):"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nfor x in [1,9,2]:\n    if x>5: print(x)\n\n运行结果：\n9"
+ },
+ {
+  "ch": 13,
+  "pid": 188,
+  "type": "cloze",
+  "stem": "scores = [92, 58, 85, 45, 90]\nstat = {\"优秀\":0, \"及格\":0, \"不及格\":0}\nfor s in scores:\n    if s >= 90: stat[\"优秀\"] += 1\n    elif s >= 60: stat[\"及格\"] += 1\n    else: stat[\"不及格\"] += 1\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "{'优秀': 2, '及格': 1, '不及格': 2}",
+  "opts": [
+   "print(not True)",
+   "print(\"转换失败，请输入数字\")",
+   "print(stat)",
+   "print(3 > 2 and 5 < 4)"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nscores = [92, 58, 85, 45, 90]\nstat = {\"优秀\":0, \"及格\":0, \"不及格\":0}\nfor s in scores:\n    if s >= 90: stat[\"优秀\"] += 1\n    elif s >= 60: stat[\"及格\"] += 1\n    else: stat[\"不及格\"] += 1\nprint(stat)\n\n运行结果：\n{'优秀': 2, '及格': 1, '不及格': 2}"
+ },
+ {
+  "ch": 13,
+  "pid": 188,
+  "type": "cloze",
+  "stem": "d={\"a\":0}\nd[\"a\"]+=1\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "{'a': 1}",
+  "opts": [
+   "print(d)",
+   "print(3 != 3)",
+   "print(abs(3))",
+   "print(False and 1/0)"
+  ],
+  "ans": 0,
+  "why": "完整代码：\nd={\"a\":0}\nd[\"a\"]+=1\nprint(d)\n\n运行结果：\n{'a': 1}"
+ },
+ {
+  "ch": 13,
+  "pid": 189,
+  "type": "cloze",
+  "stem": "schedule = {\"周一\":\"高数\", \"周二\":\"力学\", \"周三\":\"Python\"}\nday = \"周二\"\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "力学",
+  "opts": [
+   "print(None == False)",
+   "print(schedule.get(day, \"没课\"))",
+   "print(\"有名字\")",
+   "print(7 / 2)"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nschedule = {\"周一\":\"高数\", \"周二\":\"力学\", \"周三\":\"Python\"}\nday = \"周二\"\nprint(schedule.get(day, \"没课\"))\n\n运行结果：\n力学"
+ },
+ {
+  "ch": 13,
+  "pid": 189,
+  "type": "cloze",
+  "stem": "d={\"Mon\":\"A\"}\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "无",
+  "opts": [
+   "print(\"abc\" < \"abd\")",
+   "print(d.get(\"Sun\",\"无\"))",
+   "print(\"没出错\")",
+   "print(\"ABC\".isupper())"
+  ],
+  "ans": 1,
+  "why": "完整代码：\nd={\"Mon\":\"A\"}\nprint(d.get(\"Sun\",\"无\"))\n\n运行结果：\n无"
+ },
+ {
+  "ch": 13,
+  "pid": 191,
+  "type": "cloze",
+  "stem": "def calc(a, b, op):\n    if op == \"+\":\n        return a + b\n    elif op == \"-\":\n        return a - b\n    return None\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "5",
+  "opts": [
+   "print(\"hello WORLD\".capitalize())",
+   "print(\"A\", end=\"\")",
+   "print(calc(3, 2, \"+\"))",
+   "print(\"a\\\\nb\")"
+  ],
+  "ans": 2,
+  "why": "完整代码：\ndef calc(a, b, op):\n    if op == \"+\":\n        return a + b\n    elif op == \"-\":\n        return a - b\n    return None\nprint(calc(3, 2, \"+\"))\n\n运行结果：\n5"
+ },
+ {
+  "ch": 13,
+  "pid": 192,
+  "type": "cloze",
+  "stem": "s = \"aabbc\"\nd = {}\nfor c in s:\n    d[c] = d.get(c, 0) + 1\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "{'a': 2, 'b': 2, 'c': 1}",
+  "opts": [
+   "print(\"B\")",
+   "print(s[1:4])",
+   "print(\"有名字\")",
+   "print(d)"
+  ],
+  "ans": 3,
+  "why": "完整代码：\ns = \"aabbc\"\nd = {}\nfor c in s:\n    d[c] = d.get(c, 0) + 1\nprint(d)\n\n运行结果：\n{'a': 2, 'b': 2, 'c': 1}"
+ },
+ {
+  "ch": 13,
+  "pid": 193,
+  "type": "cloze",
+  "stem": "nums = [3, 1, 2]\nfor i in range(len(nums)):\n    for j in range(len(nums)-1-i):\n        if nums[j] > nums[j+1]:\n            nums[j], nums[j+1] = nums[j+1], nums[j]\n______",
+  "sub": "横线处应填哪一行？（目标输出见下方）",
+  "targetOut": "[1, 2, 3]",
+  "opts": [
+   "print(\"第一行\\n第二行\")",
+   "print(\"a b c\".split())",
+   "print(nums)",
+   "print(\"优秀\")"
+  ],
+  "ans": 2,
+  "why": "完整代码：\nnums = [3, 1, 2]\nfor i in range(len(nums)):\n    for j in range(len(nums)-1-i):\n        if nums[j] > nums[j+1]:\n            nums[j], nums[j+1] = nums[j+1], nums[j]\nprint(nums)\n\n运行结果：\n[1, 2, 3]"
+ }
+]

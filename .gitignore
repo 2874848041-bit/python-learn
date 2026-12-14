@@ -1,0 +1,25 @@
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+
+# 备份与临时文件
+*.bak
+*.bak_*
+*.tmp
+log.txt
+num.txt
+out.txt
+
+# 构建中间产物（脚本可重新生成）
+points_ex5.json
+
+# APK 走 Releases，不进仓库
+*.apk
+
+# 本地测试产物
+node_modules/
+test-results/

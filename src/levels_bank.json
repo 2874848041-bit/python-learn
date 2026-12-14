@@ -1,0 +1,479 @@
+{
+ "1": {
+  "ch": 1,
+  "L1": [
+   {
+    "code": "print(\"你好，Python\")\nprint(123)",
+    "out": "你好，Python\n123",
+    "name": "print 输出"
+   },
+   {
+    "code": "x = 10\nprint(x)",
+    "out": "10",
+    "name": "变量"
+   }
+  ],
+  "L2": [
+   {
+    "code": "print(\"你好\")\n______",
+    "ans": "print(3 + 5)",
+    "out": "你好\n8",
+    "name": "print 输出",
+    "tip": "print() 会把括号里的内容打印到屏幕；这里要打印一个算式的结果。"
+   },
+   {
+    "code": "name = \"小明\"\n______",
+    "ans": "print(name)",
+    "out": "小明",
+    "name": "变量赋值",
+    "tip": "变量 name 存了字符串，用 print() 把它显示出来。"
+   },
+   {
+    "code": "x = 5\n______\nprint(x)",
+    "ans": "# 这是一行注释",
+    "out": "5",
+    "name": "注释",
+    "tip": "注释以 # 开头，不会被 Python 执行，写什么都行。"
+   }
+  ],
+  "L3": []
+ },
+ "2": {
+  "ch": 2,
+  "L1": [
+   {
+    "code": "a = 5\ns = \"个\"\nprint(a, s)",
+    "out": "5 个",
+    "name": "整数与字符串"
+   },
+   {
+    "code": "print(int(\"3\") + 2)",
+    "out": "5",
+    "name": "类型转换"
+   }
+  ],
+  "L2": [
+   {
+    "code": "a = 10\nb = 3\n______",
+    "ans": "print(a + b)",
+    "out": "13",
+    "name": "整数运算",
+    "tip": "把两个整数相加后用 print 输出。"
+   },
+   {
+    "code": "s = \"Hi\"\n______",
+    "ans": "print(s + \"!\")",
+    "out": "Hi!",
+    "name": "字符串拼接",
+    "tip": "字符串用 + 号拼接，注意引号。"
+   },
+   {
+    "code": "x = \"123\"\n______",
+    "ans": "print(int(x) + 1)",
+    "out": "124",
+    "name": "类型转换",
+    "tip": "int() 把字符串转成整数，再参与加法。"
+   }
+  ],
+  "L3": []
+ },
+ "3": {
+  "ch": 3,
+  "L1": [
+   {
+    "code": "print(7 + 3)\nprint(7 * 3)\nprint(7 / 2)",
+    "out": "10\n21\n3.5",
+    "name": "四则运算"
+   },
+   {
+    "code": "print(7 // 2)\nprint(7 % 2)",
+    "out": "3\n1",
+    "name": "整除取余"
+   }
+  ],
+  "L2": [
+   {
+    "code": "a, b = 7, 2\n______",
+    "ans": "print(a / b)",
+    "out": "3.5",
+    "name": "算术运算",
+    "tip": "斜杠 / 做普通除法，结果是浮点数。"
+   },
+   {
+    "code": "a, b = 7, 2\n______",
+    "ans": "print(a // b, a % b)",
+    "out": "3 1",
+    "name": "整除取余",
+    "tip": "// 是整除，% 是取余数，用逗号一起打印。"
+   },
+   {
+    "code": "x = 5\n______",
+    "ans": "print(x > 3)",
+    "out": "True",
+    "name": "比较运算",
+    "tip": "比较运算结果是布尔值 True 或 False。"
+   }
+  ],
+  "L3": []
+ },
+ "4": {
+  "ch": 4,
+  "L1": [
+   {
+    "code": "score = 85\nif score >= 60:\n    print(\"及格\")",
+    "out": "及格",
+    "name": "条件判断"
+   }
+  ],
+  "L2": [
+   {
+    "code": "age = 18\nif age >= 18:\n    ______",
+    "ans": "print(\"成年\")",
+    "out": "成年",
+    "name": "if 判断",
+    "tip": "if 条件成立时执行缩进块；这里满足条件，打印一句话。注意答案要带 4 个空格缩进。"
+   },
+   {
+    "code": "score = 55\nif score >= 60:\n    print(\"及格\")\nelse:\n    ______",
+    "ans": "print(\"不及格\")",
+    "out": "不及格",
+    "name": "if else",
+    "tip": "else 分支在条件不成立时执行，55 分走else。答案要带 4 个空格缩进。"
+   },
+   {
+    "code": "x = 0\nif x > 0:\n    print(\"正\")\nelif x < 0:\n    print(\"负\")\nelse:\n    ______",
+    "ans": "print(\"零\")",
+    "out": "零",
+    "name": "多重条件",
+    "tip": "x 等于 0，前两个条件都不满足，走 else。答案带 4 空格缩进。"
+   }
+  ],
+  "L3": []
+ },
+ "5": {
+  "ch": 5,
+  "L1": [
+   {
+    "code": "for i in range(3):\n    print(i)",
+    "out": "0\n1\n2",
+    "name": "for 循环"
+   },
+   {
+    "code": "n = 3\nwhile n > 0:\n    print(n)\n    n = n - 1",
+    "out": "3\n2\n1",
+    "name": "while 循环"
+   }
+  ],
+  "L2": [
+   {
+    "code": "for i in range(3):\n    ______",
+    "ans": "print(i)",
+    "out": "0\n1\n2",
+    "name": "for 循环",
+    "tip": "for 循环里缩进的语句会重复执行，i 依次取 0、1、2。答案带 4 空格缩进。"
+   },
+   {
+    "code": "n = 3\nwhile n > 0:\n    print(n)\n    ______",
+    "ans": "n = n - 1",
+    "out": "3\n2\n1",
+    "name": "while 循环",
+    "tip": "while 循环里要让 n 变小，否则死循环。答案带 4 空格缩进。"
+   },
+   {
+    "code": "total = 0\nfor i in range(1, 5):\n    ______\nprint(total)",
+    "ans": "total = total + i",
+    "out": "10",
+    "name": "累加求和",
+    "tip": "循环里把 i 累加到 total，最后打印总和。答案带 4 空格缩进。"
+   }
+  ],
+  "L3": []
+ },
+ "6": {
+  "ch": 6,
+  "L1": [
+   {
+    "code": "nums = [1, 2, 3]\nprint(nums)\nprint(nums[0])",
+    "out": "[1, 2, 3]\n1",
+    "name": "列表"
+   },
+   {
+    "code": "nums = [1, 2]\nnums.append(3)\nprint(nums)",
+    "out": "[1, 2, 3]",
+    "name": "列表操作"
+   }
+  ],
+  "L2": [
+   {
+    "code": "nums = [10, 20, 30]\n______",
+    "ans": "print(nums[1])",
+    "out": "20",
+    "name": "列表索引",
+    "tip": "列表下标从 0 开始，第 2 个元素下标是 1。"
+   },
+   {
+    "code": "nums = [1, 2]\nnums.append(3)\n______",
+    "ans": "print(nums)",
+    "out": "[1, 2, 3]",
+    "name": "列表 append",
+    "tip": "append() 在列表末尾加一个元素，然后打印整个列表。"
+   },
+   {
+    "code": "nums = [1, 2, 3, 4]\n______",
+    "ans": "print(len(nums))",
+    "out": "4",
+    "name": "列表长度",
+    "tip": "len() 返回元素个数。"
+   }
+  ],
+  "L3": []
+ },
+ "7": {
+  "ch": 7,
+  "L1": [
+   {
+    "code": "d = {\"a\": 1}\nd[\"b\"] = 2\nprint(d)",
+    "out": "{'a': 1, 'b': 2}",
+    "name": "字典"
+   },
+   {
+    "code": "print({1, 2, 2, 3})",
+    "out": "{1, 2, 3}",
+    "name": "集合去重"
+   }
+  ],
+  "L2": [
+   {
+    "code": "d = {\"a\": 1, \"b\": 2}\n______",
+    "ans": "print(d[\"b\"])",
+    "out": "2",
+    "name": "字典取值",
+    "tip": "字典用键取值，键 \"b\" 对应 2。"
+   },
+   {
+    "code": "d = {\"a\": 1}\nd[\"b\"] = 2\n______",
+    "ans": "print(d)",
+    "out": "{'a': 1, 'b': 2}",
+    "name": "字典新增",
+    "tip": "给字典不存在的键赋值就是新增，然后打印字典。"
+   },
+   {
+    "code": "s = {1, 2, 2, 3}\n______",
+    "ans": "print(s)",
+    "out": "{1, 2, 3}",
+    "name": "集合去重",
+    "tip": "集合自动去重，重复的 2 只保留一个。"
+   }
+  ],
+  "L3": []
+ },
+ "8": {
+  "ch": 8,
+  "L1": [
+   {
+    "code": "s = \"hello\"\nprint(s[1:3])",
+    "out": "el",
+    "name": "切片"
+   },
+   {
+    "code": "print(\"  hi  \".strip())",
+    "out": "hi",
+    "name": "strip"
+   }
+  ],
+  "L2": [
+   {
+    "code": "s = \"hello\"\n______",
+    "ans": "print(s[1:3])",
+    "out": "el",
+    "name": "字符串切片",
+    "tip": "切片 [起点:终点]，终点不包含，取下标 1 和 2 的字符。"
+   },
+   {
+    "code": "s = \"  hi  \"\n______",
+    "ans": "print(s.strip())",
+    "out": "hi",
+    "name": "字符串方法",
+    "tip": "strip() 去掉字符串首尾空白。"
+   },
+   {
+    "code": "name = \"小明\"\n______",
+    "ans": "print(f\"你好，{name}\")",
+    "out": "你好，小明",
+    "name": "字符串格式化",
+    "tip": "f-string 用花括号把变量嵌进字符串。"
+   }
+  ],
+  "L3": []
+ },
+ "9": {
+  "ch": 9,
+  "L1": [
+   {
+    "code": "def add(a, b):\n    return a + b\nprint(add(2, 3))",
+    "out": "5",
+    "name": "函数"
+   }
+  ],
+  "L2": [
+   {
+    "code": "def greet():\n    print(\"你好\")\n______",
+    "ans": "greet()",
+    "out": "你好",
+    "name": "定义函数",
+    "tip": "定义函数后要调用它才会执行。注意调用行顶格，不要缩进。"
+   },
+   {
+    "code": "def add(a, b):\n    print(a + b)\n______",
+    "ans": "add(3, 4)",
+    "out": "7",
+    "name": "函数参数",
+    "tip": "调用函数时传入两个参数。调用行顶格。"
+   },
+   {
+    "code": "def square(x):\n    return x * x\n______",
+    "ans": "print(square(5))",
+    "out": "25",
+    "name": "返回值",
+    "tip": "return 把结果返回，用 print 包住调用才能看到结果。调用行顶格。"
+   }
+  ],
+  "L3": []
+ },
+ "10": {
+  "ch": 10,
+  "L1": [
+   {
+    "code": "try:\n    x = int(\"abc\")\nexcept ValueError:\n    print(\"转换失败\")",
+    "out": "转换失败",
+    "name": "异常捕获"
+   }
+  ],
+  "L2": [
+   {
+    "code": "try:\n    x = 1 / 0\nexcept ZeroDivisionError:\n    ______",
+    "ans": "print(\"出错了\")",
+    "out": "出错了",
+    "name": "异常捕获",
+    "tip": "除零会抛异常，被 except 捕获后执行这里的语句。答案带 4 空格缩进。"
+   },
+   {
+    "code": "try:\n    x = 10\nfinally:\n    ______",
+    "ans": "print(\"一定执行\")",
+    "out": "一定执行",
+    "name": "finally",
+    "tip": "finally 块无论是否出错都会执行。答案带 4 空格缩进。"
+   },
+   {
+    "code": "s = \"abc\"\ntry:\n    n = int(s)\nexcept ValueError:\n    ______",
+    "ans": "print(\"不是数字\")",
+    "out": "不是数字",
+    "name": "字符串转数字",
+    "tip": "int(\"abc\") 会抛 ValueError，被 except 捕获。答案带 4 空格缩进。"
+   }
+  ],
+  "L3": []
+ },
+ "11": {
+  "ch": 11,
+  "L1": [
+   {
+    "code": "class Dog:\n    def bark(self):\n        print(\"汪汪\")\nd = Dog()\nd.bark()",
+    "out": "汪汪",
+    "name": "类"
+   }
+  ],
+  "L2": [
+   {
+    "code": "class Dog:\n    def bark(self):\n        print(\"汪汪\")\nd = Dog()\n______",
+    "ans": "d.bark()",
+    "out": "汪汪",
+    "name": "定义类",
+    "tip": "创建对象后，用对象名.方法名() 调用方法。调用行顶格。"
+   },
+   {
+    "code": "class Student:\n    pass\ns = Student()\ns.name = \"小明\"\n______",
+    "ans": "print(s.name)",
+    "out": "小明",
+    "name": "实例属性",
+    "tip": "可以动态给对象加属性，再用 对象.属性 读取。顶格。"
+   },
+   {
+    "code": "class P:\n    def __init__(self, n):\n        self.name = n\np = P(\"小红\")\n______",
+    "ans": "print(p.name)",
+    "out": "小红",
+    "name": "构造方法",
+    "tip": "构造时传入的参数存进了 self.name，创建对象后读出来。顶格。"
+   }
+  ],
+  "L3": []
+ },
+ "12": {
+  "ch": 12,
+  "L1": [
+   {
+    "code": "import math\nprint(round(math.sqrt(2), 3))",
+    "out": "1.414",
+    "name": "math"
+   }
+  ],
+  "L2": [
+   {
+    "code": "import math\n______",
+    "ans": "print(math.sqrt(16))",
+    "out": "4.0",
+    "name": "math 开方",
+    "tip": "math.sqrt() 计算平方根。"
+   },
+   {
+    "code": "import random\nrandom.seed(1)\n______",
+    "ans": "print(random.randint(1, 10))",
+    "out": "3",
+    "name": "random 范围",
+    "tip": "固定种子后随机结果确定，randint 含两端。"
+   },
+   {
+    "code": "import time\nt = 0\n______",
+    "ans": "print(time.strftime(\"%H:%M\", time.localtime(t)))",
+    "out": "08:00",
+    "name": "time 格式化",
+    "tip": "用 strftime 把时间戳格式化成时间字符串。"
+   }
+  ],
+  "L3": []
+ },
+ "13": {
+  "ch": 13,
+  "L1": [
+   {
+    "code": "scores = [88, 92, 75]\nprint(sum(scores))\nprint(max(scores))",
+    "out": "255\n92",
+    "name": "综合"
+   }
+  ],
+  "L2": [
+   {
+    "code": "scores = [88, 92, 75]\n______",
+    "ans": "print(sum(scores))",
+    "out": "255",
+    "name": "列表求和",
+    "tip": "内置 sum() 直接对列表求和。"
+   },
+   {
+    "code": "scores = [88, 92, 75]\n______",
+    "ans": "print(max(scores))",
+    "out": "92",
+    "name": "找最大值",
+    "tip": "内置 max() 返回最大值。"
+   },
+   {
+    "code": "words = [\"a\", \"b\", \"a\", \"c\"]\n______",
+    "ans": "print(words.count(\"a\"))",
+    "out": "2",
+    "name": "统计个数",
+    "tip": "列表的 count() 统计某元素出现次数。"
+   }
+  ],
+  "L3": []
+ }
+}

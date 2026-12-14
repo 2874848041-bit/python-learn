@@ -1,0 +1,7652 @@
+[
+ {
+  "ch": 1,
+  "pid": 0,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"你好，Python\")\nprint(123)\nprint(3 + 5)",
+  "opts": [
+   "(1, 2) <class 'tuple'>",
+   "你好，Python\n123\n8",
+   "1,2,3",
+   "10\n30\n30"
+  ],
+  "ans": 1,
+  "why": "输出一行文字；输出数字，不用加引号；输出表达式的结果"
+ },
+ {
+  "ch": 1,
+  "pid": 0,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"你好，Python\")\nprint(123)\nprint(3 + 5)",
+  "opts": [
+   "[1, 2, 3, 4]",
+   "你好，Python\n123\n8",
+   "一中 一中",
+   "x"
+  ],
+  "ans": 1,
+  "why": "输出一行文字；输出数字，不用加引号；输出表达式的结果"
+ },
+ {
+  "ch": 1,
+  "pid": 0,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"Hello\")",
+  "opts": [
+   "12",
+   "Hello",
+   "2\n[1, 2]\n[3, 4]",
+   "除数不能为 0"
+  ],
+  "ans": 1,
+  "why": "输出一行文字；输出数字，不用加引号；输出表达式的结果"
+ },
+ {
+  "ch": 1,
+  "pid": 1,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"看我\")  # 行尾也是注释",
+  "opts": [
+   "看我",
+   "小明 18\n小红 18",
+   "True\nTrue\nFalse",
+   "奇"
+  ],
+  "ans": 0,
+  "why": "# 后面直到行尾都是注释；可以单独占一行，也可以写在代码后面"
+ },
+ {
+  "ch": 1,
+  "pid": 1,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"看我\")  # 行尾也是注释",
+  "opts": [
+   "转换失败，请输入数字",
+   "看我",
+   "('a', ':', 'b:c')",
+   "True\nTrue"
+  ],
+  "ans": 1,
+  "why": "# 后面直到行尾都是注释；可以单独占一行，也可以写在代码后面"
+ },
+ {
+  "ch": 1,
+  "pid": 1,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(1)  # 行尾注释",
+  "opts": [
+   "1\n2",
+   "3.14 5.0",
+   "1",
+   "True\nTrue\nTrue\nFalse"
+  ],
+  "ans": 2,
+  "why": "# 后面直到行尾都是注释；可以单独占一行，也可以写在代码后面"
+ },
+ {
+  "ch": 1,
+  "pid": 2,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "name = \"小明\"\nage = 18\nprint(name)\nprint(age)",
+  "opts": [
+   "{'a': 1}",
+   "cba",
+   "HI",
+   "小明\n18"
+  ],
+  "ans": 3,
+  "why": "把\"小明\"存进 name 这个盒子；存一个数字；取出 name 打印"
+ },
+ {
+  "ch": 1,
+  "pid": 2,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "name = \"小明\"\nage = 18\nprint(name)\nprint(age)",
+  "opts": [
+   "力学",
+   "小明\n18",
+   "HI",
+   "10\n4\n21\n3.5"
+  ],
+  "ans": 1,
+  "why": "把\"小明\"存进 name 这个盒子；存一个数字；取出 name 打印"
+ },
+ {
+  "ch": 1,
+  "pid": 2,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "x = 5\nprint(x)",
+  "opts": [
+   "9\n7\n512",
+   "找到位置 3",
+   "5",
+   "4\n5"
+  ],
+  "ans": 2,
+  "why": "把\"小明\"存进 name 这个盒子；存一个数字；取出 name 打印"
+ },
+ {
+  "ch": 1,
+  "pid": 3,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "my_name = \"A\"\ncount2 = 10\nprint(my_name, count2)",
+  "opts": [
+   "A 10",
+   "ok",
+   "16",
+   "(1, 2) <class 'tuple'>"
+  ],
+  "ans": 0,
+  "why": "下划线可以用；数字可以放后面"
+ },
+ {
+  "ch": 1,
+  "pid": 3,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "my_name = \"A\"\ncount2 = 10\nprint(my_name, count2)",
+  "opts": [
+   "True",
+   "A 10",
+   "x/y",
+   "abc xbc"
+  ],
+  "ans": 1,
+  "why": "下划线可以用；数字可以放后面"
+ },
+ {
+  "ch": 1,
+  "pid": 3,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "user1 = \"Tom\"\nprint(user1)",
+  "opts": [
+   "大",
+   "Tom",
+   "Hello",
+   "1.5"
+  ],
+  "ans": 1,
+  "why": "下划线可以用；数字可以放后面"
+ },
+ {
+  "ch": 1,
+  "pid": 5,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"苹果\", 3, \"元\")\nprint(\"A\", \"B\", sep=\"-\")\nprint(\"不换行\", end=\"!\")",
+  "opts": [
+   "1\n4",
+   "苹果 3 元\nA-B\n不换行!",
+   "***\n***\n***",
+   "6\n10"
+  ],
+  "ans": 1,
+  "why": "默认空格分隔；指定分隔符；指定结尾"
+ },
+ {
+  "ch": 1,
+  "pid": 5,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"苹果\", 3, \"元\")\nprint(\"A\", \"B\", sep=\"-\")\nprint(\"不换行\", end=\"!\")",
+  "opts": [
+   "苹果 3 元\nA-B\n不换行!",
+   "120",
+   "找到位置 3",
+   "2 1"
+  ],
+  "ans": 0,
+  "why": "默认空格分隔；指定分隔符；指定结尾"
+ },
+ {
+  "ch": 1,
+  "pid": 5,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(1,2,3,sep=\",\")",
+  "opts": [
+   "##\n##",
+   "{0: 0, 1: 1}",
+   "===",
+   "1,2,3"
+  ],
+  "ans": 3,
+  "why": "默认空格分隔；指定分隔符；指定结尾"
+ },
+ {
+  "ch": 1,
+  "pid": 6,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"第一行\\n第二行\")\nprint(\"A\\tB\")\nprint(\"他说\\\"你好\\\"\")",
+  "opts": [
+   "2.5",
+   "第一行\n第二行\nA\tB\n他说\"你好\"",
+   "平均值 1.000",
+   "2.0"
+  ],
+  "ans": 1,
+  "why": "\\n 换行；\\t 制表；\\\" 表示引号本身"
+ },
+ {
+  "ch": 1,
+  "pid": 6,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"第一行\\n第二行\")\nprint(\"A\\tB\")\nprint(\"他说\\\"你好\\\"\")",
+  "opts": [
+   "1\n0\nNone",
+   "第一行\n第二行\nA\tB\n他说\"你好\"",
+   "a 1\nb 2",
+   "3.141592653589793"
+  ],
+  "ans": 1,
+  "why": "\\n 换行；\\t 制表；\\\" 表示引号本身"
+ },
+ {
+  "ch": 1,
+  "pid": 6,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"a\\nb\")",
+  "opts": [
+   "1,2,3",
+   "a\nb",
+   "说明",
+   "3.141592653589793"
+  ],
+  "ans": 1,
+  "why": "\\n 换行；\\t 制表；\\\" 表示引号本身"
+ },
+ {
+  "ch": 1,
+  "pid": 7,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"abc\" + \"def\")\nprint(\"哈\" * 3)\nprint(\"a\" + str(5))",
+  "opts": [
+   "B",
+   "18 3",
+   "0\n1\n3\n4",
+   "abcdef\n哈哈哈\na5"
+  ],
+  "ans": 3,
+  "why": "拼接；重复 3 次；数字要先转成字符串"
+ },
+ {
+  "ch": 1,
+  "pid": 7,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"abc\" + \"def\")\nprint(\"哈\" * 3)\nprint(\"a\" + str(5))",
+  "opts": [
+   "0\n1",
+   "[3, 2, 1]",
+   "没出错\n一定执行",
+   "abcdef\n哈哈哈\na5"
+  ],
+  "ans": 3,
+  "why": "拼接；重复 3 次；数字要先转成字符串"
+ },
+ {
+  "ch": 1,
+  "pid": 7,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"hi\"*2)",
+  "opts": [
+   "{1, 2}",
+   "hihi",
+   "10\n30\n30",
+   "True\nFalse\n<class 'bool'>"
+  ],
+  "ans": 1,
+  "why": "拼接；重复 3 次；数字要先转成字符串"
+ },
+ {
+  "ch": 1,
+  "pid": 8,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "x = 10\ndef f():\n    x = 5\n    print(x)\nf()\nprint(x)",
+  "opts": [
+   "5\n10",
+   "banana",
+   "[2, 1]",
+   "{1, 2}"
+  ],
+  "ans": 0,
+  "why": "全局变量；局部变量"
+ },
+ {
+  "ch": 1,
+  "pid": 8,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "x = 10\ndef f():\n    x = 5\n    print(x)\nf()\nprint(x)",
+  "opts": [
+   "[1, 2, 3]",
+   "说明",
+   "你好，Python\n123\n8",
+   "5\n10"
+  ],
+  "ans": 3,
+  "why": "全局变量；局部变量"
+ },
+ {
+  "ch": 1,
+  "pid": 8,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "x=1\ndef f():\n    global x\n    x=2\nf()\nprint(x)",
+  "opts": [
+   "2",
+   "成年",
+   "未成年",
+   "***\n***\n***"
+  ],
+  "ans": 0,
+  "why": "全局变量；局部变量"
+ },
+ {
+  "ch": 1,
+  "pid": 9,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"a\\\\nb\")\nprint(\"a\\\\tb\")",
+  "opts": [
+   "[1, 2, 3]\n[1, 2, 3]",
+   "['b']",
+   "a\\nb\na\\tb",
+   "成年了"
+  ],
+  "ans": 2,
+  "why": "换行；制表符"
+ },
+ {
+  "ch": 1,
+  "pid": 9,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"a\\\\nb\")\nprint(\"a\\\\tb\")",
+  "opts": [
+   "a\\nb\na\\tb",
+   "1 2",
+   "False",
+   "10"
+  ],
+  "ans": 0,
+  "why": "换行；制表符"
+ },
+ {
+  "ch": 1,
+  "pid": 9,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"a\\\\nb\")",
+  "opts": [
+   "a\\nb",
+   "{'a': 1}",
+   "[1, 2, 3, 4]",
+   "False"
+  ],
+  "ans": 0,
+  "why": "换行；制表符"
+ },
+ {
+  "ch": 1,
+  "pid": 10,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"A\", end=\"\")\nprint(\"B\")",
+  "opts": [
+   "AB",
+   "16",
+   "4 1",
+   "大"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 1,
+  "pid": 10,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"A\", end=\"\")\nprint(\"B\")",
+  "opts": [
+   "[0, 1, 2, 3, 4]\n[2, 3, 4, 5]\n[1, 3, 5, 7, 9]",
+   "AB",
+   "{1, 2, 3}\n3",
+   "Tom"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 1,
+  "pid": 10,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(1,end=\"\")\nprint(2)",
+  "opts": [
+   "a 1\nb 2",
+   "['a', 'bb']",
+   "1 2\n2 1",
+   "12"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 1,
+  "pid": 11,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a = 1\nb = a\na = 2\nprint(a, b)",
+  "opts": [
+   "True\nFalse\n<class 'bool'>",
+   "2 1",
+   "你好，小明\n早上好，小红",
+   "B"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 1,
+  "pid": 11,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a = 1\nb = a\na = 2\nprint(a, b)",
+  "opts": [
+   "3\n2\n1",
+   "一中 一中",
+   "及格",
+   "2 1"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 1,
+  "pid": 11,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "x=3\ny=x\nx=9\nprint(y)",
+  "opts": [
+   "出错了: ValueError",
+   "我20岁\n我20岁",
+   "2\n1",
+   "3"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 2,
+  "pid": 13,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a = 10\nb = -3\nprint(a, b, type(a))",
+  "opts": [
+   "2.0",
+   "['1', '2']",
+   "banana",
+   "10 -3 <class 'int'>"
+  ],
+  "ans": 3,
+  "why": "正整数；负整数"
+ },
+ {
+  "ch": 2,
+  "pid": 13,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a = 10\nb = -3\nprint(a, b, type(a))",
+  "opts": [
+   "10 -3 <class 'int'>",
+   "False\nFalse False",
+   "转换失败，请输入数字",
+   "90\n{'小明': {'语文': 90, '数学': 85, '英语': 88}}"
+  ],
+  "ans": 0,
+  "why": "正整数；负整数"
+ },
+ {
+  "ch": 2,
+  "pid": 13,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "x = -5\nprint(type(x))",
+  "opts": [
+   "{'a': 1}",
+   "<class 'int'>",
+   "0 a",
+   "False\nTrue"
+  ],
+  "ans": 1,
+  "why": "正整数；负整数"
+ },
+ {
+  "ch": 2,
+  "pid": 14,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "pi = 3.14\nprice = 9.9\nprint(pi + price, type(pi))",
+  "opts": [
+   "13.040000000000001 <class 'float'>",
+   "4\n5",
+   "1\n2",
+   "{0: 0, 1: 1, 2: 4, 3: 9}"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 2,
+  "pid": 14,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "pi = 3.14\nprice = 9.9\nprint(pi + price, type(pi))",
+  "opts": [
+   "{'a': 9, 'b': 2}\n{'a': 9}",
+   "[2, 1]",
+   "13.040000000000001 <class 'float'>",
+   "[1, 99, 3]"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 2,
+  "pid": 14,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(1.5+2.5)",
+  "opts": [
+   "[1, 2, 3]\n[3, 1, 2]",
+   "--------------------\n★★★★★",
+   "*\n**\n***",
+   "4.0"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 2,
+  "pid": 15,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s1 = 'hello'\ns2 = \"世界\"\nprint(s1, s2, type(s1))",
+  "opts": [
+   "4\n3.14",
+   "['a', 'bb']",
+   "hello 世界 <class 'str'>",
+   "h\nell\no"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 2,
+  "pid": 15,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s1 = 'hello'\ns2 = \"世界\"\nprint(s1, s2, type(s1))",
+  "opts": [
+   "0",
+   "x",
+   "hello 世界 <class 'str'>",
+   "平均值 1.000"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 2,
+  "pid": 15,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s=\"abc\"\nprint(len(s))",
+  "opts": [
+   "[1, 3, 4]\n[1]",
+   "{0: 0, 1: 1, 2: 4, 3: 9}",
+   "3",
+   "['a', 'b']\n[1, 2]"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 2,
+  "pid": 16,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(3 > 2)\nprint(3 == 2)\nprint(type(True))",
+  "opts": [
+   "abcdef\n哈哈哈\na5",
+   "可以构成三角形",
+   "cba",
+   "True\nFalse\n<class 'bool'>"
+  ],
+  "ans": 3,
+  "why": "比较的结果是布尔值"
+ },
+ {
+  "ch": 2,
+  "pid": 16,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(3 > 2)\nprint(3 == 2)\nprint(type(True))",
+  "opts": [
+   "力学",
+   "***",
+   "无",
+   "True\nFalse\n<class 'bool'>"
+  ],
+  "ans": 3,
+  "why": "比较的结果是布尔值"
+ },
+ {
+  "ch": 2,
+  "pid": 16,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(5<3)",
+  "opts": [
+   "H\ni",
+   "False",
+   "{'x': 1}",
+   "2\n[1, 2]\n[3, 4]"
+  ],
+  "ans": 1,
+  "why": "比较的结果是布尔值"
+ },
+ {
+  "ch": 2,
+  "pid": 17,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(type(10))\nprint(type(3.5))\nprint(type(\"abc\"))\nprint(type(True))",
+  "opts": [
+   "[1, 2, 3]",
+   "<class 'int'>\n<class 'float'>\n<class 'str'>\n<class 'bool'>",
+   "无",
+   "2 偶数\n3 奇数"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 2,
+  "pid": 17,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(type(10))\nprint(type(3.5))\nprint(type(\"abc\"))\nprint(type(True))",
+  "opts": [
+   "叫",
+   "5\n3",
+   "<class 'int'>\n<class 'float'>\n<class 'str'>\n<class 'bool'>",
+   "('a', '-', 'b')"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 2,
+  "pid": 17,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(type(\"x\"))",
+  "opts": [
+   "<class 'str'>",
+   "13.040000000000001 <class 'float'>",
+   "及格",
+   "0\n1\n2"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 2,
+  "pid": 18,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a = int(\"18\")\nb = int(3.9)\nprint(a, b)",
+  "opts": [
+   "[9, 2]",
+   "Hello",
+   "我20岁\n我20岁",
+   "18 3"
+  ],
+  "ans": 3,
+  "why": "字符串转整数；浮点数转整数，截断不是四舍五入"
+ },
+ {
+  "ch": 2,
+  "pid": 18,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a = int(\"18\")\nb = int(3.9)\nprint(a, b)",
+  "opts": [
+   "[1, 2, 3]",
+   "[1, 2]",
+   "18 3",
+   "5\nhi---"
+  ],
+  "ans": 2,
+  "why": "字符串转整数；浮点数转整数，截断不是四舍五入"
+ },
+ {
+  "ch": 2,
+  "pid": 18,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(int(\"7\")+1)",
+  "opts": [
+   "0.30000000000000004\n0.3",
+   "0 苹果\n1 香蕉",
+   "1\n4",
+   "8"
+  ],
+  "ans": 3,
+  "why": "字符串转整数；浮点数转整数，截断不是四舍五入"
+ },
+ {
+  "ch": 2,
+  "pid": 19,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a = float(\"3.14\")\nb = float(5)\nprint(a, b)",
+  "opts": [
+   "3.14 5.0",
+   "False\nTrue",
+   "0.30000000000000004\n0.3",
+   "123个\n<class 'str'>"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 2,
+  "pid": 19,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a = float(\"3.14\")\nb = float(5)\nprint(a, b)",
+  "opts": [
+   "3.14 5.0",
+   "成年",
+   "a\nb",
+   "1,2,3"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 2,
+  "pid": 19,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(float(\"2.5\"))",
+  "opts": [
+   "***\n***\n***",
+   "2.5",
+   "偶",
+   "无"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 2,
+  "pid": 20,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a = str(123)\nprint(a + \"个\")\nprint(type(a))",
+  "opts": [
+   "1",
+   "123个\n<class 'str'>",
+   "18 3",
+   "1\nNone 2"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 2,
+  "pid": 20,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a = str(123)\nprint(a + \"个\")\nprint(type(a))",
+  "opts": [
+   "<class 'str'>",
+   "偶",
+   "有名字\n是小明",
+   "123个\n<class 'str'>"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 2,
+  "pid": 20,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"n=\"+str(9))",
+  "opts": [
+   "小明",
+   "True False",
+   "n=9",
+   "['a', 'aa', 'aaa']"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 2,
+  "pid": 21,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = \"abc\"\ns2 = s.replace(\"a\", \"x\")\nprint(s, s2)",
+  "opts": [
+   "abc xbc",
+   "[3, 2, 1]\n[1, 2, 3]",
+   "{2, 3}\n{1, 2, 3, 4}\n{1}",
+   "hi!"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 2,
+  "pid": 21,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = \"abc\"\ns2 = s.replace(\"a\", \"x\")\nprint(s, s2)",
+  "opts": [
+   "abc xbc",
+   "及格 3 人",
+   "{'apple': 2, 'banana': 1}",
+   "0"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 2,
+  "pid": 21,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s=\"hi\"\nprint(s.upper())",
+  "opts": [
+   "x",
+   "3\n1\n0",
+   "cba",
+   "HI"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 2,
+  "pid": 22,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(False and 1/0)\nprint(True or 1/0)",
+  "opts": [
+   "a-b-c",
+   "False\nTrue",
+   "hello Python\nhello world",
+   "['a', 'b', 'c']\n['a', 'b', 'c']"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 2,
+  "pid": 22,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(False and 1/0)\nprint(True or 1/0)",
+  "opts": [
+   "[1, 2, 3, 4]",
+   "2",
+   "[1, 2, 3]\n[3, 2, 1]",
+   "False\nTrue"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 2,
+  "pid": 22,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(0 and 5)",
+  "opts": [
+   "15",
+   "你好，小明\n早上好，小红",
+   "0",
+   "1"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 2,
+  "pid": 23,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(None == False)\nprint(bool(None), bool(False))",
+  "opts": [
+   "{'count': 1}",
+   "[1, 2, 3]\n[3, 1, 2]",
+   "[1, 2]\n[0, 1]\n[3, 4]",
+   "False\nFalse False"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 2,
+  "pid": 23,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(None == False)\nprint(bool(None), bool(False))",
+  "opts": [
+   "[2, 3]",
+   "hello Python\nhello world",
+   "False\nFalse False",
+   "1"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 2,
+  "pid": 23,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(None is False)",
+  "opts": [
+   "苹果\n香蕉",
+   "3\n2\n1",
+   "True",
+   "False"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 2,
+  "pid": 24,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "age = 20\nprint(\"我\" + str(age) + \"岁\")\nprint(f\"我{age}岁\")",
+  "opts": [
+   "(1, 2) <class 'tuple'>",
+   "我20岁\n我20岁",
+   "可以构成三角形",
+   "偶"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 2,
+  "pid": 24,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "age = 20\nprint(\"我\" + str(age) + \"岁\")\nprint(f\"我{age}岁\")",
+  "opts": [
+   "我20岁\n我20岁",
+   "['a', 'bb']",
+   "除数不能为0",
+   "1"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 2,
+  "pid": 24,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"n\"+str(1))",
+  "opts": [
+   "n1",
+   "你好，小明\n早上好，小红",
+   "[2, 1]",
+   "出错了: ValueError"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 3,
+  "pid": 25,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(7 + 3)\nprint(7 - 3)\nprint(7 * 3)\nprint(7 / 2)",
+  "opts": [
+   "[0, 1]",
+   "6\n10",
+   "A 10",
+   "10\n4\n21\n3.5"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 3,
+  "pid": 25,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(7 + 3)\nprint(7 - 3)\nprint(7 * 3)\nprint(7 / 2)",
+  "opts": [
+   "小明 18\n小红 18",
+   "10\n4\n21\n3.5",
+   "HELLO\nhello\nHello",
+   "[2, 1]"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 3,
+  "pid": 25,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(10/4)",
+  "opts": [
+   "3 [1, 2]\n[2]",
+   "说明",
+   "a\\nb",
+   "2.5"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 3,
+  "pid": 26,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(7 // 2)\nprint(7 % 2)\nprint(8 % 2)",
+  "opts": [
+   "第一行\n第二行\nA\tB\n他说\"你好\"",
+   "True\nFalse\nTrue",
+   "3\n1\n0",
+   "10\n[3, 2, 1]"
+  ],
+  "ans": 2,
+  "why": "整除；取余；余数为 0 说明是偶数"
+ },
+ {
+  "ch": 3,
+  "pid": 26,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(7 // 2)\nprint(7 % 2)\nprint(8 % 2)",
+  "opts": [
+   "看我",
+   "除数不能为0",
+   "3\n1\n0",
+   "16"
+  ],
+  "ans": 2,
+  "why": "整除；取余；余数为 0 说明是偶数"
+ },
+ {
+  "ch": 3,
+  "pid": 26,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(9//2, 9%2)",
+  "opts": [
+   "*\n**\n***",
+   "a+a",
+   "4 1",
+   "hello\n  hello"
+  ],
+  "ans": 2,
+  "why": "整除；取余；余数为 0 说明是偶数"
+ },
+ {
+  "ch": 3,
+  "pid": 27,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(2 ** 3)\nprint(2 + 3 * 4)\nprint((2 + 3) * 4)",
+  "opts": [
+   "b",
+   "8\n14\n20",
+   "a\nb\nc",
+   "{'apple': 2, 'banana': 1}"
+  ],
+  "ans": 1,
+  "why": "2 的 3 次方；先乘后加；括号优先"
+ },
+ {
+  "ch": 3,
+  "pid": 27,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(2 ** 3)\nprint(2 + 3 * 4)\nprint((2 + 3) * 4)",
+  "opts": [
+   "8\n14\n20",
+   "转换失败，请输入数字",
+   "{'a': 9, 'b': 2}\n{'a': 9}",
+   "120"
+  ],
+  "ans": 0,
+  "why": "2 的 3 次方；先乘后加；括号优先"
+ },
+ {
+  "ch": 3,
+  "pid": 27,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(3**2)",
+  "opts": [
+   "8\n14\n20",
+   "[1, 2]",
+   "9",
+   "('a', ':', 'b:c')"
+  ],
+  "ans": 2,
+  "why": "2 的 3 次方；先乘后加；括号优先"
+ },
+ {
+  "ch": 3,
+  "pid": 28,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(3 > 2)\nprint(3 <= 3)\nprint(3 == 3)\nprint(3 != 3)",
+  "opts": [
+   "True\nTrue\nTrue\nFalse",
+   "3\n1\n0",
+   "Hello world\nHello World",
+   "True"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 3,
+  "pid": 28,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(3 > 2)\nprint(3 <= 3)\nprint(3 == 3)\nprint(3 != 3)",
+  "opts": [
+   "<class 'str'>",
+   "True\nTrue\nTrue\nFalse",
+   "我20岁\n我20岁",
+   "{'优秀': 2, '及格': 1, '不及格': 2}"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 3,
+  "pid": 28,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(2>=2)",
+  "opts": [
+   "(1,2)",
+   "[2]",
+   "banana",
+   "True"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 3,
+  "pid": 29,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(3 > 2 and 5 > 4)\nprint(3 > 2 and 5 < 4)",
+  "opts": [
+   "a\nb\nc",
+   "{1, 2, 3}\n3",
+   "True\nFalse",
+   "及格"
+  ],
+  "ans": 2,
+  "why": "都成立；有一个不成立"
+ },
+ {
+  "ch": 3,
+  "pid": 29,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(3 > 2 and 5 > 4)\nprint(3 > 2 and 5 < 4)",
+  "opts": [
+   "8 2",
+   "True\nFalse",
+   "HELLO\nhello\nHello",
+   "第一行\n第二行\nA\tB\n他说\"你好\""
+  ],
+  "ans": 1,
+  "why": "都成立；有一个不成立"
+ },
+ {
+  "ch": 3,
+  "pid": 29,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(1<2 and 2<3)",
+  "opts": [
+   "10\n30\n30",
+   "b",
+   "True",
+   "1"
+  ],
+  "ans": 2,
+  "why": "都成立；有一个不成立"
+ },
+ {
+  "ch": 3,
+  "pid": 30,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(3 > 5 or 2 < 4)\nprint(3 > 5 or 2 > 4)",
+  "opts": [
+   "<class 'str'>",
+   "平均值 1.000",
+   "True\nFalse",
+   "[1, 99, 3]"
+  ],
+  "ans": 2,
+  "why": "有一个成立即可；都不成立"
+ },
+ {
+  "ch": 3,
+  "pid": 30,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(3 > 5 or 2 < 4)\nprint(3 > 5 or 2 > 4)",
+  "opts": [
+   "Abc",
+   "平均分77.8，及格3人",
+   "True\nFalse",
+   "成年"
+  ],
+  "ans": 2,
+  "why": "有一个成立即可；都不成立"
+ },
+ {
+  "ch": 3,
+  "pid": 30,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(1>2 or 3>2)",
+  "opts": [
+   "True",
+   "('a', ':', 'b:c')",
+   "***",
+   "('a', '-', 'b')"
+  ],
+  "ans": 0,
+  "why": "有一个成立即可；都不成立"
+ },
+ {
+  "ch": 3,
+  "pid": 31,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(not True)\nprint(not (3 > 5))",
+  "opts": [
+   "x=5",
+   "你好，Python\n123\n8",
+   "False\nTrue",
+   "待办： ['买菜', '写代码']\n完成： 买菜\n剩余： ['写代码']"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 3,
+  "pid": 31,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(not True)\nprint(not (3 > 5))",
+  "opts": [
+   "False\nTrue",
+   "成年",
+   "hi!",
+   "True\nFalse\nTrue"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 3,
+  "pid": 31,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(not False)",
+  "opts": [
+   "True",
+   "['a', 'bb']",
+   "正奇数",
+   "你好，小明\n早上好，小红"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 3,
+  "pid": 32,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "n = 5\nn += 3\nn *= 2\nprint(n)",
+  "opts": [
+   "有名字\n是小明",
+   "16",
+   "3 [1, 2]\n[2]",
+   "你好，小明\n早上好，小红"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 3,
+  "pid": 32,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "n = 5\nn += 3\nn *= 2\nprint(n)",
+  "opts": [
+   "n=9",
+   "Abc",
+   "有名字\n是小明",
+   "16"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 3,
+  "pid": 32,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "x=1\nx+=2\nprint(x)",
+  "opts": [
+   "0\n2",
+   "A 10",
+   "3",
+   "True\nTrue\nFalse"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 3,
+  "pid": 33,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"a\" < \"b\")\nprint(\"abc\" < \"abd\")",
+  "opts": [
+   "未成年",
+   "1\n2",
+   "2 1",
+   "True\nTrue"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 3,
+  "pid": 33,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"a\" < \"b\")\nprint(\"abc\" < \"abd\")",
+  "opts": [
+   "True\nTrue",
+   "13.040000000000001 <class 'float'>",
+   "H\ni",
+   "[1, 2]"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 3,
+  "pid": 33,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"a\"<\"b\")",
+  "opts": [
+   "未成年",
+   "16",
+   "True",
+   "a\\nb"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 3,
+  "pid": 34,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "for n in [2, 3]:\n    if n % 2 == 0:\n        print(n, \"偶数\")\n    else:\n        print(n, \"奇数\")",
+  "opts": [
+   "2 偶数\n3 奇数",
+   "2 1",
+   "奇",
+   "2"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 3,
+  "pid": 34,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "for n in [2, 3]:\n    if n % 2 == 0:\n        print(n, \"偶数\")\n    else:\n        print(n, \"奇数\")",
+  "opts": [
+   "a\\nb\na\\tb",
+   "{'a': 9, 'b': 2}\n{'a': 9}",
+   "2 偶数\n3 奇数",
+   "5\n3"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 3,
+  "pid": 34,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(4%2==0)",
+  "opts": [
+   "True",
+   "[1]",
+   "False\nFalse False",
+   "['z', 'a']"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 3,
+  "pid": 35,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(0.1 + 0.2)\nprint(round(0.1 + 0.2, 2))",
+  "opts": [
+   "0.30000000000000004\n0.3",
+   "True\nTrue\nTrue\nFalse",
+   "A 10",
+   "123个\n<class 'str'>"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 3,
+  "pid": 35,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(0.1 + 0.2)\nprint(round(0.1 + 0.2, 2))",
+  "opts": [
+   "有名字\n是小明",
+   "*\n**\n***",
+   "0.30000000000000004\n0.3",
+   "a-b-c"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 3,
+  "pid": 35,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(0.1+0.2==0.3)",
+  "opts": [
+   "1.5",
+   "True",
+   "False",
+   "4\n5"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 3,
+  "pid": 36,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print((1 + 2) * 3)\nprint(1 + 2 * 3)\nprint(2 ** 3 ** 2)",
+  "opts": [
+   "9\n7\n512",
+   "bc",
+   "{2}",
+   "a-b-c"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 3,
+  "pid": 36,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print((1 + 2) * 3)\nprint(1 + 2 * 3)\nprint(2 ** 3 ** 2)",
+  "opts": [
+   "[2]",
+   "9\n7\n512",
+   "10 -3 <class 'int'>",
+   "8"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 3,
+  "pid": 36,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(2+3*2)",
+  "opts": [
+   "最高分 92\n最低分 76",
+   "8",
+   "[1, 2]",
+   "说明"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 3,
+  "pid": 37,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "x = 5\nprint(1 < x < 10)\nprint(1 < x < 3)",
+  "opts": [
+   "True\nFalse",
+   "a\nb\nc",
+   "n1",
+   "说明"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 3,
+  "pid": 37,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "x = 5\nprint(1 < x < 10)\nprint(1 < x < 3)",
+  "opts": [
+   "[1, 2]",
+   "True\nFalse",
+   "0 苹果\n1 香蕉",
+   "[2, 1]"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 3,
+  "pid": 37,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(2<3<4)",
+  "opts": [
+   "hihi",
+   "3.141592653589793",
+   "汪汪",
+   "True"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 4,
+  "pid": 38,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "age = 18\nif age >= 18:\n    print(\"成年了\")",
+  "opts": [
+   "成年了",
+   "4 1",
+   "可以构成三角形",
+   "看我"
+  ],
+  "ans": 0,
+  "why": "条件后面要有冒号；缩进的代码属于 if"
+ },
+ {
+  "ch": 4,
+  "pid": 38,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "age = 18\nif age >= 18:\n    print(\"成年了\")",
+  "opts": [
+   "成年了",
+   "8",
+   "{'count': 1}",
+   "{'a': 9, 'b': 2}\n{'a': 9}"
+  ],
+  "ans": 0,
+  "why": "条件后面要有冒号；缩进的代码属于 if"
+ },
+ {
+  "ch": 4,
+  "pid": 38,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "x=5\nif x>3:\n    print(\"大\")",
+  "opts": [
+   "13.040000000000001 <class 'float'>",
+   "可以构成三角形",
+   "大",
+   "找到位置 3"
+  ],
+  "ans": 2,
+  "why": "条件后面要有冒号；缩进的代码属于 if"
+ },
+ {
+  "ch": 4,
+  "pid": 39,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "age = 15\nif age >= 18:\n    print(\"成年\")\nelse:\n    print(\"未成年\")",
+  "opts": [
+   "123个\n<class 'str'>",
+   "[0, 1, 2]",
+   "15",
+   "未成年"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 4,
+  "pid": 39,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "age = 15\nif age >= 18:\n    print(\"成年\")\nelse:\n    print(\"未成年\")",
+  "opts": [
+   "未成年",
+   "0\n1\n3\n4",
+   "及格",
+   "找到位置 3"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 4,
+  "pid": 39,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "x=1\nif x>3:\n    print(\"大\")\nelse:\n    print(\"小\")",
+  "opts": [
+   "小",
+   "<class 'str'>",
+   "['z', 'a']",
+   "[1, 2, 3]\n[1, 2, 3]"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 4,
+  "pid": 40,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "score = 85\nif score >= 90:\n    print(\"优秀\")\nelif score >= 60:\n    print(\"及格\")\nelse:\n    print(\"不及格\")",
+  "opts": [
+   "及格",
+   "{1, 2, 3}",
+   "hi",
+   "及格 3 人"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 4,
+  "pid": 40,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "score = 85\nif score >= 90:\n    print(\"优秀\")\nelif score >= 60:\n    print(\"及格\")\nelse:\n    print(\"不及格\")",
+  "opts": [
+   "5\n10",
+   "{'name': '小明', 'age': 18}",
+   "及格",
+   "10"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 4,
+  "pid": 40,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "x=70\nif x>=90:\n    print(\"A\")\nelif x>=60:\n    print(\"B\")\nelse:\n    print(\"C\")",
+  "opts": [
+   "B",
+   "{0: 0, 1: 1}",
+   "[1, 2, 3]\n[3, 1, 2]",
+   "banana"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 4,
+  "pid": 41,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "x = 5\nif x > 0:\n    if x % 2 == 0:\n        print(\"正偶数\")\n    else:\n        print(\"正奇数\")",
+  "opts": [
+   "1x1=1\n1x2=2\t2x2=4",
+   "正奇数",
+   "成年了",
+   "n1"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 4,
+  "pid": 41,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "x = 5\nif x > 0:\n    if x % 2 == 0:\n        print(\"正偶数\")\n    else:\n        print(\"正奇数\")",
+  "opts": [
+   "{1, 2}",
+   "及格区间",
+   "正奇数",
+   "5\n3"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 4,
+  "pid": 41,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "x=4\nif x>0:\n    if x%2==0:\n        print(\"偶\")",
+  "opts": [
+   "{1, 3}",
+   "{1, 4}",
+   "偶",
+   "说明"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 4,
+  "pid": 42,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = \"hello\"\nprint(\"h\" in s)\nprint(\"z\" in s)\nprint(\"z\" not in s)",
+  "opts": [
+   "你好\n你好",
+   "True\nFalse\nTrue",
+   "Hello",
+   "hi"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 4,
+  "pid": 42,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = \"hello\"\nprint(\"h\" in s)\nprint(\"z\" in s)\nprint(\"z\" not in s)",
+  "opts": [
+   "小明 18\n小红 18",
+   "看我",
+   "ok",
+   "True\nFalse\nTrue"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 4,
+  "pid": 42,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(2 in [1,2,3])",
+  "opts": [
+   "汪汪",
+   "5\n3",
+   "True",
+   "Hello"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 4,
+  "pid": 43,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "age = 20\nmsg = \"成年\" if age >= 18 else \"未成年\"\nprint(msg)",
+  "opts": [
+   "hello\n  hello",
+   "True\nFalse\n<class 'bool'>",
+   "成年",
+   "[1, 2]\n[0, 1]\n[3, 4]"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 4,
+  "pid": 43,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "age = 20\nmsg = \"成年\" if age >= 18 else \"未成年\"\nprint(msg)",
+  "opts": [
+   "成年",
+   "False\nFalse False",
+   "看我",
+   "A 10"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 4,
+  "pid": 43,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "x=3\nprint(\"奇\" if x%2 else \"偶\")",
+  "opts": [
+   "奇",
+   "0 a",
+   "0\n1",
+   "2\n1"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 4,
+  "pid": 44,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 2, 3]\nprint(2 in nums)\nprint(9 in nums)",
+  "opts": [
+   "10\n4\n21\n3.5",
+   "7",
+   "未成年",
+   "True\nFalse"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 4,
+  "pid": 44,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 2, 3]\nprint(2 in nums)\nprint(9 in nums)",
+  "opts": [
+   "abc xbc",
+   "7",
+   "True\nFalse",
+   "0\n1\n2\n循环自然结束"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 4,
+  "pid": 44,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(3 in [1,2,3])",
+  "opts": [
+   "力学",
+   "A 10",
+   "True",
+   "[]"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 4,
+  "pid": 45,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "name = \"小明\"\nif name:\n    print(\"有名字\")\n    if name == \"小明\":\n        print(\"是小明\")",
+  "opts": [
+   "小明今年18岁\n8=8",
+   "[3, 2, 1]",
+   "有名字\n是小明",
+   "4\n5"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 4,
+  "pid": 45,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "name = \"小明\"\nif name:\n    print(\"有名字\")\n    if name == \"小明\":\n        print(\"是小明\")",
+  "opts": [
+   "异常值 99",
+   "[1, 3, 4]\n[1]",
+   "有名字\n是小明",
+   "Hello world\nHello World"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 4,
+  "pid": 45,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "if \"\":\n    print(\"a\")\nelse:\n    print(\"b\")",
+  "opts": [
+   "b",
+   "我20岁\n我20岁",
+   "正奇数",
+   "5\n3"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 4,
+  "pid": 46,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "score = 75\nif 60 <= score < 100:\n    print(\"及格区间\")\n    if score > 90 or score < 60:\n        print(\"优秀或不及格\")",
+  "opts": [
+   "及格区间",
+   "12",
+   "{'a': 2, 'b': 2, 'c': 1}",
+   "平均值 1.000"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 4,
+  "pid": 46,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "score = 75\nif 60 <= score < 100:\n    print(\"及格区间\")\n    if score > 90 or score < 60:\n        print(\"优秀或不及格\")",
+  "opts": [
+   "及格区间",
+   "看我",
+   "{'count': 1}",
+   "小明 18\n小红 18"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 4,
+  "pid": 46,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "x=5\nif x>0 and x<10:\n    print(\"ok\")",
+  "opts": [
+   "a\\nb",
+   "##\n##",
+   "ok",
+   "2"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 4,
+  "pid": 47,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a, b, c = 3, 4, 5\nif a+b>c and a+c>b and b+c>a:\n    print(\"可以构成三角形\")\nelse:\n    print(\"不行\")",
+  "opts": [
+   "可以构成三角形",
+   "True\nTrue\nTrue\nFalse",
+   "无",
+   "1\n0\nNone"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 4,
+  "pid": 47,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a, b, c = 3, 4, 5\nif a+b>c and a+c>b and b+c>a:\n    print(\"可以构成三角形\")\nelse:\n    print(\"不行\")",
+  "opts": [
+   "a-b-c",
+   "可以构成三角形",
+   "除数不能为 0",
+   "ok"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 48,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "for i in range(3):\n    print(i)",
+  "opts": [
+   "0\n1\n2",
+   "##\n##",
+   "0 a",
+   "小明\n18"
+  ],
+  "ans": 0,
+  "why": "i 依次取 0,1,2"
+ },
+ {
+  "ch": 5,
+  "pid": 48,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "for i in range(3):\n    print(i)",
+  "opts": [
+   "1\nNone 2",
+   "你好，Python\n123\n8",
+   "0\n1\n2",
+   "1\n0\nNone"
+  ],
+  "ans": 2,
+  "why": "i 依次取 0,1,2"
+ },
+ {
+  "ch": 5,
+  "pid": 48,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "for i in range(2):\n    print(i)",
+  "opts": [
+   "{1, 3}",
+   "*\n**\n***",
+   "{1, 4}",
+   "0\n1"
+  ],
+  "ans": 3,
+  "why": "i 依次取 0,1,2"
+ },
+ {
+  "ch": 5,
+  "pid": 49,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(list(range(5)))\nprint(list(range(2,6)))\nprint(list(range(1,10,2)))",
+  "opts": [
+   "异常值 99",
+   "False\nTrue",
+   "[0, 1, 2, 3, 4]\n[2, 3, 4, 5]\n[1, 3, 5, 7, 9]",
+   "4\n3.14"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 49,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(list(range(5)))\nprint(list(range(2,6)))\nprint(list(range(1,10,2)))",
+  "opts": [
+   "3\n1\n0",
+   "h\nell\no",
+   "[0, 1, 2, 3, 4]\n[2, 3, 4, 5]\n[1, 3, 5, 7, 9]",
+   "叫"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 49,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(list(range(3)))",
+  "opts": [
+   "0\n1",
+   "[0, 1, 2]",
+   "1x1=1\n1x2=2\t2x2=4",
+   "{0: 0, 1: 1, 2: 4, 3: 9}"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 50,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "for ch in \"abc\":\n    print(ch)",
+  "opts": [
+   "hello\n  hello",
+   "hello 世界 <class 'str'>",
+   "{0: 0, 1: 1, 2: 4, 3: 9}",
+   "a\nb\nc"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 50,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "for ch in \"abc\":\n    print(ch)",
+  "opts": [
+   "a\nb\nc",
+   "{'a': 9, 'b': 2}\n{'a': 9}",
+   "a\\nb\na\\tb",
+   "[1, 2]"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 50,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "for c in \"Hi\":\n    print(c)",
+  "opts": [
+   "正奇数",
+   "Tom",
+   "[1, 2, 3]\n[3, 2, 1]",
+   "H\ni"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 51,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "n = 3\nwhile n > 0:\n    print(n)\n    n = n - 1",
+  "opts": [
+   "{0: 0, 1: 1}",
+   "除数不能为 0",
+   "3\n2\n1",
+   "hi!"
+  ],
+  "ans": 2,
+  "why": "条件成立就继续；记得改变条件，否则死循环"
+ },
+ {
+  "ch": 5,
+  "pid": 51,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "n = 3\nwhile n > 0:\n    print(n)\n    n = n - 1",
+  "opts": [
+   "偶",
+   "AB",
+   "3\n2\n1",
+   "3"
+  ],
+  "ans": 2,
+  "why": "条件成立就继续；记得改变条件，否则死循环"
+ },
+ {
+  "ch": 5,
+  "pid": 51,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "n=2\nwhile n:\n    print(n)\n    n-=1",
+  "opts": [
+   "2\n[1, 2]\n[3, 4]",
+   "2\n1",
+   "4\n3.14",
+   "看我"
+  ],
+  "ans": 1,
+  "why": "条件成立就继续；记得改变条件，否则死循环"
+ },
+ {
+  "ch": 5,
+  "pid": 52,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "for i in range(10):\n    if i == 3:\n        break\n    print(i)",
+  "opts": [
+   "除数不能为0",
+   "0\n1\n2",
+   "90\n{'小明': {'语文': 90, '数学': 85, '英语': 88}}",
+   "[]"
+  ],
+  "ans": 1,
+  "why": "到 3 就跳出"
+ },
+ {
+  "ch": 5,
+  "pid": 52,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "for i in range(10):\n    if i == 3:\n        break\n    print(i)",
+  "opts": [
+   "3.141592653589793",
+   "0\n1\n2",
+   "及格区间",
+   "未成年"
+  ],
+  "ans": 1,
+  "why": "到 3 就跳出"
+ },
+ {
+  "ch": 5,
+  "pid": 52,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "for i in range(5):\n    if i==2: break\n    print(i)",
+  "opts": [
+   "90\n{'小明': {'语文': 90, '数学': 85, '英语': 88}}",
+   "[1, 2]\n[0, 1]\n[3, 4]",
+   "0\n1",
+   "5"
+  ],
+  "ans": 2,
+  "why": "到 3 就跳出"
+ },
+ {
+  "ch": 5,
+  "pid": 53,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "for i in range(5):\n    if i == 2:\n        continue\n    print(i)",
+  "opts": [
+   "5",
+   "{1, 3}",
+   "a\\nb",
+   "0\n1\n3\n4"
+  ],
+  "ans": 3,
+  "why": "跳过 2"
+ },
+ {
+  "ch": 5,
+  "pid": 53,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "for i in range(5):\n    if i == 2:\n        continue\n    print(i)",
+  "opts": [
+   "AB",
+   "[1, 2]\n[0, 1]\n[3, 4]",
+   "9\n7\n512",
+   "0\n1\n3\n4"
+  ],
+  "ans": 3,
+  "why": "跳过 2"
+ },
+ {
+  "ch": 5,
+  "pid": 53,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "for i in range(3):\n    if i==1: continue\n    print(i)",
+  "opts": [
+   "8 2",
+   "0\n2",
+   "未成年",
+   "90\n{'小明': {'语文': 90, '数学': 85, '英语': 88}}"
+  ],
+  "ans": 1,
+  "why": "跳过 2"
+ },
+ {
+  "ch": 5,
+  "pid": 54,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "total = 0\nfor i in range(1, 5):\n    total = total + i\nprint(total)",
+  "opts": [
+   "{1, 2}",
+   "a\\nb\na\\tb",
+   "10",
+   "H\ni"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 54,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "total = 0\nfor i in range(1, 5):\n    total = total + i\nprint(total)",
+  "opts": [
+   "9\n7\n512",
+   "10",
+   "['b']",
+   "尝试\n清理"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 54,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s=0\nfor i in range(1,4):\n    s+=i\nprint(s)",
+  "opts": [
+   "6",
+   "异常值 99",
+   "{'a': 2, 'b': 2, 'c': 1}",
+   "True False"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 55,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "for i in range(3):\n    for j in range(3):\n        print(\"*\", end=\"\")\n    print()",
+  "opts": [
+   "6",
+   "3\n2\n1",
+   "及格",
+   "***\n***\n***"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 55,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "for i in range(3):\n    for j in range(3):\n        print(\"*\", end=\"\")\n    print()",
+  "opts": [
+   "***\n***\n***",
+   "16",
+   "0\n1",
+   "a\nb\nc"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 55,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "for i in range(2):\n    for j in range(2):\n        print(\"#\",end=\"\")\n    print()",
+  "opts": [
+   "False\nTrue",
+   "##\n##",
+   "90\n{'小明': {'语文': 90, '数学': 85, '英语': 88}}",
+   "0\n1"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 56,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"{}岁\".format(18))\nprint(\"{}-{}\".format(\"a\", \"b\"))",
+  "opts": [
+   "18岁\na-b",
+   "[0, 1, 4, 9, 16]\n[0, 2, 4, 6, 8]",
+   "平均分 85.2",
+   "奇"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 56,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"{}岁\".format(18))\nprint(\"{}-{}\".format(\"a\", \"b\"))",
+  "opts": [
+   "18岁\na-b",
+   "小明\n18",
+   "hi",
+   "Hello world\nHello World"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 56,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"{}!\".format(\"hi\"))",
+  "opts": [
+   "{'a': 9, 'b': 2}\n{'a': 9}",
+   "[2]",
+   "a\\nb\na\\tb",
+   "hi!"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 57,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "total = 0\ni = 1\nwhile i <= 5:\n    total += i\n    i += 1\nprint(total)",
+  "opts": [
+   "AB",
+   "007",
+   "15",
+   "苹果\n香蕉"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 57,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "total = 0\ni = 1\nwhile i <= 5:\n    total += i\n    i += 1\nprint(total)",
+  "opts": [
+   "15",
+   "你好\n你好",
+   "0 苹果\n1 香蕉",
+   "Hello"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 57,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "n=3\ns=0\nwhile n:\n    s+=n\n    n-=1\nprint(s)",
+  "opts": [
+   "叫",
+   "偶",
+   "6",
+   "('a', ':', 'b:c')"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 58,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d = {\"a\": 1, \"b\": 2}\nfor k in d:\n    print(k, d[k])",
+  "opts": [
+   "[3, 2, 1]",
+   "True\nFalse\n<class 'bool'>",
+   "a 1\nb 2",
+   "返回两个数的和"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 58,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d = {\"a\": 1, \"b\": 2}\nfor k in d:\n    print(k, d[k])",
+  "opts": [
+   "a 1\nb 2",
+   "['a', 'bb']",
+   "15",
+   "a\\nb"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 58,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d={\"x\":1}\nfor k in d:\n    print(k)",
+  "opts": [
+   "力学",
+   "正奇数",
+   "a\\nb",
+   "x"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 59,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "for i in range(3, 0, -1):\n    print(i)",
+  "opts": [
+   "{'优秀': 2, '及格': 1, '不及格': 2}",
+   "3\n2\n1",
+   "12",
+   "['1', '2']"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 59,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "for i in range(3, 0, -1):\n    print(i)",
+  "opts": [
+   "[]",
+   "3 [1, 2]\n[2]",
+   "3\n2\n1",
+   "False\nFalse False"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 59,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(list(range(3,0,-1)))",
+  "opts": [
+   "x=5",
+   "x",
+   "[3, 2, 1]",
+   "{'优秀': 2, '及格': 1, '不及格': 2}"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 60,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "for i in range(3):\n    print(i)\nelse:\n    print(\"循环自然结束\")",
+  "opts": [
+   "13.040000000000001 <class 'float'>",
+   "100",
+   "0\n1\n2\n循环自然结束",
+   "[1, 2]"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 60,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "for i in range(3):\n    print(i)\nelse:\n    print(\"循环自然结束\")",
+  "opts": [
+   "a+a",
+   "力学",
+   "0\n1\n2\n循环自然结束",
+   "返回两个数的和"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 61,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "n = 3\nfor i in range(1, n+1):\n    print(\"*\" * i)",
+  "opts": [
+   "转换失败，请输入数字",
+   "n1",
+   "*\n**\n***",
+   "2"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 61,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "n = 3\nfor i in range(1, n+1):\n    print(\"*\" * i)",
+  "opts": [
+   "0 苹果\n1 香蕉",
+   "[1, 2, 3]\n[3, 2, 1]",
+   "##\n##",
+   "*\n**\n***"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 61,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"*\"*3)",
+  "opts": [
+   "你好\n你好",
+   "苹果\n香蕉",
+   "***",
+   "{0: 0, 1: 1, 2: 4, 3: 9}"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 62,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "n = 5\nresult = 1\nfor i in range(1, n+1):\n    result *= i\nprint(result)",
+  "opts": [
+   "Hello",
+   "120",
+   "[3, 2, 1]",
+   "AB"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 5,
+  "pid": 62,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "n = 5\nresult = 1\nfor i in range(1, n+1):\n    result *= i\nprint(result)",
+  "opts": [
+   "0 a",
+   "{'name': '小明', 'age': 18}",
+   "3 [1, 2]\n[2]",
+   "120"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 63,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 2, 3]\nnames = [\"小明\", \"小红\"]\nempty = []\nprint(nums)",
+  "opts": [
+   "4\n3.14",
+   "[1, 2, 3]",
+   "汪汪",
+   "['b']"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 63,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 2, 3]\nnames = [\"小明\", \"小红\"]\nempty = []\nprint(nums)",
+  "opts": [
+   "2\n[1, 2]\n[3, 4]",
+   "0\n1",
+   "[1, 2, 3]",
+   "1,2,3"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 63,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a=[1,2]\nprint(a)",
+  "opts": [
+   "10\n[3, 2, 1]",
+   "[1, 2]",
+   "10",
+   "[]"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 64,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [10, 20, 30]\nprint(nums[0])\nprint(nums[2])\nprint(nums[-1])",
+  "opts": [
+   "True",
+   "2.0",
+   "9\n7\n512",
+   "10\n30\n30"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 64,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [10, 20, 30]\nprint(nums[0])\nprint(nums[2])\nprint(nums[-1])",
+  "opts": [
+   "10\n30\n30",
+   "正奇数",
+   "HI",
+   "15"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 64,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a=[5,6,7]\nprint(a[1])",
+  "opts": [
+   "1",
+   "正奇数",
+   "6",
+   "(1, 2)"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 65,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 2, 3]\nnums[1] = 99\nprint(nums)",
+  "opts": [
+   "[1, 99, 3]",
+   "2\n[1, 2]\n[3, 4]",
+   "4\n3.14",
+   "0\n1\n2"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 65,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 2, 3]\nnums[1] = 99\nprint(nums)",
+  "opts": [
+   "[1, 99, 3]",
+   "100",
+   "最高分 92\n最低分 76",
+   "4\n3.14"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 65,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a=[1,2]\na[0]=9\nprint(a)",
+  "opts": [
+   "你好，小明\n你好，小红",
+   "大",
+   "Tom",
+   "[9, 2]"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 66,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 2]\nnums.append(3)\nnums.append(4)\nprint(nums)",
+  "opts": [
+   "banana",
+   "[1, 2, 3, 4]",
+   "平均值 1.000",
+   "olleh"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 66,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 2]\nnums.append(3)\nnums.append(4)\nprint(nums)",
+  "opts": [
+   "{'a': 1}",
+   "异常值 99",
+   "[1, 2, 3, 4]",
+   "False"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 66,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a=[]\na.append(1)\na.append(2)\nprint(a)",
+  "opts": [
+   "3 [1, 2]\n[2]",
+   "['1', '2']",
+   "[1, 2]",
+   "0"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 67,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 3]\nnums.insert(1, 2)\nprint(nums)",
+  "opts": [
+   "转换失败，请输入数字",
+   "[1, 2, 3]",
+   "力学",
+   "['1', '2']"
+  ],
+  "ans": 1,
+  "why": "在下标 1 处插入"
+ },
+ {
+  "ch": 6,
+  "pid": 67,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 3]\nnums.insert(1, 2)\nprint(nums)",
+  "opts": [
+   "及格",
+   "尝试\n清理",
+   "[1, 2, 3]\n[3, 1, 2]",
+   "[1, 2, 3]"
+  ],
+  "ans": 3,
+  "why": "在下标 1 处插入"
+ },
+ {
+  "ch": 6,
+  "pid": 67,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a=[2,3]\na.insert(0,1)\nprint(a)",
+  "opts": [
+   "[1, 3, 4]\n[1]",
+   "[1, 2, 3]",
+   "3.141592653589793",
+   "9"
+  ],
+  "ans": 1,
+  "why": "在下标 1 处插入"
+ },
+ {
+  "ch": 6,
+  "pid": 68,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 2, 3]\nx = nums.pop()\nprint(x, nums)\nnums.pop(0)\nprint(nums)",
+  "opts": [
+   "[2]",
+   "3 [1, 2]\n[2]",
+   "10\n4\n21\n3.5",
+   "[0, 1, 4, 9]"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 68,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 2, 3]\nx = nums.pop()\nprint(x, nums)\nnums.pop(0)\nprint(nums)",
+  "opts": [
+   "异常值 99",
+   "3 [1, 2]\n[2]",
+   "[1, 2, 3]",
+   "18 3"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 68,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a=[1,2]\na.pop()\nprint(a)",
+  "opts": [
+   "2 偶数\n3 奇数",
+   "abc xbc",
+   "90\n{'小明': {'语文': 90, '数学': 85, '英语': 88}}",
+   "[1]"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 69,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 2, 2, 3]\nnums.remove(2)\nprint(nums)",
+  "opts": [
+   "[2, 1]",
+   "[1, 2, 3]",
+   "[0, 1, 2]",
+   "转换失败，请输入数字"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 69,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 2, 2, 3]\nnums.remove(2)\nprint(nums)",
+  "opts": [
+   "[0, 1, 2, 3, 4]\n[2, 3, 4, 5]\n[1, 3, 5, 7, 9]",
+   "[1, 2, 3]",
+   "B",
+   "一中 一中"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 69,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a=[\"a\",\"b\"]\na.remove(\"a\")\nprint(a)",
+  "opts": [
+   "['b']",
+   "无",
+   "<class 'int'>",
+   "Hello"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 70,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 2, 3, 4]\nprint(len(nums))\nprint(len(\"hello\"))",
+  "opts": [
+   "1",
+   "None\nTrue",
+   "4\n5",
+   "x 1"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 70,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 2, 3, 4]\nprint(len(nums))\nprint(len(\"hello\"))",
+  "opts": [
+   "ok",
+   "4 1",
+   "4\n5",
+   "10 -3 <class 'int'>"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 70,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(len([1,2,3]))",
+  "opts": [
+   "尝试\n清理",
+   "3",
+   "待办： ['买菜', '写代码']\n完成： 买菜\n剩余： ['写代码']",
+   "小明"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 71,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [0, 1, 2, 3, 4]\nprint(nums[1:3])\nprint(nums[:2])\nprint(nums[3:])",
+  "opts": [
+   "小",
+   "返回两个数的和",
+   "[1, 2]\n[0, 1]\n[3, 4]",
+   "3.141592653589793"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 71,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [0, 1, 2, 3, 4]\nprint(nums[1:3])\nprint(nums[:2])\nprint(nums[3:])",
+  "opts": [
+   "A\nB",
+   "平均分77.8，及格3人",
+   "5\n3",
+   "[1, 2]\n[0, 1]\n[3, 4]"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 71,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a=[1,2,3,4]\nprint(a[1:3])",
+  "opts": [
+   "[2, 3]",
+   "['b', 'a']",
+   "9",
+   "True\nTrue\nTrue\nFalse"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 72,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "fruits = [\"苹果\", \"香蕉\"]\nfor f in fruits:\n    print(f)",
+  "opts": [
+   "[2, 1]",
+   "{'优秀': 2, '及格': 1, '不及格': 2}",
+   "苹果\n香蕉",
+   "['a', 'bb']"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 72,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "fruits = [\"苹果\", \"香蕉\"]\nfor f in fruits:\n    print(f)",
+  "opts": [
+   "苹果\n香蕉",
+   "007",
+   "None\nTrue",
+   "平均分77.8，及格3人"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 72,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "for x in [1,2]:\n    print(x)",
+  "opts": [
+   "1\n2",
+   "3\n1\n0",
+   "{1, 2}",
+   "{1, 3}"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 73,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "squares = [x*x for x in range(5)]\nprint(squares)\nevens = [x for x in range(10) if x%2==0]\nprint(evens)",
+  "opts": [
+   "[0, 1, 4, 9]",
+   "最高分 92\n最低分 76",
+   "[0, 1, 4, 9, 16]\n[0, 2, 4, 6, 8]",
+   "10\n4\n21\n3.5"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 73,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "squares = [x*x for x in range(5)]\nprint(squares)\nevens = [x for x in range(10) if x%2==0]\nprint(evens)",
+  "opts": [
+   "HELLO\nhello\nHello",
+   "最高分 92\n最低分 76",
+   "[0, 1, 4, 9, 16]\n[0, 2, 4, 6, 8]",
+   "5"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 73,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print([x for x in range(3)])",
+  "opts": [
+   "True\nTrue\nTrue\nFalse",
+   "[0, 1, 2]",
+   "第一行\n第二行\nA\tB\n他说\"你好\"",
+   "Hello world\nHello World"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 74,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [3, 1, 2]\nnums.sort()\nprint(nums)\nnums.sort(reverse=True)\nprint(nums)",
+  "opts": [
+   "1",
+   "5\n3",
+   "最高分 92\n最低分 76",
+   "[1, 2, 3]\n[3, 2, 1]"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 74,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [3, 1, 2]\nnums.sort()\nprint(nums)\nnums.sort(reverse=True)\nprint(nums)",
+  "opts": [
+   "[1, 2, 3]\n[3, 2, 1]",
+   "a\nb",
+   "看我",
+   "['a', 'bb']"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 74,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a=[2,1]\na.sort()\nprint(a)",
+  "opts": [
+   "及格区间",
+   "说明",
+   "[1, 2]",
+   "2.5"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 75,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [3, 9, 2, 7]\nbiggest = nums[0]\nfor n in nums:\n    if n > biggest:\n        biggest = n\n        print(biggest)",
+  "opts": [
+   "返回两个数的和",
+   "False",
+   "['x']",
+   "9"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 75,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [3, 9, 2, 7]\nbiggest = nums[0]\nfor n in nums:\n    if n > biggest:\n        biggest = n\n        print(biggest)",
+  "opts": [
+   "4 1",
+   "18 3",
+   "x=5",
+   "9"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 75,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a=[1,5,3]\nm=a[0]\n[m:=x for x in a] if False else None\nprint(max(a))",
+  "opts": [
+   "x=5",
+   "{'name': '小明', 'age': 18}",
+   "5",
+   "10\n4\n21\n3.5"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 76,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "fruits = [\"苹果\", \"香蕉\"]\nfor i, f in enumerate(fruits):\n    print(i, f)",
+  "opts": [
+   "['b']",
+   "H\ni",
+   "a 1\nb 2",
+   "0 苹果\n1 香蕉"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 76,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "fruits = [\"苹果\", \"香蕉\"]\nfor i, f in enumerate(fruits):\n    print(i, f)",
+  "opts": [
+   "一中 一中",
+   "0 苹果\n1 香蕉",
+   "1.5",
+   "7"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 76,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "for i,x in enumerate([\"a\"]):\n    print(i,x)",
+  "opts": [
+   "[1, 2, 3]\n[3, 1, 2]",
+   "0 a",
+   "1,2,3",
+   "1x1=1\n1x2=2\t2x2=4"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 77,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 2, 2, 3, 2]\nprint(nums.count(2))",
+  "opts": [
+   "H\ni",
+   "[2]",
+   "3",
+   "返回两个数的和"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 77,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 2, 2, 3, 2]\nprint(nums.count(2))",
+  "opts": [
+   "(1, 2) <class 'tuple'>",
+   "True\nFalse\n<class 'bool'>",
+   "<class 'int'>\n<class 'float'>\n<class 'str'>\n<class 'bool'>",
+   "3"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 77,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print([1,1,2].count(1))",
+  "opts": [
+   "2",
+   "说明",
+   "无",
+   "False"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 78,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [3, 1, 4, 2]\nprint(min(nums))\nprint(max(nums))",
+  "opts": [
+   "<class 'int'>\n<class 'float'>\n<class 'str'>\n<class 'bool'>",
+   "hihi",
+   "1\n4",
+   "6\n10"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 78,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [3, 1, 4, 2]\nprint(min(nums))\nprint(max(nums))",
+  "opts": [
+   "False",
+   "a\\nb\na\\tb",
+   "1\n4",
+   "及格区间"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 78,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(max(1,9,3))",
+  "opts": [
+   "None\nTrue",
+   "{1, 4}",
+   "9",
+   "[2, 3]"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 79,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 2, 3, 4]\nprint(sum(nums))",
+  "opts": [
+   "{1, 3}",
+   "10",
+   "看我",
+   "可以构成三角形"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 79,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 2, 3, 4]\nprint(sum(nums))",
+  "opts": [
+   "0\n1\n2\n循环自然结束",
+   "10",
+   "{2}",
+   "2.5"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 79,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(sum([1,2,3]))",
+  "opts": [
+   "ok",
+   "6",
+   "8\n14\n20",
+   "你好，Python\n123\n8"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 80,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 2, 3]\nnums.reverse()\nprint(nums)",
+  "opts": [
+   "汪汪",
+   "a-b-c",
+   "2\n1",
+   "[3, 2, 1]"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 80,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 2, 3]\nnums.reverse()\nprint(nums)",
+  "opts": [
+   "[3, 2, 1]",
+   "4.0",
+   "False\nFalse False",
+   "{0: 0, 1: 1, 2: 4, 3: 9}"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 80,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a=[1,2]\na.reverse()\nprint(a)",
+  "opts": [
+   "平均值 1.000",
+   "5\n10",
+   "[2, 1]",
+   "3.141592653589793"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 81,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 2, 3]\nnums.clear()\nprint(nums)",
+  "opts": [
+   "0 苹果\n1 香蕉",
+   "[]",
+   "<class 'int'>",
+   "AB"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 81,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 2, 3]\nnums.clear()\nprint(nums)",
+  "opts": [
+   "<class 'str'>",
+   "8 2",
+   "[]",
+   "返回两个数的和"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 81,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a=[1,2]\na.clear()\nprint(a)",
+  "opts": [
+   "2 1",
+   "a 1\nb 2",
+   "[]",
+   "1 2"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 82,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "words = [\"apple\", \"hi\", \"banana\"]\nprint(max(words, key=len))",
+  "opts": [
+   "尝试\n清理",
+   "1.5",
+   "1\nNone 2",
+   "banana"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 82,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "words = [\"apple\", \"hi\", \"banana\"]\nprint(max(words, key=len))",
+  "opts": [
+   "banana",
+   "1\n2",
+   "hi!",
+   "123个\n<class 'str'>"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 82,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(max([1,5,2]))",
+  "opts": [
+   "5",
+   "banana",
+   "4 1",
+   "{1, 3}"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 83,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "matrix = [[1, 2], [3, 4]]\nprint(matrix[0][1])\nfor row in matrix:\n    print(row)",
+  "opts": [
+   "[2, 3]",
+   "叫",
+   "2\n[1, 2]\n[3, 4]",
+   "hello 世界 <class 'str'>"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 83,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "matrix = [[1, 2], [3, 4]]\nprint(matrix[0][1])\nfor row in matrix:\n    print(row)",
+  "opts": [
+   "HI",
+   "9\n7\n512",
+   "2\n[1, 2]\n[3, 4]",
+   "[1]"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 83,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "m=[[1,2]]\nprint(m[0][0])",
+  "opts": [
+   "1",
+   "['z', 'a']",
+   "及格 3 人",
+   "9\n7\n512"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 84,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [3, 1, 2]\ns = sorted(nums)\nprint(s)\nprint(nums)",
+  "opts": [
+   "苹果 3 元\nA-B\n不换行!",
+   "找到位置 3",
+   "[1, 2, 3]\n[3, 1, 2]",
+   "3.141592653589793"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 84,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [3, 1, 2]\ns = sorted(nums)\nprint(s)\nprint(nums)",
+  "opts": [
+   "看我",
+   "['b', 'a']",
+   "{2, 3}\n{1, 2, 3, 4}\n{1}",
+   "[1, 2, 3]\n[3, 1, 2]"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 84,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(sorted([2,1]))",
+  "opts": [
+   "你好，小明\n你好，小红",
+   "[2, 1]",
+   "[1, 2]",
+   "苹果\n香蕉"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 85,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 2, 2, 3, 3, 3]\nunique = list(set(nums))\nprint(unique)",
+  "opts": [
+   "3.14 5.0",
+   "['a', 'aa', 'aaa']",
+   "None\nTrue",
+   "[1, 2, 3]"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 85,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 2, 2, 3, 3, 3]\nunique = list(set(nums))\nprint(unique)",
+  "opts": [
+   "{2, 3}\n{1, 2, 3, 4}\n{1}",
+   "cba",
+   "['z', 'a']",
+   "[1, 2, 3]"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 85,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(list(set([1,1,2])))",
+  "opts": [
+   "[1, 2]",
+   "['b', 'a']",
+   "13.040000000000001 <class 'float'>",
+   "x/y"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 86,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "squares = []\nfor i in range(4):\n    squares.append(i*i)\nprint(squares)",
+  "opts": [
+   "{1, 2}",
+   "olleh",
+   "[0, 1, 4, 9]",
+   "0\n2"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 86,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "squares = []\nfor i in range(4):\n    squares.append(i*i)\nprint(squares)",
+  "opts": [
+   "[0, 1, 4, 9]",
+   "第一行\n第二行\nA\tB\n他说\"你好\"",
+   "0\n1\n2\n循环自然结束",
+   "6"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 86,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a=[]\n[a.append(i) for i in range(2)]\nprint(a)",
+  "opts": [
+   "{0: 0, 1: 1}",
+   "{1, 2, 3}\n3",
+   "[0, 1]",
+   "a\\nb"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 87,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = list(range(10000))\nprint(9999 in nums)\ns = set(nums)\nprint(9999 in s)",
+  "opts": [
+   "True\nTrue",
+   "abc xbc",
+   "10\n30\n30",
+   "(1, 2) <class 'tuple'>"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 87,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = list(range(10000))\nprint(9999 in nums)\ns = set(nums)\nprint(9999 in s)",
+  "opts": [
+   "True\nTrue",
+   "[2]",
+   "小明 18\n小红 18",
+   "0\n1\n2"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 87,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(2 in {1,2,3})",
+  "opts": [
+   "2\n[1, 2]\n[3, 4]",
+   "True\nTrue\nTrue\nFalse",
+   "True",
+   "4\n3.14"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 88,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "words = [\"aaa\", \"a\", \"aa\"]\nwords.sort(key=len)\nprint(words)",
+  "opts": [
+   "异常值 99",
+   "['a', 'aa', 'aaa']",
+   "abc",
+   "3 [1, 2]\n[2]"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 88,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "words = [\"aaa\", \"a\", \"aa\"]\nwords.sort(key=len)\nprint(words)",
+  "opts": [
+   "['a', 'aa', 'aaa']",
+   "成年",
+   "##\n##",
+   "['b']"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 88,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(sorted([\"bb\",\"a\"],key=len))",
+  "opts": [
+   "['a', 'bb']",
+   "***",
+   "[1, 2, 3]\n[3, 2, 1]",
+   "{1, 2}"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 89,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "stack = []\nstack.append(1)\nstack.append(2)\nprint(stack.pop())\nprint(stack.pop())",
+  "opts": [
+   "[1, 2]\n[0, 1]\n[3, 4]",
+   "9",
+   "x=5",
+   "2\n1"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 89,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "stack = []\nstack.append(1)\nstack.append(2)\nprint(stack.pop())\nprint(stack.pop())",
+  "opts": [
+   "2\n1",
+   "[]",
+   "B",
+   "[1, 3, 4]\n[1]"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 89,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s=[]\ns.append(1)\ns.append(2)\nprint(s.pop())",
+  "opts": [
+   "第一行\n第二行\nA\tB\n他说\"你好\"",
+   "[1, 99, 3]",
+   "小明\n18",
+   "2"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 90,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 2, 3, 4]\ndel nums[1]\nprint(nums)\ndel nums[1:3]\nprint(nums)",
+  "opts": [
+   "hello\n  hello",
+   "[1, 3, 4]\n[1]",
+   "{'优秀': 2, '及格': 1, '不及格': 2}",
+   "0\n1\n3\n4"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 90,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 2, 3, 4]\ndel nums[1]\nprint(nums)\ndel nums[1:3]\nprint(nums)",
+  "opts": [
+   "[1, 3, 4]\n[1]",
+   "小明今年18岁\n8=8",
+   "False",
+   "123个\n<class 'str'>"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 90,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a=[1,2]\ndel a[0]\nprint(a)",
+  "opts": [
+   "[2]",
+   "False\nTrue",
+   "10\n4\n21\n3.5",
+   "平均分 85.2"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 91,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a = [1, 2]\nb = a\nb.append(3)\nprint(a)\nc = a.copy()\nc.append(4)\nprint(a)",
+  "opts": [
+   "看我",
+   "无",
+   "None\nTrue",
+   "[1, 2, 3]\n[1, 2, 3]"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 91,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a = [1, 2]\nb = a\nb.append(3)\nprint(a)\nc = a.copy()\nc.append(4)\nprint(a)",
+  "opts": [
+   "007",
+   "第一行\n第二行\nA\tB\n他说\"你好\"",
+   "[1, 2, 3]\n[1, 2, 3]",
+   "5\nhi---"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 91,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a=[1]\nb=a.copy()\nb.append(2)\nprint(a)",
+  "opts": [
+   "2",
+   "n1",
+   "0 a",
+   "[1]"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 92,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 2, 3]\nprint(nums[::-1])\nprint(nums)",
+  "opts": [
+   "abc",
+   "[3, 2, 1]\n[1, 2, 3]",
+   "3\n2",
+   "cba"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 92,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 2, 3]\nprint(nums[::-1])\nprint(nums)",
+  "opts": [
+   "[3, 2, 1]\n[1, 2, 3]",
+   "b",
+   "--------------------\n★★★★★",
+   "除数不能为0"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 6,
+  "pid": 92,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print([1,2,3][::-1])",
+  "opts": [
+   "[3, 2, 1]",
+   "===",
+   "Tom",
+   "1 2\n2 1"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 93,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d = {\"name\": \"小明\", \"age\": 18}\nprint(d[\"name\"])\nprint(d[\"age\"])",
+  "opts": [
+   "4\n3.14",
+   "[0, 1]",
+   "8",
+   "小明\n18"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 93,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d = {\"name\": \"小明\", \"age\": 18}\nprint(d[\"name\"])\nprint(d[\"age\"])",
+  "opts": [
+   "True\nFalse",
+   "a\nb",
+   "小明\n18",
+   "1.5"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 93,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d={\"a\":1}\nprint(d[\"a\"])",
+  "opts": [
+   "{2}",
+   "1",
+   "3.14 5.0",
+   "平均分 85.2"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 94,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d = {\"a\": 1}\nd[\"b\"] = 2\nd[\"a\"] = 9\nprint(d)\ndel d[\"b\"]\nprint(d)",
+  "opts": [
+   "{'a': 9, 'b': 2}\n{'a': 9}",
+   "hello Python\nhello world",
+   "5\n10",
+   "4.0"
+  ],
+  "ans": 0,
+  "why": "新增；修改；删除"
+ },
+ {
+  "ch": 7,
+  "pid": 94,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d = {\"a\": 1}\nd[\"b\"] = 2\nd[\"a\"] = 9\nprint(d)\ndel d[\"b\"]\nprint(d)",
+  "opts": [
+   "hello 世界 <class 'str'>",
+   "{'a': 9, 'b': 2}\n{'a': 9}",
+   "A\nB",
+   "hi!"
+  ],
+  "ans": 1,
+  "why": "新增；修改；删除"
+ },
+ {
+  "ch": 7,
+  "pid": 94,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d={}\nd[\"x\"]=1\nprint(d)",
+  "opts": [
+   "{'x': 1}",
+   "cba",
+   "h\nell\no",
+   "3.14 5.0"
+  ],
+  "ans": 0,
+  "why": "新增；修改；删除"
+ },
+ {
+  "ch": 7,
+  "pid": 95,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d = {\"a\": 1}\nprint(d.get(\"a\"))\nprint(d.get(\"b\", 0))\nprint(d.get(\"b\"))",
+  "opts": [
+   "2\n1",
+   "1\n0\nNone",
+   "123个\n<class 'str'>",
+   "n=9"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 95,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d = {\"a\": 1}\nprint(d.get(\"a\"))\nprint(d.get(\"b\", 0))\nprint(d.get(\"b\"))",
+  "opts": [
+   "0\n1\n3\n4",
+   "['b', 'a']",
+   "[2]",
+   "1\n0\nNone"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 95,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d={}\nprint(d.get(\"x\",\"无\"))",
+  "opts": [
+   "除数不能为 0",
+   "{1, 3}",
+   "15",
+   "无"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 96,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d = {\"a\": 1, \"b\": 2}\nfor k, v in d.items():\n    print(k, v)",
+  "opts": [
+   "a 1\nb 2",
+   "{0: 0, 1: 1, 2: 4, 3: 9}",
+   "{1, 4}",
+   "小明今年18岁\n8=8"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 96,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d = {\"a\": 1, \"b\": 2}\nfor k, v in d.items():\n    print(k, v)",
+  "opts": [
+   "a-b-c",
+   "第一行\n第二行\nA\tB\n他说\"你好\"",
+   "hi!",
+   "a 1\nb 2"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 96,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d={\"x\":1}\nfor k,v in d.items():\n    print(k,v)",
+  "opts": [
+   "{'a': 1}",
+   "x 1",
+   "Abc",
+   "6\n10"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 97,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = set([1, 2, 2, 3])\nprint(s)\nprint(len(s))",
+  "opts": [
+   "及格",
+   "{1, 2, 3}\n3",
+   "a 1\nb 2",
+   "{'count': 1}"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 97,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = set([1, 2, 2, 3])\nprint(s)\nprint(len(s))",
+  "opts": [
+   "我20岁\n我20岁",
+   "{1, 2, 3}\n3",
+   "{'apple': 2, 'banana': 1}",
+   "hello\n  hello"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 97,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(set([1,1,2]))",
+  "opts": [
+   "HI",
+   "{1, 2}",
+   "0\n1\n2\n循环自然结束",
+   "5\n10"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 98,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a = {1, 2, 3}\nb = {2, 3, 4}\nprint(a & b)\nprint(a | b)\nprint(a - b)",
+  "opts": [
+   "False\nFalse False",
+   "{2, 3}\n{1, 2, 3, 4}\n{1}",
+   "a-b-c",
+   "力学"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 98,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a = {1, 2, 3}\nb = {2, 3, 4}\nprint(a & b)\nprint(a | b)\nprint(a - b)",
+  "opts": [
+   "***",
+   "{2, 3}\n{1, 2, 3, 4}\n{1}",
+   "H\ni",
+   "{'name': '小明', 'age': 18}"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 98,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print({1,2}&{2,3})",
+  "opts": [
+   "[1]",
+   "(1, 2) <class 'tuple'>",
+   "{2}",
+   "--------------------\n★★★★★"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 99,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "text = \"apple banana apple\"\ncounts = {}\nfor word in text.split():\n    counts[word] = counts.get(word, 0) + 1\nprint(counts)",
+  "opts": [
+   "看我",
+   "你好，Python\n123\n8",
+   "{'apple': 2, 'banana': 1}",
+   "3"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 99,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "text = \"apple banana apple\"\ncounts = {}\nfor word in text.split():\n    counts[word] = counts.get(word, 0) + 1\nprint(counts)",
+  "opts": [
+   "{'apple': 2, 'banana': 1}",
+   "x/y",
+   "1.5",
+   "2.0"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 100,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d = {\"a\": 1, \"b\": 2}\nprint(\"a\" in d)\nprint(1 in d)",
+  "opts": [
+   "1\n0\nNone",
+   "及格区间",
+   "8 2",
+   "True\nFalse"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 100,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d = {\"a\": 1, \"b\": 2}\nprint(\"a\" in d)\nprint(1 in d)",
+  "opts": [
+   "异常值 99",
+   "True\nFalse",
+   "待办： ['买菜', '写代码']\n完成： 买菜\n剩余： ['写代码']",
+   "4.0"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 100,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d={\"x\":1}\nprint(\"x\" in d)",
+  "opts": [
+   "18岁\na-b",
+   "True",
+   "0.30000000000000004\n0.3",
+   "有名字\n是小明"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 101,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d = {\"a\": 1, \"b\": 2}\nprint(list(d.keys()))\nprint(list(d.values()))",
+  "opts": [
+   "{0: 0, 1: 1}",
+   "['a', 'b']\n[1, 2]",
+   "b",
+   "a\nb\nc"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 101,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d = {\"a\": 1, \"b\": 2}\nprint(list(d.keys()))\nprint(list(d.values()))",
+  "opts": [
+   "3",
+   "['a', 'b']\n[1, 2]",
+   "abcdef\n哈哈哈\na5",
+   "1 2"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 101,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d={\"x\":1}\nprint(list(d.keys()))",
+  "opts": [
+   "['x']",
+   "苹果\n香蕉",
+   "4\n5",
+   "1\n2"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 102,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "squares = {x: x*x for x in range(4)}\nprint(squares)",
+  "opts": [
+   "{0: 0, 1: 1, 2: 4, 3: 9}",
+   "('a', '-', 'b')",
+   "[3, 2, 1]",
+   "1\n0\nNone"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 102,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "squares = {x: x*x for x in range(4)}\nprint(squares)",
+  "opts": [
+   "{0: 0, 1: 1, 2: 4, 3: 9}",
+   "{'a': 1}",
+   "[1, 2, 3]\n[3, 2, 1]",
+   "小明 18\n小红 18"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 102,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print({x:x for x in range(2)})",
+  "opts": [
+   "{0: 0, 1: 1}",
+   "{1, 2}",
+   "a-b-c",
+   "False\nTrue"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 103,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "data = {\"小明\": {\"语文\": 90, \"数学\": 85}}\nprint(data[\"小明\"][\"语文\"])\ndata[\"小明\"][\"英语\"] = 88\nprint(data)",
+  "opts": [
+   "90\n{'小明': {'语文': 90, '数学': 85, '英语': 88}}",
+   "及格 3 人",
+   "9",
+   "9\n7\n512"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 103,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "data = {\"小明\": {\"语文\": 90, \"数学\": 85}}\nprint(data[\"小明\"][\"语文\"])\ndata[\"小明\"][\"英语\"] = 88\nprint(data)",
+  "opts": [
+   "[3, 2, 1]",
+   "90\n{'小明': {'语文': 90, '数学': 85, '英语': 88}}",
+   "6",
+   "[1, 3, 4]\n[1]"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 103,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d={\"a\":{\"b\":1}}\nprint(d[\"a\"][\"b\"])",
+  "opts": [
+   "(1, 2) <class 'tuple'>",
+   "说明",
+   "1",
+   "[0, 1, 2]"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 104,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d = {}\nd.setdefault(\"count\", 0)\nd[\"count\"] += 1\nprint(d)",
+  "opts": [
+   "{'count': 1}",
+   "你好，小明\n早上好，小红",
+   "3.141592653589793",
+   "0\n1\n2\n循环自然结束"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 104,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d = {}\nd.setdefault(\"count\", 0)\nd[\"count\"] += 1\nprint(d)",
+  "opts": [
+   "[0, 1, 2]",
+   "a\\nb",
+   "{'count': 1}",
+   "bc"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 104,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d={}\nd.setdefault(\"x\",5)\nprint(d[\"x\"])",
+  "opts": [
+   "10",
+   "3.14 5.0",
+   "B",
+   "5"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 105,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = {1, 2}\ns.add(3)\ns.discard(9)\nprint(s)",
+  "opts": [
+   "[1, 2, 3]",
+   "n=9",
+   "没出错\n一定执行",
+   "{1, 2, 3}"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 105,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = {1, 2}\ns.add(3)\ns.discard(9)\nprint(s)",
+  "opts": [
+   "4\n5",
+   "['b', 'a']",
+   "{1, 2, 3}",
+   "1 2"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 105,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s={1}\ns.add(2)\nprint(s)",
+  "opts": [
+   "True\nFalse\n<class 'bool'>",
+   "##\n##",
+   "3\n2",
+   "{1, 2}"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 106,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a = {1, 2, 3}\nb = {2, 3, 4}\nprint(a ^ b)",
+  "opts": [
+   "8",
+   "{1, 3}",
+   "{1, 4}",
+   "x 1"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 106,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a = {1, 2, 3}\nb = {2, 3, 4}\nprint(a ^ b)",
+  "opts": [
+   "{1, 4}",
+   "True\nTrue\nTrue\nFalse",
+   "90\n{'小明': {'语文': 90, '数学': 85, '英语': 88}}",
+   "['z', 'a']"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 106,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print({1,2}^{2,3})",
+  "opts": [
+   "你好\n你好",
+   "小明\n18",
+   "{1, 3}",
+   "a+a"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 107,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d = {}\nd[\"z\"] = 1\nd[\"a\"] = 2\nprint(list(d.keys()))",
+  "opts": [
+   "['a', 'b']\n[1, 2]",
+   "ok",
+   "['z', 'a']",
+   "平均分 85.2"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 107,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d = {}\nd[\"z\"] = 1\nd[\"a\"] = 2\nprint(list(d.keys()))",
+  "opts": [
+   "['z', 'a']",
+   "A 10",
+   "18岁\na-b",
+   "a\nb\nc"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 7,
+  "pid": 107,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d={\"b\":1,\"a\":2}\nprint(list(d))",
+  "opts": [
+   "['b', 'a']",
+   "4\n3.14",
+   "{0: 0, 1: 1, 2: 4, 3: 9}",
+   "('a', ':', 'b:c')"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 108,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = \"Hello\"\nprint(s.upper())\nprint(s.lower())\nprint(s)",
+  "opts": [
+   "HELLO\nhello\nHello",
+   "Hello",
+   "True\nFalse",
+   "2 1"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 108,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = \"Hello\"\nprint(s.upper())\nprint(s.lower())\nprint(s)",
+  "opts": [
+   "HELLO\nhello\nHello",
+   "3\n2\n1",
+   "{\"name\": \"小明\", \"age\": 18}",
+   "{1, 4}"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 108,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"AbC\".lower())",
+  "opts": [
+   "1 2\n2 1",
+   "abc",
+   "8\n14\n20",
+   "平均分77.8，及格3人"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 109,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = \"a,b,c\"\nprint(s.split(\",\"))\nprint(\"a b c\".split())",
+  "opts": [
+   "8",
+   "['z', 'a']",
+   "['a', 'b', 'c']\n['a', 'b', 'c']",
+   "abc"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 109,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = \"a,b,c\"\nprint(s.split(\",\"))\nprint(\"a b c\".split())",
+  "opts": [
+   "x=5",
+   "['a', 'b', 'c']\n['a', 'b', 'c']",
+   "1\nNone 2",
+   "1\n4"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 109,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"1 2\".split())",
+  "opts": [
+   "返回两个数的和",
+   "0.30000000000000004\n0.3",
+   "[1, 2]",
+   "['1', '2']"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 110,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "words = [\"a\", \"b\", \"c\"]\nprint(\"-\".join(words))",
+  "opts": [
+   "a-b-c",
+   "(1, 2) <class 'tuple'>",
+   "3\n2\n1",
+   "True\nTrue\nTrue\nFalse"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 110,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "words = [\"a\", \"b\", \"c\"]\nprint(\"-\".join(words))",
+  "opts": [
+   "True False",
+   "a-b-c",
+   "[0, 1, 4, 9, 16]\n[0, 2, 4, 6, 8]",
+   "2 1"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 110,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"/\".join([\"x\",\"y\"]))",
+  "opts": [
+   "9\n7\n512",
+   "x/y",
+   "n=9",
+   "[2]"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 111,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = \"hello world\"\nprint(s.replace(\"world\", \"Python\"))\nprint(s)",
+  "opts": [
+   "['a', 'b', 'c']\n['a', 'b', 'c']",
+   "x/y",
+   "hello Python\nhello world",
+   "HI"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 111,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = \"hello world\"\nprint(s.replace(\"world\", \"Python\"))\nprint(s)",
+  "opts": [
+   "{1, 2, 3}\n3",
+   "['x']",
+   "hello Python\nhello world",
+   "True\nFalse"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 111,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"a-a\".replace(\"-\",\"+\"))",
+  "opts": [
+   "第一行\n第二行\nA\tB\n他说\"你好\"",
+   "a+a",
+   "['a', 'bb']",
+   "('a', ':', 'b:c')"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 112,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = \"  hello  \"\nprint(s.strip())\nprint(s)",
+  "opts": [
+   "hello\n  hello",
+   "0\n1\n3\n4",
+   "a\nb",
+   "{'a': 9, 'b': 2}\n{'a': 9}"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 112,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = \"  hello  \"\nprint(s.strip())\nprint(s)",
+  "opts": [
+   "除数不能为0",
+   "16",
+   "1\nNone 2",
+   "hello\n  hello"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 112,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\" x \".strip())",
+  "opts": [
+   "x",
+   "0",
+   "B",
+   "及格"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 113,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "name = \"小明\"\nage = 18\nprint(f\"{name}今年{age}岁\")\nprint(f\"{3+5}=8\")",
+  "opts": [
+   "A 10",
+   "小明今年18岁\n8=8",
+   "叫",
+   "007"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 113,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "name = \"小明\"\nage = 18\nprint(f\"{name}今年{age}岁\")\nprint(f\"{3+5}=8\")",
+  "opts": [
+   "小明今年18岁\n8=8",
+   "1x1=1\n1x2=2\t2x2=4",
+   "{0: 0, 1: 1, 2: 4, 3: 9}",
+   "True False"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 113,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "x=5\nprint(f\"x={x}\")",
+  "opts": [
+   "1",
+   "x=5",
+   "hello Python\nhello world",
+   "2\n[1, 2]\n[3, 4]"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 114,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = \"hello\"\nprint(s[0])\nprint(s[1:4])\nprint(s[-1])",
+  "opts": [
+   "Abc",
+   "['b']",
+   "h\nell\no",
+   "异常值 99"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 114,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = \"hello\"\nprint(s[0])\nprint(s[1:4])\nprint(s[-1])",
+  "opts": [
+   "{'a': 9, 'b': 2}\n{'a': 9}",
+   "[1, 2, 3]\n[3, 2, 1]",
+   "[1, 2, 3]",
+   "h\nell\no"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 114,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"abc\"[1:])",
+  "opts": [
+   "5\nhi---",
+   "x/y",
+   "('a', '-', 'b')",
+   "bc"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 115,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"123\".isdigit())\nprint(\"12a\".isdigit())",
+  "opts": [
+   "b",
+   "返回两个数的和",
+   "0.30000000000000004\n0.3",
+   "True\nFalse"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 115,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"123\".isdigit())\nprint(\"12a\".isdigit())",
+  "opts": [
+   "True\nFalse",
+   "3",
+   "007",
+   "##\n##"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 115,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"42\".isdigit())",
+  "opts": [
+   "True\nFalse",
+   "<class 'int'>\n<class 'float'>\n<class 'str'>\n<class 'bool'>",
+   "True",
+   "2\n-1"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 116,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = \"hello\"\nprint(s.find(\"ll\"))\nprint(s.find(\"z\"))",
+  "opts": [
+   "2\n-1",
+   "##\n##",
+   "2\n[1, 2]\n[3, 4]",
+   "abcdef\n哈哈哈\na5"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 116,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = \"hello\"\nprint(s.find(\"ll\"))\nprint(s.find(\"z\"))",
+  "opts": [
+   "2\n-1",
+   "{'a': 1}",
+   "{'a': 2, 'b': 2, 'c': 1}",
+   "{'count': 1}"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 116,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"abc\".find(\"b\"))",
+  "opts": [
+   "小明 18\n小红 18",
+   "1",
+   "n=9",
+   "[0, 1, 2, 3, 4]\n[2, 3, 4, 5]\n[1, 3, 5, 7, 9]"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 117,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = \"hello.py\"\nprint(s.startswith(\"hello\"))\nprint(s.endswith(\".py\"))",
+  "opts": [
+   "['a', 'b', 'c']\n['a', 'b', 'c']",
+   "(1,2)",
+   "我20岁\n我20岁",
+   "True\nTrue"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 117,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = \"hello.py\"\nprint(s.startswith(\"hello\"))\nprint(s.endswith(\".py\"))",
+  "opts": [
+   "a\\nb\na\\tb",
+   "True\nTrue",
+   "9\n7\n512",
+   "返回两个数的和"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 117,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"test.txt\".endswith(\".txt\"))",
+  "opts": [
+   "1x1=1\n1x2=2\t2x2=4",
+   "True",
+   "['a', 'bb']",
+   "[1, 3, 4]\n[1]"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 118,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"5\".rjust(3))\nprint(\"hi\".ljust(5, \"-\"))",
+  "opts": [
+   "[1, 99, 3]",
+   "10",
+   "5\nhi---",
+   "[1, 2, 3]\n[3, 2, 1]"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 118,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"5\".rjust(3))\nprint(\"hi\".ljust(5, \"-\"))",
+  "opts": [
+   "n1",
+   "平均分 85.2",
+   "5\nhi---",
+   "{0: 0, 1: 1, 2: 4, 3: 9}"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 118,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"7\".zfill(3))",
+  "opts": [
+   "['a', 'bb']",
+   "<class 'int'>",
+   "(1,2)",
+   "007"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 119,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = \"hello\"\nprint(s[::-1])",
+  "opts": [
+   "2",
+   "True\nFalse\nTrue",
+   "1 2",
+   "olleh"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 119,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = \"hello\"\nprint(s[::-1])",
+  "opts": [
+   "2.5",
+   "True\nTrue\nFalse",
+   "007",
+   "olleh"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 119,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"abc\"[::-1])",
+  "opts": [
+   "B",
+   "[9, 2]",
+   "cba",
+   "False\nTrue"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 120,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"hello WORLD\".capitalize())\nprint(\"hello world\".title())",
+  "opts": [
+   "3\n2\n1",
+   "Hello world\nHello World",
+   "B",
+   "[0, 1, 4, 9, 16]\n[0, 2, 4, 6, 8]"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 120,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"hello WORLD\".capitalize())\nprint(\"hello world\".title())",
+  "opts": [
+   "['a', 'b', 'c']\n['a', 'b', 'c']",
+   "(1,2)",
+   "[0, 1, 2, 3, 4]\n[2, 3, 4, 5]\n[1, 3, 5, 7, 9]",
+   "Hello world\nHello World"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 120,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"abc\".capitalize())",
+  "opts": [
+   "Abc",
+   "{1, 4}",
+   "{'apple': 2, 'banana': 1}",
+   "3\n2"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 121,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = \"a:b:c\"\nprint(s.partition(\":\"))",
+  "opts": [
+   "('a', ':', 'b:c')",
+   "2.5",
+   "b",
+   "3.14 5.0"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 121,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = \"a:b:c\"\nprint(s.partition(\":\"))",
+  "opts": [
+   "hello\n  hello",
+   "AB",
+   "[1, 2]\n[0, 1]\n[3, 4]",
+   "('a', ':', 'b:c')"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 121,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"a-b\".partition(\"-\"))",
+  "opts": [
+   "偶",
+   "说明",
+   "('a', '-', 'b')",
+   "有名字\n是小明"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 122,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = \"banana\"\nprint(s.count(\"a\"))\nprint(s.count(\"na\"))",
+  "opts": [
+   "abc xbc",
+   "[2, 3]",
+   "3\n2",
+   "[1, 2, 3]\n[3, 2, 1]"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 122,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = \"banana\"\nprint(s.count(\"a\"))\nprint(s.count(\"na\"))",
+  "opts": [
+   "***\n***\n***",
+   "18 3",
+   "123个\n<class 'str'>",
+   "3\n2"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 122,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"aa\".count(\"a\"))",
+  "opts": [
+   "False\nFalse False",
+   "100",
+   "2",
+   "[0, 1]"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 123,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"   \".isspace())\nprint(\"a b\".isspace())",
+  "opts": [
+   "4 1",
+   "True\nFalse",
+   "你好\n你好",
+   "['b']"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 123,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"   \".isspace())\nprint(\"a b\".isspace())",
+  "opts": [
+   "x/y",
+   "有名字\n是小明",
+   "平均分77.8，及格3人",
+   "True\nFalse"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 123,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\" \".isspace())",
+  "opts": [
+   "n=9",
+   "10\n[3, 2, 1]",
+   "True",
+   "{2}"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 124,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = \"test.py\"\nprint(s.endswith((\".py\", \".txt\")))",
+  "opts": [
+   "a\nb\nc",
+   "18岁\na-b",
+   "True",
+   "banana"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 124,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = \"test.py\"\nprint(s.endswith((\".py\", \".txt\")))",
+  "opts": [
+   "hello Python\nhello world",
+   "True",
+   "[0, 1, 2, 3, 4]\n[2, 3, 4, 5]\n[1, 3, 5, 7, 9]",
+   "[3, 2, 1]\n[1, 2, 3]"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 8,
+  "pid": 124,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"a.py\".endswith((\".py\",\".js\")))",
+  "opts": [
+   "{'apple': 2, 'banana': 1}",
+   "True",
+   "10 -3 <class 'int'>",
+   "hi"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 125,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def greet():\n    print(\"你好\")\ngreet()\ngreet()",
+  "opts": [
+   "3\n2\n1",
+   "小明 18\n小红 18",
+   "===",
+   "你好\n你好"
+  ],
+  "ans": 3,
+  "why": "函数体要缩进；调用函数"
+ },
+ {
+  "ch": 9,
+  "pid": 125,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def greet():\n    print(\"你好\")\ngreet()\ngreet()",
+  "opts": [
+   "1\n4",
+   "a+a",
+   "找到位置 3",
+   "你好\n你好"
+  ],
+  "ans": 3,
+  "why": "函数体要缩进；调用函数"
+ },
+ {
+  "ch": 9,
+  "pid": 125,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def f():\n    print(\"hi\")\nf()",
+  "opts": [
+   "hi",
+   "5\n10",
+   "A\nB",
+   "5"
+  ],
+  "ans": 0,
+  "why": "函数体要缩进；调用函数"
+ },
+ {
+  "ch": 9,
+  "pid": 126,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def greet(name):\n    print(\"你好，\" + name)\ngreet(\"小明\")\ngreet(\"小红\")",
+  "opts": [
+   "{1, 2, 3}",
+   "Hello",
+   "第一行\n第二行\nA\tB\n他说\"你好\"",
+   "你好，小明\n你好，小红"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 126,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def greet(name):\n    print(\"你好，\" + name)\ngreet(\"小明\")\ngreet(\"小红\")",
+  "opts": [
+   "['z', 'a']",
+   "True\nTrue\nTrue\nFalse",
+   "你好，小明\n你好，小红",
+   "18 3"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 126,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def f(x):\n    print(x)\nf(3)",
+  "opts": [
+   "0\n1\n3\n4",
+   "{1, 2, 3}",
+   "9",
+   "3"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 127,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def add(a, b):\n    return a + b\nresult = add(3, 5)\nprint(result)",
+  "opts": [
+   "Hello",
+   "{0: 0, 1: 1}",
+   "3.14 5.0",
+   "8"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 127,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def add(a, b):\n    return a + b\nresult = add(3, 5)\nprint(result)",
+  "opts": [
+   "False",
+   "0.30000000000000004\n0.3",
+   "{1, 2}",
+   "8"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 127,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def f(x):\n    return x*2\nprint(f(4))",
+  "opts": [
+   "你好\n你好",
+   "16",
+   "及格区间",
+   "8"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 128,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def greet(name, msg=\"你好\"):\n    print(msg + \"，\" + name)\ngreet(\"小明\")\ngreet(\"小红\", \"早上好\")",
+  "opts": [
+   "90\n{'小明': {'语文': 90, '数学': 85, '英语': 88}}",
+   "你好，小明\n早上好，小红",
+   "Hello world\nHello World",
+   "hi!"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 128,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def greet(name, msg=\"你好\"):\n    print(msg + \"，\" + name)\ngreet(\"小明\")\ngreet(\"小红\", \"早上好\")",
+  "opts": [
+   "奇",
+   "第一行\n第二行\nA\tB\n他说\"你好\"",
+   "你好，小明\n早上好，小红",
+   "及格"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 128,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def f(x=1):\n    print(x)\nf()",
+  "opts": [
+   "2 1",
+   "3 [1, 2]\n[2]",
+   "1",
+   "1,2,3"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 129,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def calc(a, b):\n    return a+b, a-b\nx, y = calc(5, 3)\nprint(x, y)",
+  "opts": [
+   "('a', ':', 'b:c')",
+   "[1, 2]",
+   "8 2",
+   "***\n***\n***"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 129,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def calc(a, b):\n    return a+b, a-b\nx, y = calc(5, 3)\nprint(x, y)",
+  "opts": [
+   "转换失败，请输入数字",
+   "8 2",
+   "没出错\n一定执行",
+   "{1, 3}"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 129,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def f():\n    return 1,2\nprint(f())",
+  "opts": [
+   "小明",
+   "(1, 2)",
+   "90\n{'小明': {'语文': 90, '数学': 85, '英语': 88}}",
+   "看我"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 130,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n-1)\nprint(factorial(5))",
+  "opts": [
+   "平均分77.8，及格3人",
+   "3",
+   "120",
+   "{'优秀': 2, '及格': 1, '不及格': 2}"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 130,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n-1)\nprint(factorial(5))",
+  "opts": [
+   "[1, 2, 3]\n[3, 2, 1]",
+   "3\n2\n1",
+   "1\n0\nNone",
+   "120"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 131,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "f = lambda x: x * 2\nprint(f(5))\nnums = [3, 1, 2]\nnums.sort(key=lambda x: -x)\nprint(nums)",
+  "opts": [
+   "出错了: ValueError",
+   "10\n[3, 2, 1]",
+   "<class 'str'>",
+   "10\n4\n21\n3.5"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 131,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "f = lambda x: x * 2\nprint(f(5))\nnums = [3, 1, 2]\nnums.sort(key=lambda x: -x)\nprint(nums)",
+  "opts": [
+   "10\n[3, 2, 1]",
+   "x=5",
+   "A\nB",
+   "大"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 131,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print((lambda x:x+1)(4))",
+  "opts": [
+   "a\nb",
+   "平均值 1.000",
+   "0\n2",
+   "5"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 132,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def add(a, b):\n    \"\"\"返回两个数的和\"\"\"\n    return a + b\nprint(add.__doc__)",
+  "opts": [
+   "6",
+   "我20岁\n我20岁",
+   "1 2",
+   "返回两个数的和"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 132,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def add(a, b):\n    \"\"\"返回两个数的和\"\"\"\n    return a + b\nprint(add.__doc__)",
+  "opts": [
+   "a\nb\nc",
+   "返回两个数的和",
+   "007",
+   "[3, 2, 1]"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 132,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def f():\n    \"\"\"说明\"\"\"\nprint(f.__doc__)",
+  "opts": [
+   "['a', 'b']\n[1, 2]",
+   "{1, 3}",
+   "说明",
+   "第一行\n第二行\nA\tB\n他说\"你好\""
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 133,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def f():\n    return 1, 2\nr = f()\nprint(r, type(r))",
+  "opts": [
+   "5\n3",
+   "[1, 2, 3]",
+   "True False",
+   "(1, 2) <class 'tuple'>"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 133,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def f():\n    return 1, 2\nr = f()\nprint(r, type(r))",
+  "opts": [
+   "abc xbc",
+   "(1, 2) <class 'tuple'>",
+   "我20岁\n我20岁",
+   "看我"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 133,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print((lambda: (1,2))())",
+  "opts": [
+   "True\nFalse\nTrue",
+   "(1, 2)",
+   "2\n-1",
+   "007"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 134,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def info(name, age):\n    print(name, age)\ninfo(\"小明\", 18)\ninfo(age=18, name=\"小红\")",
+  "opts": [
+   "0\n1\n2",
+   "banana",
+   "小明 18\n小红 18",
+   "[0, 1, 2]"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 134,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def info(name, age):\n    print(name, age)\ninfo(\"小明\", 18)\ninfo(age=18, name=\"小红\")",
+  "opts": [
+   "***",
+   "2",
+   "0.30000000000000004\n0.3",
+   "小明 18\n小红 18"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 134,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def f(a,b):\n    print(a,b)\nf(b=2,a=1)",
+  "opts": [
+   "B",
+   "ok",
+   "1 2",
+   "{1, 2, 3}"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 135,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def add_all(*nums):\n    return sum(nums)\nprint(add_all(1, 2, 3))\nprint(add_all(1, 2, 3, 4))",
+  "opts": [
+   "6\n10",
+   "[2]",
+   "['b', 'a']",
+   "偶"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 135,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def add_all(*nums):\n    return sum(nums)\nprint(add_all(1, 2, 3))\nprint(add_all(1, 2, 3, 4))",
+  "opts": [
+   "平均分77.8，及格3人",
+   "(1, 2)",
+   "1\n2",
+   "6\n10"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 135,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def f(*a):\n    print(a)\nf(1,2)",
+  "opts": [
+   "待办： ['买菜', '写代码']\n完成： 买菜\n剩余： ['写代码']",
+   "平均分 85.2",
+   "(1, 2)",
+   "转换失败，请输入数字"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 136,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def show(**info):\n    print(info)\nshow(name=\"小明\", age=18)",
+  "opts": [
+   "0\n1\n2",
+   "8 2",
+   "{'name': '小明', 'age': 18}",
+   "Tom"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 136,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def show(**info):\n    print(info)\nshow(name=\"小明\", age=18)",
+  "opts": [
+   "{'name': '小明', 'age': 18}",
+   "[0, 1, 4, 9, 16]\n[0, 2, 4, 6, 8]",
+   "[9, 2]",
+   "('a', '-', 'b')"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 136,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def f(**kw):\n    print(kw)\nf(a=1)",
+  "opts": [
+   "Hello",
+   "abcdef\n哈哈哈\na5",
+   "我20岁\n我20岁",
+   "{'a': 1}"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 137,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def f1():\n    print(1)\ndef f2():\n    return 2\na = f1()\nb = f2()\nprint(a, b)",
+  "opts": [
+   "1\nNone 2",
+   "返回两个数的和",
+   "a-b-c",
+   "b"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 137,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def f1():\n    print(1)\ndef f2():\n    return 2\na = f1()\nb = f2()\nprint(a, b)",
+  "opts": [
+   "{1, 4}",
+   "5\n3",
+   "007",
+   "1\nNone 2"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 137,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def f():\n    return 3\nprint(f())",
+  "opts": [
+   "10 -3 <class 'int'>",
+   "3",
+   "偶",
+   "==="
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 138,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "count = 0\ndef add():\n    global count\ncount += 1\nadd()\nprint(count)",
+  "opts": [
+   "1",
+   "A 10",
+   "10 -3 <class 'int'>",
+   "hello 世界 <class 'str'>"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 138,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "count = 0\ndef add():\n    global count\ncount += 1\nadd()\nprint(count)",
+  "opts": [
+   "h\nell\no",
+   "{0: 0, 1: 1}",
+   "1",
+   "[3, 2, 1]"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 139,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def apply(f, x):\n    return f(x)\nprint(apply(lambda n: n*2, 5))",
+  "opts": [
+   "没出错\n一定执行",
+   "a\\nb\na\\tb",
+   "x=5",
+   "10"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 139,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def apply(f, x):\n    return f(x)\nprint(apply(lambda n: n*2, 5))",
+  "opts": [
+   "4\n5",
+   "10",
+   "成年",
+   "0 苹果\n1 香蕉"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 9,
+  "pid": 139,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(apply(abs, -3)) if False else print(abs(-3))",
+  "opts": [
+   "出错了: ValueError",
+   "1 2\n2 1",
+   "3",
+   "Tom"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 10,
+  "pid": 143,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "try:\n    x = int(\"abc\")\nexcept ValueError:\n    print(\"转换失败，请输入数字\")",
+  "opts": [
+   "除数不能为 0",
+   "转换失败，请输入数字",
+   "***",
+   "没出错\n一定执行"
+  ],
+  "ans": 1,
+  "why": "这里会出错"
+ },
+ {
+  "ch": 10,
+  "pid": 143,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "try:\n    x = int(\"abc\")\nexcept ValueError:\n    print(\"转换失败，请输入数字\")",
+  "opts": [
+   "9\n7\n512",
+   "转换失败，请输入数字",
+   "[2, 3]",
+   "1x1=1\n1x2=2\t2x2=4"
+  ],
+  "ans": 1,
+  "why": "这里会出错"
+ },
+ {
+  "ch": 10,
+  "pid": 143,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "try:\n    1/0\nexcept ZeroDivisionError:\n    print(\"除数不能为0\")",
+  "opts": [
+   "{\"name\": \"小明\", \"age\": 18}",
+   "除数不能为0",
+   "True\nTrue",
+   "x/y"
+  ],
+  "ans": 1,
+  "why": "这里会出错"
+ },
+ {
+  "ch": 10,
+  "pid": 144,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "try:\n    print(10 / 0)\nexcept ZeroDivisionError:\n    print(\"除数不能为 0\")",
+  "opts": [
+   "0\n1\n2",
+   "除数不能为 0",
+   "10",
+   "{'a': 9, 'b': 2}\n{'a': 9}"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 10,
+  "pid": 144,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "try:\n    print(10 / 0)\nexcept ZeroDivisionError:\n    print(\"除数不能为 0\")",
+  "opts": [
+   "4.0",
+   "[3, 2, 1]",
+   "除数不能为 0",
+   "2.0"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 10,
+  "pid": 145,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "try:\n    x = 1\nexcept:\n    print(\"出错\")\nelse:\n    print(\"没出错\")\nfinally:\n    print(\"一定执行\")",
+  "opts": [
+   "没出错\n一定执行",
+   "成年",
+   "{1, 3}",
+   "1\nNone 2"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 10,
+  "pid": 145,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "try:\n    x = 1\nexcept:\n    print(\"出错\")\nelse:\n    print(\"没出错\")\nfinally:\n    print(\"一定执行\")",
+  "opts": [
+   "没出错\n一定执行",
+   "False\nFalse False",
+   "13.040000000000001 <class 'float'>",
+   "平均分77.8，及格3人"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 10,
+  "pid": 150,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "try:\n    x = int(\"abc\")\nexcept (ValueError, TypeError) as e:\n    print(\"出错了:\", type(e).__name__)",
+  "opts": [
+   "Abc",
+   "出错了: ValueError",
+   "小明今年18岁\n8=8",
+   "最高分 92\n最低分 76"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 10,
+  "pid": 150,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "try:\n    x = int(\"abc\")\nexcept (ValueError, TypeError) as e:\n    print(\"出错了:\", type(e).__name__)",
+  "opts": [
+   "出错了: ValueError",
+   "False",
+   "['b', 'a']",
+   "4\n5"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 10,
+  "pid": 151,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def check(n):\n    if n < 0:\n        raise ValueError(\"不能是负数\")\n    return n\nprint(check(5))",
+  "opts": [
+   "5",
+   "可以构成三角形",
+   "[3, 2, 1]\n[1, 2, 3]",
+   "True\nFalse"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 10,
+  "pid": 151,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def check(n):\n    if n < 0:\n        raise ValueError(\"不能是负数\")\n    return n\nprint(check(5))",
+  "opts": [
+   "成年",
+   "5",
+   "x",
+   "hi"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 10,
+  "pid": 152,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "try:\n    print(\"尝试\")\nfinally:\n    print(\"清理\")",
+  "opts": [
+   "尝试\n清理",
+   "3.14 5.0",
+   "b",
+   "abc xbc"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 10,
+  "pid": 152,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "try:\n    print(\"尝试\")\nfinally:\n    print(\"清理\")",
+  "opts": [
+   "7",
+   "['b']",
+   "尝试\n清理",
+   "[0, 1, 4, 9]"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 11,
+  "pid": 153,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "class Dog:\n    def bark(self):\n        print(\"汪汪\")\nd = Dog()\nd.bark()",
+  "opts": [
+   "['b']",
+   "a 1\nb 2",
+   "[1, 2, 3, 4]",
+   "汪汪"
+  ],
+  "ans": 3,
+  "why": "创建对象；调用对象的方法"
+ },
+ {
+  "ch": 11,
+  "pid": 153,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "class Dog:\n    def bark(self):\n        print(\"汪汪\")\nd = Dog()\nd.bark()",
+  "opts": [
+   "汪汪",
+   "***\n***\n***",
+   "转换失败，请输入数字",
+   "[1, 2, 3]\n[1, 2, 3]"
+  ],
+  "ans": 0,
+  "why": "创建对象；调用对象的方法"
+ },
+ {
+  "ch": 11,
+  "pid": 153,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "class A:\n    def hi(self):\n        print(\"hi\")\nA().hi()",
+  "opts": [
+   "3.14 5.0",
+   "120",
+   "hi",
+   "9\n7\n512"
+  ],
+  "ans": 2,
+  "why": "创建对象；调用对象的方法"
+ },
+ {
+  "ch": 11,
+  "pid": 154,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "class Student:\n    def __init__(self, name):\n        self.name = name\ns = Student(\"小明\")\nprint(s.name)",
+  "opts": [
+   "小明",
+   "返回两个数的和",
+   "2.5",
+   "10\n[3, 2, 1]"
+  ],
+  "ans": 0,
+  "why": "定义属性"
+ },
+ {
+  "ch": 11,
+  "pid": 154,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "class Student:\n    def __init__(self, name):\n        self.name = name\ns = Student(\"小明\")\nprint(s.name)",
+  "opts": [
+   "{1, 2}",
+   "小明",
+   "看我",
+   "hello Python\nhello world"
+  ],
+  "ans": 1,
+  "why": "定义属性"
+ },
+ {
+  "ch": 11,
+  "pid": 154,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "class P:\n    def __init__(self,x):\n        self.x=x\nprint(P(3).x)",
+  "opts": [
+   "3",
+   "2\n[1, 2]\n[3, 4]",
+   "007",
+   "False\nTrue"
+  ],
+  "ans": 0,
+  "why": "定义属性"
+ },
+ {
+  "ch": 11,
+  "pid": 155,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "class Student:\n    school = \"一中\"\na = Student()\nb = Student()\na.name = \"小明\"\nprint(a.school, b.school)",
+  "opts": [
+   "一中 一中",
+   "1,2,3",
+   "除数不能为0",
+   "('a', '-', 'b')"
+  ],
+  "ans": 0,
+  "why": "类属性；实例属性"
+ },
+ {
+  "ch": 11,
+  "pid": 155,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "class Student:\n    school = \"一中\"\na = Student()\nb = Student()\na.name = \"小明\"\nprint(a.school, b.school)",
+  "opts": [
+   "一中 一中",
+   "9",
+   "5\nhi---",
+   "最高分 92\n最低分 76"
+  ],
+  "ans": 0,
+  "why": "类属性；实例属性"
+ },
+ {
+  "ch": 11,
+  "pid": 155,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "class A:\n    x=1\nprint(A().x)",
+  "opts": [
+   "True False",
+   "尝试\n清理",
+   "1",
+   "找到位置 3"
+  ],
+  "ans": 2,
+  "why": "类属性；实例属性"
+ },
+ {
+  "ch": 11,
+  "pid": 156,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "class Counter:\n    def __init__(self):\n        self.n = 0\n    def add(self):\n        self.n += 1\nc = Counter()\nc.add()\nprint(c.n)",
+  "opts": [
+   "1",
+   "苹果\n香蕉",
+   "{2}",
+   "及格"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 11,
+  "pid": 156,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "class Counter:\n    def __init__(self):\n        self.n = 0\n    def add(self):\n        self.n += 1\nc = Counter()\nc.add()\nprint(c.n)",
+  "opts": [
+   "('a', '-', 'b')",
+   "['a', 'bb']",
+   "1",
+   "3\n2"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 11,
+  "pid": 156,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "class C:\n    def f(self):\n        return 1\nprint(C().f())",
+  "opts": [
+   "你好，Python\n123\n8",
+   "<class 'int'>\n<class 'float'>\n<class 'str'>\n<class 'bool'>",
+   "1",
+   "0.30000000000000004\n0.3"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 11,
+  "pid": 157,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "class Animal:\n    def speak(self):\n        print(\"叫\")\nclass Dog(Animal):\n    pass\nd = Dog()\nd.speak()",
+  "opts": [
+   "叫",
+   "9",
+   "['z', 'a']",
+   "[3, 2, 1]"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 11,
+  "pid": 157,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "class Animal:\n    def speak(self):\n        print(\"叫\")\nclass Dog(Animal):\n    pass\nd = Dog()\nd.speak()",
+  "opts": [
+   "hihi",
+   "['a', 'bb']",
+   "叫",
+   "异常值 99"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 11,
+  "pid": 157,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "class A:\n    def f(self):\n        print(1)\nclass B(A):\n    pass\nB().f()",
+  "opts": [
+   "1",
+   "abc xbc",
+   "0 a",
+   "x/y"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 11,
+  "pid": 158,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "class Animal:\n    def speak(self):\n        print(\"叫\")\nclass Dog(Animal):\n    def speak(self):\n        print(\"汪汪\")\nDog().speak()",
+  "opts": [
+   "8\n14\n20",
+   "True\nTrue",
+   "[]",
+   "汪汪"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 11,
+  "pid": 158,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "class Animal:\n    def speak(self):\n        print(\"叫\")\nclass Dog(Animal):\n    def speak(self):\n        print(\"汪汪\")\nDog().speak()",
+  "opts": [
+   "***\n***\n***",
+   "说明",
+   "汪汪",
+   "H\ni"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 11,
+  "pid": 159,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "class A:\n    def f(self):\n        print(\"A\")\nclass B(A):\n    def f(self):\n        super().f()\n        print(\"B\")\nB().f()",
+  "opts": [
+   "A\nB",
+   "1.5",
+   "可以构成三角形",
+   "['b']"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 11,
+  "pid": 159,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "class A:\n    def f(self):\n        print(\"A\")\nclass B(A):\n    def f(self):\n        super().f()\n        print(\"B\")\nB().f()",
+  "opts": [
+   "(1, 2)",
+   "平均分 85.2",
+   "A\nB",
+   "banana"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 11,
+  "pid": 160,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "class Point:\n    def __init__(self, x, y):\n        self.x, self.y = x, y\n    def __str__(self):\n        return f\"({self.x},{self.y})\"\nprint(Point(1, 2))",
+  "opts": [
+   "平均值 1.000",
+   "{1, 2, 3}",
+   "(1,2)",
+   "A\nB"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 11,
+  "pid": 160,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "class Point:\n    def __init__(self, x, y):\n        self.x, self.y = x, y\n    def __str__(self):\n        return f\"({self.x},{self.y})\"\nprint(Point(1, 2))",
+  "opts": [
+   "007",
+   "[3, 2, 1]\n[1, 2, 3]",
+   "(1,2)",
+   "True\nFalse\n<class 'bool'>"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 12,
+  "pid": 161,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "import math\nprint(math.sqrt(16))\nprint(math.pi)",
+  "opts": [
+   "转换失败，请输入数字",
+   "一中 一中",
+   "4.0\n3.141592653589793",
+   "True False"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 12,
+  "pid": 161,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "import math\nprint(math.sqrt(16))\nprint(math.pi)",
+  "opts": [
+   "奇",
+   "没出错\n一定执行",
+   "4.0\n3.141592653589793",
+   "[0, 1, 2, 3, 4]\n[2, 3, 4, 5]\n[1, 3, 5, 7, 9]"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 12,
+  "pid": 161,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "import math\nprint(math.floor(2.9))",
+  "opts": [
+   "a+a",
+   "可以构成三角形",
+   "2",
+   "True\nTrue\nTrue\nFalse"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 12,
+  "pid": 163,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(abs(-5))\nprint(abs(3))",
+  "opts": [
+   "异常值 99",
+   "a+a",
+   "奇",
+   "5\n3"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 12,
+  "pid": 163,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(abs(-5))\nprint(abs(3))",
+  "opts": [
+   "False\nFalse False",
+   "['a', 'aa', 'aaa']",
+   "13.040000000000001 <class 'float'>",
+   "5\n3"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 12,
+  "pid": 163,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(abs(-2.5))",
+  "opts": [
+   "15",
+   "{1, 2, 3}",
+   "<class 'str'>",
+   "2.5"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 12,
+  "pid": 164,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(round(3.6))\nprint(round(3.14159, 2))",
+  "opts": [
+   "a\nb",
+   "小",
+   "4.0\n3.141592653589793",
+   "4\n3.14"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 12,
+  "pid": 164,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(round(3.6))\nprint(round(3.14159, 2))",
+  "opts": [
+   "6\n10",
+   "True",
+   "0\n1\n3\n4",
+   "4\n3.14"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 12,
+  "pid": 164,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(round(2.5))",
+  "opts": [
+   "2",
+   "0\n2",
+   "{2, 3}\n{1, 2, 3, 4}\n{1}",
+   "B"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 12,
+  "pid": 165,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "import math as m\nprint(m.pi)",
+  "opts": [
+   "你好\n你好",
+   "(1, 2) <class 'tuple'>",
+   "{'count': 1}",
+   "3.141592653589793"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 12,
+  "pid": 166,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "from math import sqrt, pi\nprint(sqrt(16))\nprint(pi)",
+  "opts": [
+   "除数不能为 0",
+   "10\n[3, 2, 1]",
+   "4.0\n3.141592653589793",
+   "{'name': '小明', 'age': 18}"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 12,
+  "pid": 166,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "from math import sqrt, pi\nprint(sqrt(16))\nprint(pi)",
+  "opts": [
+   "除数不能为0",
+   "4.0\n3.141592653589793",
+   "1\n0\nNone",
+   "异常值 99"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 12,
+  "pid": 166,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "from math import sqrt\nprint(sqrt(4))",
+  "opts": [
+   "1x1=1\n1x2=2\t2x2=4",
+   "True\nTrue",
+   "2.0",
+   "{1, 2, 3}\n3"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 12,
+  "pid": 169,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "import json\nd = {\"name\": \"小明\", \"age\": 18}\ns = json.dumps(d, ensure_ascii=False)\nprint(s)",
+  "opts": [
+   "{\"name\": \"小明\", \"age\": 18}",
+   "平均值 1.000",
+   "10\n30\n30",
+   "小"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 12,
+  "pid": 169,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "import json\nd = {\"name\": \"小明\", \"age\": 18}\ns = json.dumps(d, ensure_ascii=False)\nprint(s)",
+  "opts": [
+   "奇",
+   "4 1",
+   "找到位置 3",
+   "{\"name\": \"小明\", \"age\": 18}"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 12,
+  "pid": 170,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "import json\ns = '{\"a\": 1}'\nd = json.loads(s)\nprint(d[\"a\"])",
+  "opts": [
+   "返回两个数的和",
+   "True\nFalse\n<class 'bool'>",
+   "1",
+   "(1,2)"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 12,
+  "pid": 170,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "import json\ns = '{\"a\": 1}'\nd = json.loads(s)\nprint(d[\"a\"])",
+  "opts": [
+   "0",
+   "平均分77.8，及格3人",
+   "1",
+   "HI"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 172,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def is_prime(n):\n    if n < 2:\n        return False\n    for i in range(2, int(n**0.5)+1):\n        if n % i == 0:\n            return False\n    return True\nprint(is_prime(7), is_prime(8))",
+  "opts": [
+   "无",
+   "9\n7\n512",
+   "True False",
+   "True\nTrue"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 172,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def is_prime(n):\n    if n < 2:\n        return False\n    for i in range(2, int(n**0.5)+1):\n        if n % i == 0:\n            return False\n    return True\nprint(is_prime(7), is_prime(8))",
+  "opts": [
+   "banana",
+   "{1, 4}",
+   "[0, 1, 2]",
+   "True False"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 173,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "scores = [85, 92, 76, 88]\navg = sum(scores) / len(scores)\nprint(f\"平均分 {avg:.1f}\")",
+  "opts": [
+   "4 1",
+   "平均分 85.2",
+   "3.14 5.0",
+   "9"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 173,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "scores = [85, 92, 76, 88]\navg = sum(scores) / len(scores)\nprint(f\"平均分 {avg:.1f}\")",
+  "opts": [
+   "成年了",
+   "a-b-c",
+   "平均分 85.2",
+   "1\n2"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 173,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a=[1,2,3]\nprint(sum(a)/len(a))",
+  "opts": [
+   "True False",
+   "2.0",
+   "[2]",
+   "hello 世界 <class 'str'>"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 174,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "scores = [85, 92, 76, 88]\nprint(\"最高分\", max(scores))\nprint(\"最低分\", min(scores))",
+  "opts": [
+   "{1, 4}",
+   "Abc",
+   "4\n3.14",
+   "最高分 92\n最低分 76"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 174,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "scores = [85, 92, 76, 88]\nprint(\"最高分\", max(scores))\nprint(\"最低分\", min(scores))",
+  "opts": [
+   "最高分 92\n最低分 76",
+   "{'x': 1}",
+   "{0: 0, 1: 1, 2: 4, 3: 9}",
+   "13.040000000000001 <class 'float'>"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 174,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(max([3,9,2]))",
+  "opts": [
+   "平均分 85.2",
+   "9",
+   "ok",
+   "1\n4"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 175,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "scores = [85, 56, 92, 48, 70]\npassed = 0\nfor s in scores:\n    if s >= 60:\n        passed += 1\nprint(\"及格\", passed, \"人\")",
+  "opts": [
+   "及格 3 人",
+   "苹果 3 元\nA-B\n不换行!",
+   "小明 18\n小红 18",
+   "[3, 2, 1]"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 175,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "scores = [85, 56, 92, 48, 70]\npassed = 0\nfor s in scores:\n    if s >= 60:\n        passed += 1\nprint(\"及格\", passed, \"人\")",
+  "opts": [
+   "True\nTrue",
+   "偶",
+   "Hello",
+   "及格 3 人"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 175,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a=[50,60,70]\nprint(sum(1 for x in a if x>=60))",
+  "opts": [
+   "2",
+   "[1, 2]\n[0, 1]\n[3, 4]",
+   "[1, 2, 3]\n[1, 2, 3]",
+   "6\n10"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 176,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "todos = []\ntodos.append(\"买菜\")\ntodos.append(\"写代码\")\nprint(\"待办：\", todos)\ndone = todos.pop(0)\nprint(\"完成：\", done)\nprint(\"剩余：\", todos)",
+  "opts": [
+   "待办： ['买菜', '写代码']\n完成： 买菜\n剩余： ['写代码']",
+   "[0, 1, 2]",
+   "小明今年18岁\n8=8",
+   "{'优秀': 2, '及格': 1, '不及格': 2}"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 176,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "todos = []\ntodos.append(\"买菜\")\ntodos.append(\"写代码\")\nprint(\"待办：\", todos)\ndone = todos.pop(0)\nprint(\"完成：\", done)\nprint(\"剩余：\", todos)",
+  "opts": [
+   "待办： ['买菜', '写代码']\n完成： 买菜\n剩余： ['写代码']",
+   "[1, 2, 3]\n[3, 2, 1]",
+   "3\n2",
+   "{'count': 1}"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 177,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "x = None\nprint(x)\nprint(x is None)",
+  "opts": [
+   "{2}",
+   "None\nTrue",
+   "--------------------\n★★★★★",
+   "2 1"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 177,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "x = None\nprint(x)\nprint(x is None)",
+  "opts": [
+   "None\nTrue",
+   "及格",
+   "叫",
+   "1,2,3"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 177,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(None is None)",
+  "opts": [
+   "True",
+   "18 3",
+   "hi!",
+   "10\n30\n30"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 179,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"-\" * 20)\nprint(\"★\" * 5)",
+  "opts": [
+   "--------------------\n★★★★★",
+   "['b']",
+   "True",
+   "('a', '-', 'b')"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 179,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"-\" * 20)\nprint(\"★\" * 5)",
+  "opts": [
+   "x 1",
+   "你好，小明\n你好，小红",
+   "--------------------\n★★★★★",
+   "[1, 2, 3]\n[3, 1, 2]"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 179,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"=\"*3)",
+  "opts": [
+   "[1, 2]",
+   "力学",
+   "{1, 2, 3}",
+   "==="
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 180,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a, b = 1, 2\nprint(a, b)\na, b = b, a\nprint(a, b)",
+  "opts": [
+   "出错了: ValueError",
+   "1",
+   "1 2\n2 1",
+   "{1, 2, 3}"
+  ],
+  "ans": 2,
+  "why": "交换两个变量"
+ },
+ {
+  "ch": 13,
+  "pid": 180,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a, b = 1, 2\nprint(a, b)\na, b = b, a\nprint(a, b)",
+  "opts": [
+   "4.0\n3.141592653589793",
+   "False\nTrue",
+   "1 2\n2 1",
+   "True\nTrue\nTrue\nFalse"
+  ],
+  "ans": 2,
+  "why": "交换两个变量"
+ },
+ {
+  "ch": 13,
+  "pid": 180,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "x,y=3,4\nprint(x+y)",
+  "opts": [
+   "***",
+   "{'count': 1}",
+   "1 2\n2 1",
+   "7"
+  ],
+  "ans": 3,
+  "why": "交换两个变量"
+ },
+ {
+  "ch": 13,
+  "pid": 181,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"ABC\".isupper())\nprint(\"abc\".islower())\nprint(\"Abc\".islower())",
+  "opts": [
+   "小",
+   "['x']",
+   "True\nTrue\nFalse",
+   "10\n4\n21\n3.5"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 181,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"ABC\".isupper())\nprint(\"abc\".islower())\nprint(\"Abc\".islower())",
+  "opts": [
+   "成年",
+   "abcdef\n哈哈哈\na5",
+   "True",
+   "True\nTrue\nFalse"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 181,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "print(\"A\".isupper())",
+  "opts": [
+   "['1', '2']",
+   "***",
+   "4\n3.14",
+   "True"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 182,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "for i in range(1, 3):\n    for j in range(1, i+1):\n        print(f\"{j}x{i}={i*j}\", end=\"\\t\")\n    print()",
+  "opts": [
+   "[1, 2, 3, 4]",
+   "10 -3 <class 'int'>",
+   "{1, 3}",
+   "1x1=1\n1x2=2\t2x2=4"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 182,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "for i in range(1, 3):\n    for j in range(1, i+1):\n        print(f\"{j}x{i}={i*j}\", end=\"\\t\")\n    print()",
+  "opts": [
+   "hello 世界 <class 'str'>",
+   "[0, 1, 2]",
+   "{'a': 1}",
+   "1x1=1\n1x2=2\t2x2=4"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 183,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "scores = [85, 92, 56, 78]\navg = sum(scores) / len(scores)\npassed = sum(1 for s in scores if s >= 60)\nprint(f\"平均分{avg:.1f}，及格{passed}人\")",
+  "opts": [
+   "1 2\n2 1",
+   "5\nhi---",
+   "平均分77.8，及格3人",
+   "4.0\n3.141592653589793"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 183,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "scores = [85, 92, 56, 78]\navg = sum(scores) / len(scores)\npassed = sum(1 for s in scores if s >= 60)\nprint(f\"平均分{avg:.1f}，及格{passed}人\")",
+  "opts": [
+   "9\n7\n512",
+   "平均分77.8，及格3人",
+   "True\nTrue",
+   "5\n3"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 185,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def is_leap(y):\n    return y % 4 == 0 and y % 100 != 0 or y % 400 == 0\nprint(is_leap(2024), is_leap(1900))",
+  "opts": [
+   "True\nTrue",
+   "True False",
+   "大",
+   "['1', '2']"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 185,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def is_leap(y):\n    return y % 4 == 0 and y % 100 != 0 or y % 400 == 0\nprint(is_leap(2024), is_leap(1900))",
+  "opts": [
+   "True False",
+   "n1",
+   "['a', 'b']\n[1, 2]",
+   "{'a': 1}"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 186,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "data = [1.02, 0.98, 1.01, 0.99]\navg = sum(data) / len(data)\nprint(f\"平均值 {avg:.3f}\")",
+  "opts": [
+   "2\n[1, 2]\n[3, 4]",
+   "1 2",
+   "ok",
+   "平均值 1.000"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 186,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "data = [1.02, 0.98, 1.01, 0.99]\navg = sum(data) / len(data)\nprint(f\"平均值 {avg:.3f}\")",
+  "opts": [
+   "平均值 1.000",
+   "{'name': '小明', 'age': 18}",
+   "hello Python\nhello world",
+   "汪汪"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 186,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "a=[1.0,2.0]\nprint(sum(a)/len(a))",
+  "opts": [
+   "3\n2",
+   "1.5",
+   "[0, 1, 2]",
+   "12"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 187,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "data = [10, 11, 99, 12]\nfor x in data:\n    if x > 50:\n        print(\"异常值\", x)",
+  "opts": [
+   "<class 'str'>",
+   "异常值 99",
+   "h\nell\no",
+   "hello\n  hello"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 187,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "data = [10, 11, 99, 12]\nfor x in data:\n    if x > 50:\n        print(\"异常值\", x)",
+  "opts": [
+   "None\nTrue",
+   "5\n10",
+   "9",
+   "异常值 99"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 187,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "for x in [1,9,2]:\n    if x>5: print(x)",
+  "opts": [
+   "9",
+   "18岁\na-b",
+   "偶",
+   "力学"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 188,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "scores = [92, 58, 85, 45, 90]\nstat = {\"优秀\":0, \"及格\":0, \"不及格\":0}\nfor s in scores:\n    if s >= 90:\n        stat[\"优秀\"] += 1\n    elif s >= 60:\n        stat[\"及格\"] += 1\n    else:\n        stat[\"不及格\"] += 1\nprint(stat)",
+  "opts": [
+   "2 偶数\n3 奇数",
+   "a\\nb",
+   "{'优秀': 2, '及格': 1, '不及格': 2}",
+   "12"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 188,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "scores = [92, 58, 85, 45, 90]\nstat = {\"优秀\":0, \"及格\":0, \"不及格\":0}\nfor s in scores:\n    if s >= 90: stat[\"优秀\"] += 1\n    elif s >= 60: stat[\"及格\"] += 1\n    else: stat[\"不及格\"] += 1\nprint(stat)",
+  "opts": [
+   "A 10",
+   "{'优秀': 2, '及格': 1, '不及格': 2}",
+   "{'count': 1}",
+   "4.0"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 188,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d={\"a\":0}\nd[\"a\"]+=1\nprint(d)",
+  "opts": [
+   "hello 世界 <class 'str'>",
+   "5\nhi---",
+   "{'a': 1}",
+   "hi!"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 189,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "schedule = {\"周一\":\"高数\", \"周二\":\"力学\", \"周三\":\"Python\"}\nday = \"周二\"\nprint(schedule.get(day, \"没课\"))",
+  "opts": [
+   "{1, 2, 3}",
+   "力学",
+   "olleh",
+   "10\n30\n30"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 189,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "schedule = {\"周一\":\"高数\", \"周二\":\"力学\", \"周三\":\"Python\"}\nday = \"周二\"\nprint(schedule.get(day, \"没课\"))",
+  "opts": [
+   "力学",
+   "[1, 2, 3]",
+   "出错了: ValueError",
+   "a\nb\nc"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 189,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "d={\"Mon\":\"A\"}\nprint(d.get(\"Sun\",\"无\"))",
+  "opts": [
+   "无",
+   "['a', 'b', 'c']\n['a', 'b', 'c']",
+   "hi",
+   "***"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 191,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def calc(a, b, op):\n    if op == \"+\":\n        return a + b\n    elif op == \"-\":\n        return a - b\n    return None\nprint(calc(3, 2, \"+\"))",
+  "opts": [
+   "返回两个数的和",
+   "待办： ['买菜', '写代码']\n完成： 买菜\n剩余： ['写代码']",
+   "5",
+   "{'count': 1}"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 191,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "def calc(a, b, op):\n    if op == \"+\":\n        return a + b\n    elif op == \"-\":\n        return a - b\n    return None\nprint(calc(3, 2, \"+\"))",
+  "opts": [
+   "及格",
+   "False\nFalse False",
+   "5",
+   "3 [1, 2]\n[2]"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 192,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = \"aabbc\"\nd = {}\nfor c in s:\n    d[c] = d.get(c, 0) + 1\nprint(d)",
+  "opts": [
+   "可以构成三角形",
+   "汪汪",
+   "说明",
+   "{'a': 2, 'b': 2, 'c': 1}"
+  ],
+  "ans": 3,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 192,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "s = \"aabbc\"\nd = {}\nfor c in s:\n    d[c] = d.get(c, 0) + 1\nprint(d)",
+  "opts": [
+   "{'a': 2, 'b': 2, 'c': 1}",
+   "0\n1\n2\n循环自然结束",
+   "<class 'str'>",
+   "('a', '-', 'b')"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 193,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [3, 1, 2]\nfor i in range(len(nums)):\n    for j in range(len(nums)-1-i):\n        if nums[j] > nums[j+1]:\n            nums[j], nums[j+1] = nums[j+1], nums[j]\nprint(nums)",
+  "opts": [
+   "[1, 2, 3]",
+   "除数不能为0",
+   "可以构成三角形",
+   "奇"
+  ],
+  "ans": 0,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 193,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [3, 1, 2]\nfor i in range(len(nums)):\n    for j in range(len(nums)-1-i):\n        if nums[j] > nums[j+1]:\n            nums[j], nums[j+1] = nums[j+1], nums[j]\nprint(nums)",
+  "opts": [
+   "1\n0\nNone",
+   "[1, 2, 3]",
+   "{'x': 1}",
+   "{'优秀': 2, '及格': 1, '不及格': 2}"
+  ],
+  "ans": 1,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 194,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 3, 5, 7, 9]\ntarget = 7\nleft, right = 0, len(nums)-1\nwhile left <= right:\n    mid = (left + right) // 2\n    if nums[mid] == target:\n        print(\"找到位置\", mid)\n        break\n    elif nums[mid] < target:\n        left = mid + 1\n    else:\n        right = mid - 1",
+  "opts": [
+   "及格区间",
+   "2 1",
+   "找到位置 3",
+   "n=9"
+  ],
+  "ans": 2,
+  "why": "None"
+ },
+ {
+  "ch": 13,
+  "pid": 194,
+  "type": "single",
+  "sub": "看代码，选输出结果",
+  "stem": "nums = [1, 3, 5, 7, 9]\ntarget = 7\nleft, right = 0, len(nums)-1\nwhile left <= right:\n    mid = (left + right) // 2\n    if nums[mid] == target:\n        print(\"找到位置\", mid)\n        break\n    elif nums[mid] < target:\n        left = mid + 1\n    else:\n        right = mid - 1",
+  "opts": [
+   "hello Python\nhello world",
+   "找到位置 3",
+   "及格",
+   "{'优秀': 2, '及格': 1, '不及格': 2}"
+  ],
+  "ans": 1,
+  "why": "None"
+ }
+]
